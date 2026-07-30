@@ -2,9 +2,9 @@
 
 ## 1. Task status
 
-- TASK_01 — unblocked (not started)
-- TASK_02 — blocked (needs 01)
-- TASK_03 — blocked (needs 01)
+- TASK_01 — done (verified against TASK_01; build and h4pedant pass)
+- TASK_02 — unblocked (not started)
+- TASK_03 — unblocked (not started)
 - TASK_04 — blocked (needs 02, 03)
 - TASK_05 — blocked (needs 03, 04)
 - TASK_06 — blocked (needs 02–05)
@@ -20,8 +20,8 @@
 
 ## 2. Next unblocked task
 
-TASK_01.md
+TASK_02.md
 
 ## 3. Completion log
 
-- No Phase 5 tasks completed; codebase has no `src/auto/linarith/` yet.
+- TASK_01 — landed 2026-07-30: core linarith scaffold and build wiring; TASK_01 acceptance criteria verified, including the upto-auto build and h4pedant.
