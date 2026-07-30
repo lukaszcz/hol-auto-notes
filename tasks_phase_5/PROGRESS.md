@@ -5,8 +5,8 @@
 - TASK_01 — done (verified against TASK_01; build and h4pedant pass)
 - TASK_02 — done (verified against TASK_02; build and unit selftests pass)
 - TASK_03 — done (re-verified against TASK_03; upto-auto build, theory tests, selftests, and h4pedant pass)
-- TASK_04 — unblocked (not started)
-- TASK_05 — blocked (needs 03, 04)
+- TASK_04 — done (verified against TASK_04; build, decomp selftests, and h4pedant pass)
+- TASK_05 — unblocked (not started)
 - TASK_06 — blocked (needs 02–05)
 - TASK_07 — blocked (needs 06)
 - TASK_08 — blocked (needs 07)
@@ -20,10 +20,11 @@
 
 ## 2. Next unblocked task
 
-TASK_04.md
+TASK_05.md
 
 ## 3. Completion log
 
 - TASK_01 — landed 2026-07-30: core linarith scaffold and build wiring; TASK_01 acceptance criteria verified, including the upto-auto build and h4pedant.
 - TASK_02 — landed 2026-07-30: linarithSolve FM core, certificates, decomposition, and unit tests; TASK_02 acceptance criteria verified, including the upto-auto build, all unit selftests, and style checks.
 - TASK_03 — landed 2026-07-30: linarithData registry, theorem sets, trace/config plumbing, and persistence tests; re-verified against TASK_03 and code sources, with upto-auto build, theory round-trip tests, selftests, and h4pedant passing.
+- TASK_04 — landed 2026-07-30: registry-driven decomposition, polynomial normalization, injection handling, and selftests; TASK_04 acceptance criteria verified, including the upto-auto build and h4pedant.
