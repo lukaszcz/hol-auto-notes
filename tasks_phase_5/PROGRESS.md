@@ -20,10 +20,8 @@
 
 ## 2. Next unblocked task
 
-TASK_01
+TASK_01.md
 
 ## 3. Completion log
 
-(Add exactly ONE line per task here as it lands: task id, date,
-commit hash, one-clause outcome note.  Update §1 and §2 at the same
-time.)
+- No Phase 5 tasks completed; codebase has no `src/auto/linarith/` yet.
