@@ -26,4 +26,4 @@ TASK_04.md
 
 - TASK_01 — landed 2026-07-30: core linarith scaffold and build wiring; TASK_01 acceptance criteria verified, including the upto-auto build and h4pedant.
 - TASK_02 — landed 2026-07-30: linarithSolve FM core, certificates, decomposition, and unit tests; TASK_02 acceptance criteria verified, including the upto-auto build, all unit selftests, and style checks.
-- TASK_03 — landed 2026-07-30: linarithData registry, theorem sets, trace/config plumbing, and persistence tests; re-verified against TASK_03, code sources, the exact upto-auto build, theory round-trip tests, selftests, and h4pedant.
+- TASK_03 — landed 2026-07-30: linarithData registry, theorem sets, trace/config plumbing, and persistence tests; re-verified against TASK_03 and code sources, with upto-auto build, theory round-trip tests, selftests, and h4pedant passing.
