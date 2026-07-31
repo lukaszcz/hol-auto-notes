@@ -14,8 +14,8 @@
 - TASK_10 — done (verified against TASK_10; reducer/cache selftests and upto-auto build pass)
 - TASK_11 — done (verified against TASK_11; clasimp/aesop wiring, arithmetic selftests, upto-auto build, and h4pedant pass)
 - TASK_12 — done (re-verified against TASK_12 and sources on 2026-07-31; all int/real/rat seed slots and split-shape checks pass, standalone Holmake/selftest, parallel-builds core, upto-auto build, and h4pedant pass)
-- TASK_13 — unblocked (in progress; instance modules and selftests are present but not yet landed/accepted)
-- TASK_14 — blocked (needs 13)
+- TASK_13 — done (verified against TASK_13/source files; instance selftests, upto-auto build, parallel-core build, and h4pedant pass)
+- TASK_14 — unblocked (not started)
 - TASK_15 — blocked (needs 11, 14)
 
 ## 2. Next unblocked task
@@ -36,3 +36,4 @@ TASK_13.md
 - TASK_10 — landed 2026-07-31: LINARITH_ss, cached reducer, and lin_arith solver; TASK_10 acceptance criteria verified against source files, reducer/cache selftests, and upto-auto build.
 - TASK_11 — landed 2026-07-31: clasimp and aesop unsafe-solver wiring with arithmetic-context selftests; TASK_11 acceptance criteria verified against source files, upto-auto build, and h4pedant.
 - TASK_12 — landed 2026-07-31: instances build wiring and int/real/rat seed lemmas and split rules; TASK_12 acceptance criteria re-verified against task/source files, including exact kit shapes, split validation, standalone selftest, parallel-builds core, upto-auto build, and h4pedant.
+- TASK_13 — landed 2026-07-31: int/real/rat instance modules, norm-conv contracts, mixed-type batteries, registration checks, and reducer checks; TASK_13 acceptance criteria verified against source files, with instance selftests, upto-auto build, parallel-core build, and h4pedant passing.
