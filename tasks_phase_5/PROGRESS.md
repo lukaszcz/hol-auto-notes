@@ -12,7 +12,7 @@
 - TASK_08 — done (verified against TASK_08/source files; upto-auto build, public-surface selftests, and h4pedant pass)
 - TASK_09 — done (verified against TASK_09; upto-auto build, full num battery, bounded pipeline tests, and h4pedant pass)
 - TASK_10 — done (verified against TASK_10; reducer/cache selftests and upto-auto build pass)
-- TASK_11 — unblocked (not started)
+- TASK_11 — done (verified against TASK_11; clasimp/aesop wiring, arithmetic selftests, upto-auto build, and h4pedant pass)
 - TASK_12 — unblocked (not started)
 - TASK_13 — blocked (needs 12, 10)
 - TASK_14 — blocked (needs 13)
@@ -20,7 +20,7 @@
 
 ## 2. Next unblocked task
 
-TASK_11.md
+TASK_12.md
 
 ## 3. Completion log
 
@@ -34,3 +34,4 @@ TASK_11.md
 - TASK_08 — landed 2026-07-31: core public linarith surface and num registration; TASK_08 acceptance criteria verified against source files, with public-surface selftests, upto-auto build, and h4pedant passing.
 - TASK_09 — landed 2026-07-31: D59 preprocessing pipeline, configurable/full tactics, and num battery; acceptance criteria verified against source files, with forward no-preprocessing checks, bounded split/divmod tests, upto-auto build, and h4pedant passing.
 - TASK_10 — landed 2026-07-31: LINARITH_ss, cached reducer, and lin_arith solver; TASK_10 acceptance criteria verified against source files, reducer/cache selftests, and upto-auto build.
+- TASK_11 — landed 2026-07-31: clasimp and aesop unsafe-solver wiring with arithmetic-context selftests; TASK_11 acceptance criteria verified against source files, upto-auto build, and h4pedant.
