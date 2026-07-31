@@ -13,8 +13,8 @@
 - TASK_09 — done (verified against TASK_09; upto-auto build, full num battery, bounded pipeline tests, and h4pedant pass)
 - TASK_10 — done (verified against TASK_10; reducer/cache selftests and upto-auto build pass)
 - TASK_11 — done (verified against TASK_11; clasimp/aesop wiring, arithmetic selftests, upto-auto build, and h4pedant pass)
-- TASK_12 — done (verified against TASK_12/source files; standalone instances build, selftest, parallel-builds core, upto-auto build, and h4pedant pass)
-- TASK_13 — unblocked (not started)
+- TASK_12 — done (re-verified against TASK_12/source files on 2026-07-31; standalone instances build/selftest, parallel-builds core, upto-auto build, and h4pedant pass)
+- TASK_13 — unblocked (in progress; instance modules and selftests are present but not yet landed/accepted)
 - TASK_14 — blocked (needs 13)
 - TASK_15 — blocked (needs 11, 14)
 
@@ -35,4 +35,4 @@ TASK_13.md
 - TASK_09 — landed 2026-07-31: D59 preprocessing pipeline, configurable/full tactics, and num battery; acceptance criteria verified against source files, with forward no-preprocessing checks, bounded split/divmod tests, upto-auto build, and h4pedant passing.
 - TASK_10 — landed 2026-07-31: LINARITH_ss, cached reducer, and lin_arith solver; TASK_10 acceptance criteria verified against source files, reducer/cache selftests, and upto-auto build.
 - TASK_11 — landed 2026-07-31: clasimp and aesop unsafe-solver wiring with arithmetic-context selftests; TASK_11 acceptance criteria verified against source files, upto-auto build, and h4pedant.
-- TASK_12 — landed 2026-07-31: instances build wiring and int/real/rat seed lemmas and split rules; TASK_12 acceptance criteria verified against source files, standalone instances selftest, parallel-builds core, upto-auto build, and h4pedant.
+- TASK_12 — landed 2026-07-31: instances build wiring and int/real/rat seed lemmas and split rules; TASK_12 acceptance criteria re-verified against source files, standalone instances selftest, parallel-builds core, upto-auto build, and h4pedant.
