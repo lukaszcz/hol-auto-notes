@@ -38,4 +38,4 @@ None; Phase 5 is complete.
 - TASK_12 — landed 2026-07-31; acceptance criteria verified.
 - TASK_13 — landed 2026-07-31; acceptance criteria verified.
 - TASK_14 — landed 2026-07-31; re-verified against TASK_14 and sources: 54 lemmas, two oops, both level-2 suites, upto-auto build, and h4pedant pass; goal 47 remains the documented upstream NNF-expansion gap.
-- TASK_15 — landed 2026-07-31; twelve Docfiles and examples verified, consumer audit closed, both upto-auto and full selftest gates green, and Phase 5 gate recorded.
+- TASK_15 — landed 2026-07-31; re-verified twelve Docfiles/examples, consumer audit, both build gates, and the Phase 5 gate against current sources.
