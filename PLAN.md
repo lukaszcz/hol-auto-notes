@@ -517,32 +517,41 @@ revision `406b4efd67e1`; the resulting public contracts are frozen in
   instance bounded follow-up work.
 
 - **D59:** *(2026-07-30, Phase 5)* **Goal-level splitting**: the
-  `min`/`max`/`abs`/nat-subtraction/`div`/`mod` elimination layer runs
-  as genuine tactic preprocessing on the real goal (splitLib-driven
-  P-form splits; div/mod with literal divisors by fact-augmentation),
-  not as a port of the mirrored `pre_decomp`/`pre_tac` pair; in-engine
-  `≠`-splitting (`neq_limit`) is kept in both replay styles.  Details:
-  `PLAN_phase_5.md` §0, §5.
+  operator-elimination layer (`min`/`max`/`abs`/nat subtraction/
+  `div`/`mod`) runs as genuine tactic preprocessing on the real goal.
+  It negates the conclusion into the premises, repeatedly applies
+  splitLib-driven P-form split rules, augments literal-divisor
+  `div`/`mod` terms with facts, then NNF-flattens before certificate
+  search and replay.  In-engine `≠`-splitting (`neq_limit`) remains in
+  both replay styles for the forward path.  This replaces the fragile
+  mirrored `pre_decomp`/`pre_tac` implementations and lets registered
+  split rules extend preprocessing automatically.
 - **D60:** *(2026-07-30, Phase 5)* **Two directories + live registry**
   (revises §8.2's "persistent registry, ThmSetData-backed"):
-  `src/auto/linarith` = engine + registry + surface + num instance,
-  pre-boss deps, built before `auto/clasimp`;
-  `src/auto/linarith/instances` = int/real/rat instances + missing
-  lemmas, parallel band, self-registering at load into an in-memory
-  registry (instance records contain closures; D46 precedent).  The
-  D56 cache edits reference only the core; the solver reads the
-  registry and `[arith]` set dynamically.
+  `src/auto/linarith` contains the engine, decomposition, replay,
+  in-memory registry, theorem sets, public surface and num instance.
+  It has pre-boss dependencies and builds between `auto/blast` and
+  `auto/clasimp`.  `src/auto/linarith/instances` contains the int,
+  real and rat modules and missing lemmas in the parallel band.  The
+  modules self-register at load because instance records contain ML
+  closures; theorem sets remain ThmSetData-persistent.  Clasimp and
+  aesop reference only the core and read the registry dynamically, so
+  they strengthen when instance modules load.
 - **D61:** *(2026-07-30, Phase 5)* **Attributes `[arith]` +
   `[arith_split]`**: settypes `"arith"` (facts) and `"arith_split"`
-  (P-form split rules, shape-validated), Symtab-keyed with REMOVE
-  support and removal functions; per-invocation `Split th` adds a
-  split rule; not Isabelle's `linarith_split` name.
-- **D62:** *(2026-07-30, Phase 5)* **Surface**: `LINARITH_TAC`,
-  `SIMPLE_LINARITH_TAC`, `CFG_LINARITH_TAC` (config
-  `{neq_limit, split_limit}`, defaults 9/9), `LINARITH_PROVE`,
-  `LINARITH_CONV`, `LINARITH_ss`, `linarith_solver` (slot string
-  `"lin_arith"`), `register_instance`, set accessors/removers,
-  `clear_linarith_caches`.  No global mutable limit refs.
+  (shape-validated P-form split rules) are Symtab-keyed with REMOVE
+  support.  `remove_arith` and `remove_arith_split` provide deletion;
+  plain per-invocation theorems are facts and `Split th` contributes a
+  split rule for that call.  The split attribute is not named
+  `linarith_split`.
+- **D62:** *(2026-07-30, Phase 5)* **Full public surface with explicit
+  configuration**: `LINARITH_TAC` is close-or-fail with full
+  preprocessing; `SIMPLE_LINARITH_TAC` omits operator splitting; and
+  `CFG_LINARITH_TAC` takes `{neq_limit, split_limit}` (defaults 9/9).
+  The surface also includes `LINARITH_PROVE`, `LINARITH_CONV`,
+  `LINARITH_ss`, `linarith_solver` (slot string `"lin_arith"`),
+  instance registration, theorem-set accessors/removers and
+  `clear_linarith_caches`.  Limits are explicit, not mutable globals.
 
 Overarching (owner clarification): judge every design by resulting tactic
 strength, not by resemblance to Isabelle's user syntax.
@@ -560,7 +569,8 @@ src/auto/
   blast/       -- tableau prover (Phase 2)
   clasimp/     -- AUTO/FORCE/FASTFORCE/CLARSIMP, [iff] (Phase 3)
   aesop/       -- best-first engine (Phase 4)
-  linarith/    -- generic linear arith, LINARITH_TAC (Phase 5, D55)
+  linarith/    -- generic engine, surface and num instance (Phase 5)
+    instances/ -- int, real and rat instances (parallel band, D60)
 ```
 
 Design constraints making the layer portable to full integration (D10):
@@ -967,57 +977,56 @@ All of these take the shared marker vocabulary (`Intro th`, `Simp th`
 `AUTO_TAC [SIntro foo, Split listTheory.list_case_split]` plays the role
 of `auto intro!: foo split: ...`.
 
-<h2 id="8-phase-5--generic-linear-arithmetic-and-arith_tac-srcautolinarith-d6">
+<h2 id="8-phase-5--generic-linear-arithmetic-linarith_tac">
 8. Phase 5 — Generic linear arithmetic: <code>LINARITH_TAC</code>
-(<code>src/auto/linarith/</code>) (D6, D55–D56)
+(<code>src/auto/linarith/</code>) (D6, D55–D56, D59–D62)
 </h2>
 
 **Detailed implementation plan: `PLAN_phase_5.md` (2026-07-30; owner
-decisions D59–D62; research: `research/phase5-*.md`).**  It revises
-this sketch in two respects: splitting is goal-level, not a
-`pre_decomp`/`pre_tac` mirror port (D59), and the instance registry is
-an in-memory registry with a separate parallel-band
-`src/auto/linarith/instances` directory, not ThmSetData-persisted
-records (D60).
+decisions D59–D62; research: `research/phase5-*.md`).**
 
-1. **Core engine**: port of the `Fast_Lin_Arith` functor
-   (`fast_lin_arith.ML`): untrusted Fourier–Motzkin over integer-scaled
-   `lineq` records with `injust` justification trees (Farkas multipliers:
-   `Asm | Nat | LessD | NotLessD | Multiplied | Added`); kernel replay of
-   the certificate (`mkthm`: monotone addition, scaling, simplification);
-   `≠`-elimination by case split bounded by a `neq_limit`; discreteness
-   flags for nat/int rounding (`<` ↦ `≤ −1`).
-2. **Instance records** instead of type classes (the established HOL4
-   idiom, cf. `Normalizer`): a record packaging the ordered-structure
-   constants, literal handling, and the lemma kit `mkthm` needs; shipped
-   instances: `num`, `int`, `real`, `rat`; user-registrable (persistent
-   registry, ThmSetData-backed).
-3. **Preprocessing layer**: port of `lin_arith.ML` — atom decomposition
-   with coefficient extraction; `add_inj_const`-style handling of
-   injections (`&` : num→int, `real_of_int`, …); bounded pre-splitting of
-   `min/max/abs`, nat subtraction, `div/mod` (split-theorem driven, reuses
-   the §5 splitter machinery where applicable).
-4. **Simp integration**: the engine wrapped as (a) a type-generic reducer
-   (`LINARITH_ss`, superseding nat-only `ARITH_ss` — swapped in as the
-   `srw_ss` default only at promotion, D10) and (b) an unsafe solver for
-   side conditions (§5.3), with the context-filtering + caching pattern of
-   `numSimps.CTXT_ARITH`/`Cache`.  Per D56 the solver and the `[arith]`
-   facts enter the D28 clasimp cache and the D50 `aesop_ss` by default,
-   so the whole clasimp family and aesop normalisation inherit them;
-   distribution simpsets are untouched until promotion.
-5. **Tactic surface (D55)**: `LINARITH_TAC` (full splitting) plus the
-   ThmSetData-backed `[arith]` fact set inserted before running.  No
-   `arith_data.ML` port: no extensible tactic registry and no
-   dispatching `ARITH_TAC` — escalation to `intLib.ARITH_TAC`/
-   `COOPER_TAC` (§9, D57) or the real backends is the user's explicit
-   call.  `DECIDE` and the existing
-   `numLib`/`intLib` `ARITH_TAC`s are untouched (no shadowing).
-   Strength-parity accounting for Isabelle's `arith` is per goal class
-   (§11 Benchmarking).
+**Status (2026-07-31): delivered; final phase gate and consumer audit
+complete.**
 
-Certificate-checking stays LCF-style proof-producing (reflection deferred
-to the later verified-QE phase, per D1/D6; cf. Chaieb & Nipkow JAR 2008 on
-the trade-off).
+1. **Core engine**: port `Fast_Lin_Arith` as an untrusted
+   Fourier–Motzkin search over integer-scaled linear inequalities and
+   Farkas-certificate `injust` trees.  Kernel replay checks monotone
+   addition, positive scaling, discreteness and bounded `≠` case
+   splitting in both tactic and forward styles.
+2. **Two-directory instance design (D60)**: the pre-boss core contains
+   decomposition, search, replay, the live in-memory registry, theorem
+   sets, the public surface and the num instance.  The parallel-band
+   `linarith/instances` directory contains self-registering int, real
+   and rat modules.  Instance records package decomposition closures,
+   literal handling, replay lemmas, normalization, split rules and
+   div/mod facts.  The theorem sets persist through ThmSetData; records
+   cannot because they contain ML closures.
+3. **Goal preprocessing (D59)**: insert `[arith]` facts, negate the
+   conclusion into the assumptions, relevance-filter, repeatedly apply
+   `[arith_split]`, per-call `Split` rules and instance seeds through
+   splitLib, augment literal-divisor div/mod facts, then NNF-flatten.
+   The `split_limit` bounds both splitting and augmentation.  Forward
+   conversion and solver paths start below this layer.
+4. **Attributes (D61)**: `[arith]` stores facts and `[arith_split]`
+   stores shape-validated P-form split rules.  Both are Symtab-keyed
+   with removal support.  Plain tactic arguments insert facts;
+   `Split th` supplies an invocation-local split rule.
+5. **Public surface (D62)**: full `LINARITH_TAC`, no-operator-splitting
+   `SIMPLE_LINARITH_TAC`, config-explicit `CFG_LINARITH_TAC`, forward
+   `LINARITH_PROVE`, prove-or-disprove `LINARITH_CONV`, `LINARITH_ss`,
+   the `"lin_arith"` unsafe solver, registration/set accessors and
+   cache clearing.  Config defaults are `neq_limit = 9` and
+   `split_limit = 9`; there are no mutable global limit references.
+6. **Simp integration (D56)**: the generic cached reducer and unsafe
+   solver read `[arith]` and the registry dynamically.  Clasimp and
+   aesop include the solver by default, so loading an instance module
+   strengthens them without rebuilding a simpset.  Distribution
+   simpsets remain untouched until promotion.
+
+There is no `arith_data.ML` port, tactic registry or dispatching
+`ARITH_TAC` (D55).  Existing arithmetic tactics and `DECIDE` remain
+untouched.  Certificate checking stays LCF-style proof-producing;
+reflection remains deferred to the later verified-QE phase.
 
 ## 9. Phase 6 — `PRESBURGER_TAC` (`src/auto/presburger/`) (D7)
 
@@ -1294,6 +1303,19 @@ rule-by-rule — misclassified "safe" rules are the classic way clasets rot.
   introduced no tab, whitespace, Unicode, or line-length violation.
   `git diff --check` and the committed-source `.agent-files` reference
   audit were also clean.
+- **2026-07-31, Phase 5:** both
+  `bin/build -t --seq=tools/sequences/upto-auto` and the explicit
+  `bin/build -F -t` exited 0 and ended `Hol built successfully.`  The
+  full gate built the integer, real, and rational instances and their
+  selftests, processed all 1,684 Docfiles, and rebuilt the help database.
+  The supported documentation fallback reported that `pandoc` was absent
+  and wrote the mdbook Markdown mirror.  The live-consumer audit covered
+  the frozen public surface, registries and injections, theorem sets and
+  removers, preprocessing hooks and `Split` markers, tracing, replay,
+  caches, and clasimp/Aesop solver wiring.  Two dead private helpers were
+  removed, and a persistent round-trip test now consumes
+  `remove_arith_split`.  All twelve linarith documentation examples were
+  also checked together in a temporary theory build.
 
 ### Promotion (Phase 9, gated on the layer proving itself)
 
