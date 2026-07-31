@@ -8,8 +8,8 @@
 - TASK_04 — done (verified against TASK_04; build, decomp selftests, and h4pedant pass)
 - TASK_05 — done (re-verified against TASK_05/source files on 2026-07-31; all num seeds, split-shape checks, norm tests, build, selftests, and h4pedant pass)
 - TASK_06 — done (verified against TASK_06; replay golden tests, upto-auto build, and h4pedant pass; injection fallback explicitly deferred as allowed)
-- TASK_07 — unblocked (not started)
-- TASK_08 — blocked (needs 07)
+- TASK_07 — done (verified against TASK_07; forward/tactic replay tests, upto-auto build, and h4pedant pass)
+- TASK_08 — unblocked (not started)
 - TASK_09 — blocked (needs 08)
 - TASK_10 — blocked (needs 09)
 - TASK_11 — blocked (needs 10)
@@ -20,7 +20,7 @@
 
 ## 2. Next unblocked task
 
-TASK_07.md
+TASK_08.md
 
 ## 3. Completion log
 
@@ -30,3 +30,4 @@ TASK_07.md
 - TASK_04 — landed 2026-07-30: registry-driven decomposition, polynomial normalization, injection handling, and selftests; TASK_04 acceptance criteria verified, including the upto-auto build and h4pedant.
 - TASK_05 — landed 2026-07-31: num seed lemmas, arith-split rules, num instance kit, normalization/divmod tests, and registration wiring; acceptance criteria re-verified against sources, with upto-auto build, selftests, and h4pedant passing.
 - TASK_06 — landed 2026-07-31: atom generalization, kernel replay, and golden coverage for all constructors; acceptance criteria verified against sources, with the allowed injection-fallback deferral explicitly recorded, upto-auto build, selftests, and h4pedant passing.
+- TASK_07 — landed 2026-07-31: forward and tactic replay with shared by-type disequality splitting; acceptance criteria verified against sources, with permutation and Tactical.VALID tests, upto-auto build, and h4pedant passing.
