@@ -15,12 +15,12 @@
 - TASK_11 — done
 - TASK_12 — done
 - TASK_13 — done
-- TASK_14 — unblocked (in progress; reopened: core selftest does not run the strength corpus)
-- TASK_15 — blocked (depends on TASK_14)
+- TASK_14 — done
+- TASK_15 — unblocked
 
 ## 2. Next unblocked task
 
-TASK_14.md
+TASK_15.md
 
 ## 3. Completion log
 
@@ -37,4 +37,4 @@ TASK_14.md
 - TASK_11 — landed 2026-07-31; acceptance criteria verified.
 - TASK_12 — landed 2026-07-31; acceptance criteria verified.
 - TASK_13 — landed 2026-07-31; acceptance criteria verified.
-- TASK_14 — landed 2026-07-31; build and instance strength suite pass, but verification found the core selftest has no strength-corpus run, so the task is reopened.
+- TASK_14 — landed 2026-07-31; re-verified against TASK_14 and sources: vendored 54-goal corpus, core/instance level-2 suites, upto-auto build, and style checks pass; goal 47 is retained as the precisely documented upstream `oops` known gap (NNF expansion exceeds the bounded preprocessing budget).
