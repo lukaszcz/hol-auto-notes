@@ -11,8 +11,8 @@
 - TASK_07 — done (verified against TASK_07; forward/tactic replay tests, upto-auto build, and h4pedant pass)
 - TASK_08 — done (verified against TASK_08/source files; upto-auto build, public-surface selftests, and h4pedant pass)
 - TASK_09 — done (verified against TASK_09; upto-auto build, full num battery, bounded pipeline tests, and h4pedant pass)
-- TASK_10 — unblocked (not started)
-- TASK_11 — blocked (needs 10)
+- TASK_10 — done (verified against TASK_10; reducer/cache selftests and upto-auto build pass)
+- TASK_11 — unblocked (not started)
 - TASK_12 — unblocked (not started)
 - TASK_13 — blocked (needs 12, 10)
 - TASK_14 — blocked (needs 13)
@@ -20,7 +20,7 @@
 
 ## 2. Next unblocked task
 
-TASK_10.md
+TASK_11.md
 
 ## 3. Completion log
 
@@ -33,3 +33,4 @@ TASK_10.md
 - TASK_07 — landed 2026-07-31: forward and tactic replay with shared by-type disequality splitting; acceptance criteria verified against sources, with permutation and Tactical.VALID tests, upto-auto build, and h4pedant passing.
 - TASK_08 — landed 2026-07-31: core public linarith surface and num registration; TASK_08 acceptance criteria verified against source files, with public-surface selftests, upto-auto build, and h4pedant passing.
 - TASK_09 — landed 2026-07-31: D59 preprocessing pipeline, configurable/full tactics, and num battery; acceptance criteria verified against source files, with forward no-preprocessing checks, bounded split/divmod tests, upto-auto build, and h4pedant passing.
+- TASK_10 — landed 2026-07-31: LINARITH_ss, cached reducer, and lin_arith solver; TASK_10 acceptance criteria verified against source files, reducer/cache selftests, and upto-auto build.
