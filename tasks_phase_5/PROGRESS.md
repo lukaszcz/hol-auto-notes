@@ -6,7 +6,7 @@
 - TASK_02 — done (verified against TASK_02; build and unit selftests pass)
 - TASK_03 — done (re-verified against TASK_03; upto-auto build, theory tests, selftests, and h4pedant pass)
 - TASK_04 — done (verified against TASK_04; build, decomp selftests, and h4pedant pass)
-- TASK_05 — done (re-verified against TASK_05 and source files on 2026-07-31; upto-auto build, selftests, and h4pedant pass)
+- TASK_05 — done (re-verified against TASK_05/source files on 2026-07-31; all num seeds, split-shape checks, norm tests, build, selftests, and h4pedant pass)
 - TASK_06 — unblocked (not started)
 - TASK_07 — blocked (needs 06)
 - TASK_08 — blocked (needs 07)
