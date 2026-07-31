@@ -37,4 +37,4 @@ TASK_15.md
 - TASK_11 — landed 2026-07-31; acceptance criteria verified.
 - TASK_12 — landed 2026-07-31; acceptance criteria verified.
 - TASK_13 — landed 2026-07-31; acceptance criteria verified.
-- TASK_14 — landed 2026-07-31; re-verified against TASK_14 and sources: vendored 54-goal corpus, core/instance level-2 suites, upto-auto build, and style checks pass; goal 47 is retained as the precisely documented upstream `oops` known gap (NNF expansion exceeds the bounded preprocessing budget).
+- TASK_14 — landed 2026-07-31; re-verified against TASK_14 and sources: 54 lemmas, two oops, both level-2 suites, upto-auto build, and h4pedant pass; goal 47 remains the documented upstream NNF-expansion gap.
