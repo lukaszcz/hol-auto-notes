@@ -9,8 +9,8 @@
 - TASK_05 — done (re-verified against TASK_05/source files on 2026-07-31; all num seeds, split-shape checks, norm tests, build, selftests, and h4pedant pass)
 - TASK_06 — done (verified against TASK_06; replay golden tests, upto-auto build, and h4pedant pass; injection fallback explicitly deferred as allowed)
 - TASK_07 — done (verified against TASK_07; forward/tactic replay tests, upto-auto build, and h4pedant pass)
-- TASK_08 — unblocked (not started)
-- TASK_09 — blocked (needs 08)
+- TASK_08 — done (verified against TASK_08/source files; upto-auto build, public-surface selftests, and h4pedant pass)
+- TASK_09 — unblocked (not started)
 - TASK_10 — blocked (needs 09)
 - TASK_11 — blocked (needs 10)
 - TASK_12 — blocked (needs 09)
@@ -20,7 +20,7 @@
 
 ## 2. Next unblocked task
 
-TASK_08.md
+TASK_09.md
 
 ## 3. Completion log
 
@@ -31,3 +31,4 @@ TASK_08.md
 - TASK_05 — landed 2026-07-31: num seed lemmas, arith-split rules, num instance kit, normalization/divmod tests, and registration wiring; acceptance criteria re-verified against sources, with upto-auto build, selftests, and h4pedant passing.
 - TASK_06 — landed 2026-07-31: atom generalization, kernel replay, and golden coverage for all constructors; acceptance criteria verified against sources, with the allowed injection-fallback deferral explicitly recorded, upto-auto build, selftests, and h4pedant passing.
 - TASK_07 — landed 2026-07-31: forward and tactic replay with shared by-type disequality splitting; acceptance criteria verified against sources, with permutation and Tactical.VALID tests, upto-auto build, and h4pedant passing.
+- TASK_08 — landed 2026-07-31: core public linarith surface and num registration; TASK_08 acceptance criteria verified against source files, with public-surface selftests, upto-auto build, and h4pedant passing.
