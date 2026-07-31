@@ -28,4 +28,4 @@ TASK_06.md
 - TASK_02 — landed 2026-07-30: linarithSolve FM core, certificates, decomposition, and unit tests; TASK_02 acceptance criteria verified, including the upto-auto build, all unit selftests, and style checks.
 - TASK_03 — landed 2026-07-30: linarithData registry, theorem sets, trace/config plumbing, and persistence tests; re-verified against TASK_03 and code sources, with upto-auto build, theory round-trip tests, selftests, and h4pedant passing.
 - TASK_04 — landed 2026-07-30: registry-driven decomposition, polynomial normalization, injection handling, and selftests; TASK_04 acceptance criteria verified, including the upto-auto build and h4pedant.
-- TASK_05 — landed 2026-07-31: num seed lemmas, arith-split rules, num instance kit, normalization/divmod tests, and registration wiring; TASK_05 acceptance criteria verified against source, with upto-auto build and h4pedant passing.
+- TASK_05 — landed 2026-07-31: num seed lemmas, arith-split rules, num instance kit, normalization/divmod tests, and registration wiring; re-verified against source on 2026-07-31, with upto-auto build, selftests, and h4pedant passing.
