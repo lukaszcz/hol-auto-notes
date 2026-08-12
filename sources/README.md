@@ -73,3 +73,23 @@ Theory files (cited with line numbers or as rule-corpus guides):
 | `src/HOL/List.thy` | seeding-corpus guide |
 | `src/HOL/Map.thy` | seeding-corpus guide |
 | `src/HOL/Examples/Groebner_Examples.thy` | ALGEBRA_TAC/RING_TAC benchmark corpus |
+| `src/HOL/ex/Arith_Examples.thy` | LINARITH_TAC strength corpus |
+
+Added 2026-08-10 for Phase 8 (same pinned commit; cited by
+`../PLAN_phase_8.md`):
+
+| File | Cited for |
+|---|---|
+| `src/HOL/Product_Type.thy` | `pairAutoSeed` rule-corpus guide |
+| `src/HOL/Sum_Type.thy` | `sumAutoSeed` rule-corpus guide |
+| `src/HOL/Option.thy` | `optionAutoSeed` rule-corpus guide |
+| `src/HOL/Nat.thy` | `arithmeticAutoSeed` rule-corpus guide |
+| `src/HOL/Orderings.thy` | arithmetic/order rule shapes |
+| `src/HOL/Int.thy` | `integerAutoSeed` rule-corpus guide |
+| `src/HOL/Real.thy` | `realAutoSeed` rule-corpus guide |
+| `src/HOL/String.thy` | `stringAutoSeed` rule-corpus guide |
+| `src/HOL/Finite_Set.thy` | finite-set and finite-map rule shapes |
+| `src/HOL/Relation.thy` | relation/set rule shapes |
+| `src/HOL/ex/Classical.thy` | classical benchmark corpus |
+| `src/HOL/ex/Set_Theory.thy` | set benchmark corpus |
+| `src/HOL/ex/PresburgerEx.thy` | Presburger benchmark corpus |

@@ -552,6 +552,39 @@ revision `406b4efd67e1`; the resulting public contracts are frozen in
   `LINARITH_ss`, `linarith_solver` (slot string `"lin_arith"`),
   instance registration, theorem-set accessors/removers and
   `clear_linarith_caches`.  Limits are explicit, not mutable globals.
+- **D63:** *(2026-08-06, Phase 8)* **Seed all thirteen source theories in
+  two benchmark-gated waves**: bool is re-audited; pair, sum, option, list,
+  pred_set and arithmetic form wave 1; finite_map, integer, real, string,
+  rich_list and sorting form wave 2.
+- **D64:** *(2026-08-06, Phase 8)* **One post-boss seed theory per source
+  theory plus `autoSeed`**: the umbrella has all twelve new seeds and the
+  existing `clasetSeed` as parents.  The per-theory file is Phase 9's
+  promotion unit.
+- **D65:** *(2026-08-06, Phase 8)* **Safe classifications are checked by an
+  automated inversion audit** over the stored, preprocessed rules.  Audit
+  failures require explicit dated waivers with reasons; stale waivers fail
+  the selftest and waiver counts are published in `PARITY.md`.
+- **D66:** *(2026-08-06, Phase 8)* **Benchmarks live in the dedicated
+  post-boss `src/auto/benchmarks/` directory** with a shared data-driven
+  harness, level-1 representative slices and exhaustive level-2 corpora.
+- **D67:** *(2026-08-06, Phase 8)* **The pinned Isabelle source is parity
+  ground truth**: each corpus entry records the one-call method that closes
+  it upstream.  HOL4 has absolute budgets; no cross-system timing claim is
+  made.
+- **D68:** *(2026-08-06, Phase 8)* **Corpus goals gate only their mapped
+  Isabelle-equivalent tactic**.  The corpus combines translated examples,
+  mechanically selected library one-liners and existing HOL4 arithmetic
+  corpora; a wider tactic battery is recorded but never gated.
+- **D69:** *(2026-08-06, Phase 8; closes D58's hook)* **Ship named
+  `algebra_simps` and `field_simps` collections** as ancestry-persistent,
+  removable theorem sets with stateful ssfrag accessors, but install them in
+  no default simpset.
+- **D70:** *(2026-08-06, Phase 8)* **Parity uses exhaustive exact
+  accounting**: every goal is solved by its mapped tactic or appears in a
+  dated, cause-classified shortfall register.  Both the solved set and the
+  shortfall set are selftest assertions, and generated `src/auto/PARITY.md`
+  is the committed comparison record.  A family claims parity only with no
+  `under-iteration` entries.
 
 Overarching (owner clarification): judge every design by resulting tactic
 strength, not by resemblance to Isabelle's user syntax.
@@ -571,6 +604,8 @@ src/auto/
   aesop/       -- best-first engine (Phase 4)
   linarith/    -- generic engine, surface and num instance (Phase 5)
     instances/ -- int, real and rat instances (parallel band, D60)
+  seeds/       -- per-theory opt-in seeds, audit and collections (Phase 8)
+  benchmarks/  -- parity corpora, exact-accounting harness (Phase 8)
 ```
 
 Design constraints making the layer portable to full integration (D10):
@@ -1102,6 +1137,11 @@ record.
 
 ### Seeding (Phase 8, continuous from Phase 1)
 
+**Status (2026-08-11): delivered and gate-verified under D63--D70.**  The
+detailed, requirement-level implementation record is `PLAN_phase_8.md`;
+both seed waves and the exhaustive benchmark corpus passed the Phase-8
+boundary gate.
+
 Theory-by-theory rule corpus in seed theories: `bool`, `pair`, `sum`,
 `option`, `list`, `pred_set`, `finite_map`, `arithmetic`, `integer`,
 `real`, `string`, `rich_list`, `sorting`, …  Method: (a) mine Isabelle's
@@ -1316,6 +1356,15 @@ rule-by-rule — misclassified "safe" rules are the classic way clasets rot.
   removed, and a persistent round-trip test now consumes
   `remove_arith_split`.  All twelve linarith documentation examples were
   also checked together in a temporary theory build.
+- **2026-08-11, Phase 8:** focused seed, child-theory, benchmark, blast,
+  and integer selftests passed.  The exhaustive level-2 benchmark ran the
+  874-goal corpus twice, reproduced `PARITY.md` byte-for-byte, and found
+  no under-iteration entries; the seed inversion and TypeBase-overlap
+  audits passed with no waivers.  `h4pedant`, `git diff --check`,
+  `bin/build -t --seq=tools/sequences/upto-auto`,
+  `bin/build -t --seq=tools/sequences/upto-parallel`, and the explicit
+  `bin/build -F -t` all exited 0; the full build processed 43,752 help
+  entries and ended `Hol built successfully.`
 
 ### Promotion (Phase 9, gated on the layer proving itself)
 

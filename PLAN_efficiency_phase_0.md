@@ -301,9 +301,11 @@ At first demand, `init_state` replays both and then calls
 `catch_up_typebase` unconditionally a third time.
 
 With no intervening claset update, the later sweeps are idempotent for pure,
-deterministic contributions: `add_tyinfo_rule` tests `has_decls` by canonical
-theorem before adding. They nevertheless re-run every contribution over every
-`TypeBase` entry and repeat canonicalisation-based membership checks.
+deterministic contributions: `add_tyinfo_rule` uses
+`List.exists same_class (get_decls decls th)`, a canonical-theorem lookup
+refined by rule kind and safety, before adding. They nevertheless re-run every
+contribution over every `TypeBase` entry and repeat canonicalisation-based
+membership checks.
 
 Simply declining to queue pre-initialization sweeps is not equivalent. A
 queued claset modification can occur between a registration and first demand;
