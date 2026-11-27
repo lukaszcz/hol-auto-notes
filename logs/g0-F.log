@@ -1,2316 +1,0 @@
-*** Using kernel spec --stdknl from earlier build command;
-    use one of --expk, --stdknl, --otknl, --trknl to override
-Cleaning out /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-/home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj cleaned
-[1mBuilding directory tools/check-builds [21 Nov, 21:34:48]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory tools/Holmake/tests/recursiveclean [21 Nov, 21:34:48]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/recursiveclean built successfully.
-[1mBuilding directory tools/Holmake/tests/dashn_works [21 Nov, 21:34:48]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/dashn_works built successfully.
-[1mBuilding directory tools/set_mtime [21 Nov, 21:34:48]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory tools/mlyacc/mlyacclib [21 Nov, 21:34:49]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/portableML/poly [21 Nov, 21:34:49]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/portableML [21 Nov, 21:34:49]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory tools/quote-filter [21 Nov, 21:34:49]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/quote-filter built successfully.
-[1mBuilding directory src/portableML/monads [21 Nov, 21:34:49]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/portableML/rawtheory [21 Nov, 21:34:49]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/portableML/json [21 Nov, 21:34:49]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/portableML/poly/concurrent [21 Nov, 21:34:49]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/portableML/testsrc [21 Nov, 21:34:49]
-[0mScanned 4 directories
-Starting work on all
-all                                                         (2s)             OK
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/portableML/testsrc built successfully.
-[1mBuilding directory src/prekernel [21 Nov, 21:34:52]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/0 [21 Nov, 21:34:52]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/thm [21 Nov, 21:34:52]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/tracing [21 Nov, 21:34:53]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/tracing/no [21 Nov, 21:34:53]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/postkernel [21 Nov, 21:34:53]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/postkernel/prooftrace [21 Nov, 21:34:53]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/parse [21 Nov, 21:34:53]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory tools/Holmake/tests/badincludes [21 Nov, 21:34:53]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/badincludes built successfully.
-[1mBuilding directory src/opentheory [21 Nov, 21:34:53]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/bool [21 Nov, 21:34:53]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/1 [21 Nov, 21:34:54]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/proofman [21 Nov, 21:34:54]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/proofman/tests [21 Nov, 21:34:54]
-[0mScanned 2 directories
-Starting work on gh725
-gh725                                                       (0s)             OK
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/proofman/tests built successfully.
-[1mBuilding directory src/proofman/interactive_tests [21 Nov, 21:34:54]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/proofman/interactive_tests built successfully.
-[1mBuilding directory tools/Holmake/tests/preexec [21 Nov, 21:34:54]
-[0mExecuting /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/preexec/.hol_preexec:
-  HOLORIG=/home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/preexec /bin/rm -f sibling/sibling-tgt
-Executing /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/preexec/sibling/.hol_preexec:
-  HOLORIG=/home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/preexec echo test > sibling-tgt
-Scanned 2 directories
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/preexec built successfully.
-[1mBuilding directory tools/Holmake/tests/parallel_tests [21 Nov, 21:34:54]
-[0mScanned 112 directories
-Starting work on all
-Starting work on test
-Starting work on all
-test                  $(HOLDIR)/tools/Holmake/tests/holdep  (0s)             OK
-all             $(HOLDIR)/tools/Holmake/tests/quote-filter  (0s)             OK
-Starting work on check
-Starting work on test
-all                                      $(proj2)/heaptest  (0s)             OK
-Starting work on all
-check                $(HOLDIR)/tools/Holmake/tests/hollogs  (0s)             OK
-Starting work on all
-test                  $(HOLDIR)/tools/Holmake/tests/holdep  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/holdep                           (0.012s)
-Starting work on check
-all             $(HOLDIR)/tools/Holmake/tests/quote-filter  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/quote-filter                     (0.012s)
-Starting work on test
-all                                      $(proj2)/heaptest  (0s)             OK
-Finished $(proj2)/heaptest                                              (0.027s)
-check                $(HOLDIR)/tools/Holmake/tests/hollogs  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/hollogs                          (0.011s)
-Starting work on test1
-Starting work on test2
-test1          $(HOLDIR)/tools/Holmake/tests/commandmacros  (0s)             OK
-Starting work on test1
-test    $(HOLDIR)/tools/Holmake/tests/commandmacros/subdir  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/commandmacros/subdir             (0.006s)
-Starting work on test2
-test2       $(HOLDIR)/tools/Holmake/tests/dupcommands/sub2  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/dupcommands/sub2                 (0.003s)
-Starting work on gen_call_count_test
-test2          $(HOLDIR)/tools/Holmake/tests/commandmacros  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/commandmacros                    (0.012s)
-Starting work on all
-test1       $(HOLDIR)/tools/Holmake/tests/dupcommands/sub1  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/dupcommands/sub1                 (0.004s)
-Starting work on final_test
-gen_call_count_test $(HOLDIR)/.../tests/indepchildren/base  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/indepchildren/base               (0.003s)
-all                                        $(proj1)/subdir  (0s)             OK
-Finished $(proj1)/subdir                                                (0.002s)
-Starting work on test_callcount
-Starting work on all
-final_test       $(HOLDIR)/tools/Holmake/tests/dupcommands  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/dupcommands                      (0.002s)
-test_callcount $(HOLDIR)/tools/Holmake/tests/indepchildren  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/indepchildren                    (0.002s)
-Starting work on test1
-Starting work on test2
-all             $(HOLDIR)/tools/Holmake/tests/varextension  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/varextension                     (0.002s)
-Starting work on test3
-test1               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
-test2               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
-Starting work on test4
-Starting work on test5
-test4               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
-Starting work on test6
-test3               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
-test5               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
-Starting work on test7
-Starting work on test8
-test6               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
-test7               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
-test8               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/wildcard                         (0.016s)
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/parallel_tests built successfully.
-[1mBuilding directory tools/Holmake/tests/repl [21 Nov, 21:34:55]
-[0mHolmake: HOL state-file already set; ignoring earlier spec
-Scanned 2 directories
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/repl built successfully.
-[1mBuilding directory src/1/theory_tests [21 Nov, 21:34:55]
-[0mHolmake: HOL state-file already set; ignoring earlier spec
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/1/theory_tests built successfully.
-[1mBuilding directory src/compute/src [21 Nov, 21:34:55]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/HolSat/sat_solvers/minisat [21 Nov, 21:34:55]
-[0mBuilding minisat (release)
-Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/HolSat/sat_solvers/zc2hs [21 Nov, 21:34:55]
-[0mmake: Nothing to be done for 'all'.
-Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/HolSat [21 Nov, 21:34:55]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/taut [21 Nov, 21:34:55]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory tools/Holmake/tests/incs_vs_sigobj/dir2 [21 Nov, 21:34:55]
-[0mScanned 2 directories
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/incs_vs_sigobj/dir2 built successfully.
-[1mBuilding directory src/marker [21 Nov, 21:34:55]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/q [21 Nov, 21:34:55]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/combin [21 Nov, 21:34:55]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/lite [21 Nov, 21:34:55]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/refute [21 Nov, 21:34:55]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/simp/src/poly [21 Nov, 21:34:56]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/simp/src [21 Nov, 21:34:56]
-[0mStarting work on split-lifecycle
-Starting work on fresh-load-regressions
-Starting work on api-audit
-fresh-load-regressions                                      (0s)             OK
-Starting work on simp-ext
-simp-ext                                                   (15s)             OK
-Starting work on split-persistence
-api-audit                                                  (21s)             OK
-Starting work on fresh-load-regressions
-split-persistence                                          (13s)             OK
-Starting work on native-extension
-fresh-load-regressions                                     (12s)             OK
-Starting work on split-registration
-split-registration                                          (0s)             OK
-Starting work on exclusion-contracts
-exclusion-contracts                                         (0s)             OK
-Starting work on traversal-contracts
-traversal-contracts                                         (0s)             OK
-Starting work on standard-recipes
-standard-recipes                                            (3s)             OK
-Starting work on split-registration
-split-registration                                          (2s)             OK
-Starting work on exclusion-contracts
-native-extension                                           (13s)             OK
-Starting work on congruence-ext
-exclusion-contracts                                         (2s)             OK
-Starting work on traversal-contracts
-congruence-ext                                              (2s)             OK
-Starting work on type-boundaries
-traversal-contracts                                         (2s)             OK
-Starting work on traverse-ext
-type-boundaries                                             (1s)             OK
-Starting work on replay-order
-replay-order                                                (0s)             OK
-Starting work on cond-rewr-ext
-traverse-ext                                                (0s)             OK
-Starting work on replay-order
-cond-rewr-ext                                               (0s)             OK
-replay-order                                                (0s)             OK
-split-lifecycle                                            (56s)             OK
-Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/metis [21 Nov, 21:36:08]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/meson/src [21 Nov, 21:36:09]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/IndDef [21 Nov, 21:36:09]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/basicProof [21 Nov, 21:36:09]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/basicProof/theory_tests [21 Nov, 21:36:09]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/basicProof/theory_tests built successfully.
-[1mBuilding directory tools/Holmake/tests/dumpheap_resume [21 Nov, 21:36:09]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/dumpheap_resume built successfully.
-[1mBuilding directory src/relation [21 Nov, 21:36:09]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/quotient/src [21 Nov, 21:36:09]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/coretypes [21 Nov, 21:36:09]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/tfl/src [21 Nov, 21:36:10]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/num/theories [21 Nov, 21:36:10]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/num/theories/cv_compute [21 Nov, 21:36:10]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/num/reduce/conv [21 Nov, 21:36:10]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/num/reduce/src [21 Nov, 21:36:10]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/num/arith/src [21 Nov, 21:36:10]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/num/arith/timeout_test [21 Nov, 21:36:11]
-[0mScanned 2 directories
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/num/arith/timeout_test built successfully.
-[1mBuilding directory src/num [21 Nov, 21:36:11]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/num/theories/cv_compute/soundness_check [21 Nov, 21:36:11]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/num/theories/cv_compute/soundness_check built successfully.
-[1mBuilding directory src/num/termination [21 Nov, 21:36:11]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/num/extra_theories [21 Nov, 21:36:11]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/unwind [21 Nov, 21:36:11]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/pred_set/src [21 Nov, 21:36:11]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/datatype/record [21 Nov, 21:36:12]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/datatype [21 Nov, 21:36:12]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/datatype/theory_tests [21 Nov, 21:36:12]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/datatype/theory_tests built successfully.
-[1mBuilding directory src/monad [21 Nov, 21:36:12]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/list/src [21 Nov, 21:36:12]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/simp/tests/native-extension [21 Nov, 21:36:13]
-[0mScanned 2 directories
-Starting work on datatypes-check
-datatypes-check                                            (10s)             OK
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/simp/tests/native-extension built successfully.
-[1mBuilding directory src/quantHeuristics [21 Nov, 21:36:26]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/pattern_matches [21 Nov, 21:36:26]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/pattern_matches/interactive_tests [21 Nov, 21:36:26]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/pattern_matches/interactive_tests built successfully.
-[1mBuilding directory src/HolSat/vector_def_CNF [21 Nov, 21:36:26]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/boss/ml_evaluation [21 Nov, 21:36:27]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/opentheory/reader [21 Nov, 21:36:27]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/boss [21 Nov, 21:36:27]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory tools/Holmake/tests/theory_modules [21 Nov, 21:36:27]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/theory_modules built successfully.
-[1mBuilding directory src/statementdossier [21 Nov, 21:36:27]
-[0mScanned 2 directories
-Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/AI [21 Nov, 21:36:27]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/AI/sml_inspection [21 Nov, 21:36:27]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/AI/proof_search [21 Nov, 21:36:27]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/AI/machine_learning [21 Nov, 21:36:27]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/tactictoe/src [21 Nov, 21:36:27]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/holyhammer [21 Nov, 21:36:27]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/boss/theory_tests [21 Nov, 21:36:28]
-[0mBuilding 50 theory files
-Starting work on quotient_testTheory
-Starting work on compDeltaBaseTheory
-Starting work on sgaf1Theory
-sgaf1Theory                                                 (0s)  [1/50]     OK
-Starting work on sgaf2Theory
-compDeltaBaseTheory                                         (0s)  [2/50]     OK
-Starting work on compDeltaATheory
-sgaf2Theory                                                 (0s)  [3/50]     OK
-Starting work on compDeltaCTheory
-compDeltaATheory                                            (0s)  [4/50]     OK
-Starting work on compDeltaBTheory
-quotient_testTheory                                         (1s)  [5/50]     OK
-Starting work on gh688ATheory
-compDeltaCTheory                                            (0s)  [6/50]     OK
-compDeltaBTheory                                            (0s)  [7/50]     OK
-Starting work on onelineTheory
-Starting work on strange_indnsTheory
-gh688ATheory                                                (0s)  [8/50]     OK
-Starting work on theory3Theory
-strange_indnsTheory                                         (0s)  [9/50]     OK
-Starting work on theory1Theory
-onelineTheory                                               (0s) [10/50]     OK
-Starting work on lazyValATheory
-theory3Theory                                               (0s) [11/50]     OK
-Starting work on register_indnATheory
-theory1Theory                                               (0s) [12/50]     OK
-Starting work on localthATheory
-register_indnATheory                                        (0s) [13/50]     OK
-Starting work on simp_attr1Theory
-lazyValATheory                                              (0s) [14/50]     OK
-Starting work on delsimps1Theory
-localthATheory                                              (0s) [15/50]     OK
-Starting work on exclSimpsTheory
-simp_attr1Theory                                            (0s) [16/50]     OK
-Starting work on comp_delbinding1Theory
-delsimps1Theory                                             (0s) [17/50]     OK
-Starting work on exclArithBugTheory
-exclSimpsTheory                                             (0s) [18/50]     OK
-Starting work on compDeltaD1Theory
-comp_delbinding1Theory                                      (0s) [19/50]     OK
-Starting work on compDeltaD2Theory
-compDeltaD1Theory                                           (0s) [20/50]     OK
-Starting work on sgaParentTheory
-compDeltaD2Theory                                           (0s) [21/50]     OK
-Starting work on ramana20261012Theory
-exclArithBugTheory                                          (0s) [22/50]     OK
-Starting work on derivedSimpsetTheory
-sgaParentTheory                                             (0s) [23/50]     OK
-Starting work on github112Theory
-ramana20261012Theory                                        (0s) [24/50]     OK
-Starting work on github462Theory
-derivedSimpsetTheory                                        (0s) [25/50]     OK
-Starting work on dbdefTheory
-github112Theory                                             (0s) [26/50]     OK
-Starting work on map2termTheory
-github462Theory                                             (0s) [27/50]     OK
-Starting work on github416Theory
-dbdefTheory                                                 (0s) [28/50]     OK
-Starting work on bylocnTheory
-map2termTheory                                              (0s) [29/50]     OK
-Starting work on gh688BTheory
-github416Theory                                             (0s) [30/50]     OK
-Starting work on tflDefnTheory
-bylocnTheory                                                (0s) [31/50]     OK
-Starting work on lazyValBTheory
-gh688BTheory                                                (0s) [32/50]     OK
-Starting work on unicodedefncommentTheory
-tflDefnTheory                                               (0s) [33/50]     OK
-Starting work on gh1350Theory
-lazyValBTheory                                              (0s) [34/50]     OK
-Starting work on gh1413Theory
-unicodedefncommentTheory                                    (0s) [35/50]     OK
-Starting work on casePredTheory
-gh1350Theory                                                (0s) [36/50]     OK
-gh1413Theory                                                (0s) [37/50]     OK
-Starting work on delsimps2Theory
-Starting work on caseEqAbbrevTheory
-casePredTheory                                              (0s) [38/50]     OK
-Starting work on comp_delbinding2Theory
-delsimps2Theory                                             (0s) [39/50]     OK
-Starting work on simp_attr2Theory
-caseEqAbbrevTheory                                          (0s) [40/50]     OK
-Starting work on gh1878Theory
-comp_delbinding2Theory                                      (0s) [41/50]     OK
-Starting work on localthBTheory
-gh1878Theory                                                (0s) [42/50]     OK
-Starting work on theory2Theory
-simp_attr2Theory                                            (0s) [43/50]     OK
-Starting work on compDeltaETheory
-localthBTheory                                              (0s) [44/50]     OK
-Starting work on OverloadSQBTheory
-theory2Theory                                               (0s) [45/50]     OK
-Starting work on register_indnBTheory
-compDeltaETheory                                            (0s) [46/50]     OK
-Starting work on github196Theory
-OverloadSQBTheory                                           (0s) [47/50]     OK
-Starting work on sgaChildTheory
-register_indnBTheory                                        (0s) [48/50]     OK
-github196Theory                                             (0s) [49/50]     OK
-sgaChildTheory                                              (0s) [50/50]     OK
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/boss/theory_tests built successfully.
-[1mBuilding directory src/tfl/src/test [21 Nov, 21:36:35]
-[0mBuilding 2 theory files
-Starting work on tfl_examplesTheory
-Starting work on pattern_matchingTheory
-pattern_matchingTheory                                      (0s)   [1/2]     OK
-tfl_examplesTheory                                          (0s)   [2/2]     OK
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/tfl/src/test built successfully.
-[1mBuilding directory src/parallel_builds/core [21 Nov, 21:36:36]
-[0mScanned 175 directories
-Building 622 theory files
-Starting work on fcpTheory
-Starting work on ASCIInumbersTheory
-Starting work on sum_numTheory
-sum_numTheory                                    src/n-bit  (0s)  [↓621]     OK
-Starting work on companionTheory
-ASCIInumbersTheory                              src/string  (1s)  [↓620]     OK
-Starting work on llistTheory
-fcpTheory                                        src/n-bit  (1s)  [↓619]     OK
-Starting work on wordsTheory
-llistTheory                                 src/coalgebras  (4s)  [↓618]     OK
-Starting work on itreeTheory
-companionTheory                             src/coalgebras  (5s)  [↓617]     OK
-Starting work on ltreeTheory
-itreeTheory                                 src/coalgebras  (1s)  [↓616]     OK
-Starting work on itreeTauTheory
-ltreeTheory                                 src/coalgebras  (3s)  [↓615]     OK
-Starting work on res_quanTheory
-itreeTauTheory                              src/coalgebras  (5s)  [↓614]     OK
-Starting work on liftingTheory
-wordsTheory                                      src/n-bit (11s)  [↓613]     OK
-Starting work on refuteTheory
-liftingTheory                                 src/transfer  (0s)  [↓612]     OK
-Starting work on finite_setTheory
-refuteTheory                                 src/HolRefute  (2s)  [↓611]     OK
-Starting work on refuteTableZooTheory
-finite_setTheory            src/pred_set/src/more_theories  (2s)  [↓610]     OK
-Starting work on refuteHarvestTypeTheory
-res_quanTheory                            src/res_quan/src  (6s)  [↓609]     OK
-Starting work on real_sigmaTheory
-refuteHarvestTypeTheory                src/HolRefute/tests  (1s)  [↓608]     OK
-Starting work on refutePersistentTypeTheory
-refutePersistentTypeTheory             src/HolRefute/tests  (2s)  [↓607]     OK
-Starting work on pathTheory
-pathTheory                                  src/coalgebras  (2s)  [↓606]     OK
-Starting work on refuteRatTheory
-refuteTableZooTheory                   src/HolRefute/tests  (9s)  [↓605]     OK
-Starting work on refuteUnusedTheory
-real_sigmaTheory                                  src/real  (8s)  [↓604]     OK
-Starting work on refuteHarvestAbsTheory
-refuteRatTheory                              src/HolRefute  (1s)  [↓603]     OK
-Starting work on lbtreeTheory
-refuteUnusedTheory                     src/HolRefute/tests  (1s)  [↓602]     OK
-Starting work on topologyTheory
-refuteHarvestAbsTheory                 src/HolRefute/tests  (1s)  [↓601]     OK
-Starting work on groupTheory
-lbtreeTheory                                src/coalgebras  (1s)  [↓600]     OK
-Starting work on selftest.exe
-selftest.exe                           src/HolRefute/tests  (0s)             OK
-Starting work on selftest.exe
-selftest.exe                           src/HolRefute/tests  (0s)             OK
-Starting work on holrefute-selftest.log
-topologyTheory              src/pred_set/src/more_theories  (4s)  [↓599]     OK
-Starting work on metricTheory
-metricTheory                                      src/real  (5s)  [↓598]     OK
-Starting work on netsTheory
-netsTheory                                        src/real  (4s)  [↓597]     OK
-Starting work on realheap
-groupTheory                       src/algebra/construction (15s)  [↓596]     OK
-Starting work on real_of_ratTheory
-realheap                                 src/real/analysis  (4s)             OK
-Starting work on real_topologyTheory
-real_of_ratTheory                                 src/real  (4s)  [↓595]     OK
-Starting work on lsp-protocol-selftest.log
-real_topologyTheory                      src/real/analysis (49s)  [↓594]     OK
-Starting work on derivativeTheory
-derivativeTheory                         src/real/analysis  (8s)  [↓593]     OK
-Starting work on seqTheory
-seqTheory                                src/real/analysis  (5s)  [↓592]     OK
-Starting work on limTheory
-limTheory                                src/real/analysis  (7s)  [↓591]     OK
-Starting work on powserTheory
-powserTheory                             src/real/analysis  (4s)  [↓590]     OK
-Starting work on transcTheory
-transcTheory                             src/real/analysis (17s)  [↓589]     OK
-Starting work on extreal_baseTheory
-extreal_baseTheory                                src/real (11s)  [↓588]     OK
-Starting work on containerTheory
-containerTheory                            src/finite_maps  (1s)  [↓587]     OK
-Starting work on ringTheory
-ringTheory                        src/algebra/construction (20s)  [↓586]     OK
-Starting work on extrealTheory
-extrealTheory                              src/probability (18s)  [↓585]     OK
-Starting work on sigma_algebraTheory
-sigma_algebraTheory                        src/probability  (8s)  [↓584]     OK
-Starting work on polynomialTheory
-polynomialTheory               examples/algebra/polynomial  (3s)  [↓583]     OK
-Starting work on polyWeakTheory
-polyWeakTheory                 examples/algebra/polynomial  (8s)  [↓582]     OK
-Starting work on measureTheory
-measureTheory                              src/probability (18s)  [↓581]     OK
-Starting work on polyRingTheory
-polyRingTheory                 examples/algebra/polynomial (10s)  [↓580]     OK
-Starting work on real_borelTheory
-real_borelTheory                           src/probability (10s)  [↓579]     OK
-Starting work on fieldTheory
-fieldTheory                         examples/algebra/field  (7s)  [↓578]     OK
-Starting work on polyDivisionTheory
-polyDivisionTheory             examples/algebra/polynomial  (5s)  [↓577]     OK
-Starting work on polyFieldTheory
-polyFieldTheory                examples/algebra/polynomial  (4s)  [↓576]     OK
-Starting work on borelTheory
-borelTheory                                src/probability (19s)  [↓575]     OK
-Starting work on polyMonicTheory
-polyMonicTheory                examples/algebra/polynomial  (8s)  [↓574]     OK
-Starting work on fieldOrderTheory
-fieldOrderTheory                    examples/algebra/field  (5s)  [↓573]     OK
-Starting work on polyRootTheory
-polyRootTheory                 examples/algebra/polynomial  (7s)  [↓572]     OK
-Starting work on fieldMapTheory
-fieldMapTheory                      examples/algebra/field  (4s)  [↓571]     OK
-Starting work on fieldIdealTheory
-fieldIdealTheory                    examples/algebra/field  (3s)  [↓570]     OK
-Starting work on bitstringTheory
-holrefute-selftest.log                 src/HolRefute/tests(290s)             OK
-Finished src/HolRefute/tests [#theories: 5]                           (348.038s)
-Starting work on polyEvalTheory
-polyEvalTheory                 examples/algebra/polynomial  (4s)  [↓569]     OK
-Starting work on fieldInstancesTheory
-bitstringTheory                                  src/n-bit  (5s)  [↓568]     OK
-Starting work on polyFieldDivisionTheory
-polyFieldDivisionTheory        examples/algebra/polynomial  (4s)  [↓567]     OK
-Starting work on blastTheory
-fieldInstancesTheory                examples/algebra/field  (6s)  [↓566]     OK
-Starting work on lebesgueTheory
-blastTheory                                      src/n-bit  (3s)  [↓565]     OK
-Starting work on smtheap
-smtheap                                         src/HolSmt  (6s)             OK
-Starting work on polyDividesTheory
-polyDividesTheory              examples/algebra/polynomial  (7s)  [↓564]     OK
-Starting work on integer_wordTheory
-integer_wordTheory                             src/integer  (8s)  [↓563]     OK
-Starting work on polyBinomialTheory
-lebesgueTheory                             src/probability (28s)  [↓562]     OK
-Starting work on polyModuloRingTheory
-polyBinomialTheory             examples/algebra/polynomial  (8s)  [↓561]     OK
-Starting work on HolSmtTheory
-polyModuloRingTheory           examples/algebra/polynomial  (6s)  [↓560]     OK
-Starting work on polyProductTheory
-lsp-protocol-selftest.log             tools-poly/lsp/tests(212s)             OK
-Starting work on string_numTheory
-HolSmtTheory                                    src/HolSmt  (3s)  [↓559]     OK
-Starting work on holsmt-selftest.log
-string_numTheory                                src/string  (0s)  [↓558]     OK
-Starting work on basic_swapTheory
-basic_swapTheory                    examples/lambda/basics  (1s)  [↓557]     OK
-Starting work on polyRingModuloTheory
-polyProductTheory              examples/algebra/polynomial  (9s)  [↓556]     OK
-Starting work on nomsetTheory
-polyRingModuloTheory           examples/algebra/polynomial  (7s)  [↓555]     OK
-Starting work on polyIrreducibleTheory
-nomsetTheory                        examples/lambda/basics  (2s)  [↓554]     OK
-Starting work on generic_termsTheory
-generic_termsTheory                 examples/lambda/basics  (4s)  [↓553]     OK
-Starting work on integrationTheory
-polyIrreducibleTheory          examples/algebra/polynomial  (6s)  [↓552]     OK
-Starting work on termTheory
-termTheory                          examples/lambda/basics  (4s)  [↓551]     OK
-Starting work on polyFieldModuloTheory
-integrationTheory                        src/real/analysis (26s)  [↓550]     OK
-Starting work on appFOLDLTheory
-polyFieldModuloTheory          examples/algebra/polynomial (20s)  [↓549]     OK
-Starting work on martingaleTheory
-appFOLDLTheory                      examples/lambda/basics  (1s)  [↓548]     OK
-Starting work on chap2Theory
-chap2Theory                     examples/lambda/barendregt  (5s)  [↓547]     OK
-Starting work on binary_ieeeTheory
-martingaleTheory                           src/probability (20s)  [↓546]     OK
-Starting work on arm_coretypesTheory
-arm_coretypesTheory                        examples/arm/v7  (5s)  [↓545]     OK
-Starting work on horeductionTheory
-binary_ieeeTheory                       src/floating-point (17s)  [↓544]     OK
-Starting work on arm_astTheory
-horeductionTheory               examples/lambda/barendregt  (1s)  [↓543]     OK
-Starting work on chap3Theory
-arm_astTheory                              examples/arm/v7  (3s)  [↓542]     OK
-Starting work on refutePersistOldTheory
-refutePersistOldTheory   src/.../loading_tests/persistence  (0s)  [↓541]     OK
-Starting work on refutePersistWrapperTheory
-chap3Theory                     examples/lambda/barendregt  (4s)  [↓540]     OK
-Starting work on labelledTermsTheory
-labelledTermsTheory             examples/lambda/barendregt  (2s)  [↓539]     OK
-Starting work on arm_seq_monadTheory
-refutePersistWrapperTheory             src/.../persistence  (8s)  [↓538]     OK
-Starting work on polyDerivativeTheory
-arm_seq_monadTheory                        examples/arm/v7  (6s)  [↓537]     OK
-Starting work on chap11_1Theory
-polyDerivativeTheory           examples/algebra/polynomial  (4s)  [↓536]     OK
-Starting work on term_posnsTheory
-term_posnsTheory                examples/lambda/barendregt  (1s)  [↓535]     OK
-Starting work on polyGCDTheory
-chap11_1Theory                  examples/lambda/barendregt  (2s)  [↓534]     OK
-Starting work on finite_developmentsTheory
-finite_developmentsTheory       examples/lambda/barendregt  (6s)  [↓533]     OK
-Starting work on refutePersistTheory
-polyGCDTheory                  examples/algebra/polynomial (10s)  [↓532]     OK
-Starting work on refutePersistLeftTheory
-refutePersistTheory      src/.../loading_tests/persistence  (9s)  [↓531]     OK
-Starting work on refutePersistCrossATypeTheory
-holsmt-selftest.log                             src/HolSmt(107s)             OK
-Starting work on refutePersistCrossBCodataTheory
-refutePersistLeftTheory  src/.../loading_tests/persistence  (8s)  [↓530]     OK
-Starting work on refutePersistRightTheory
-refutePersistCrossATypeTheory          src/.../persistence  (8s)  [↓529]     OK
-Starting work on arm_opsemTheory
-refutePersistCrossBCodataTheory        src/.../persistence  (8s)  [↓528]     OK
-Starting work on VectorSpaceTheory
-refutePersistRightTheory src/.../loading_tests/persistence  (8s)  [↓527]     OK
-Starting work on refutePersistPreferredTheory
-VectorSpaceTheory                  examples/algebra/linear  (3s)  [↓526]     OK
-Starting work on takahashiS3Theory
-takahashiS3Theory               examples/lambda/barendregt  (2s)  [↓525]     OK
-Starting work on lift_ieeeTheory
-refutePersistPreferredTheory           src/.../persistence  (8s)  [↓524]     OK
-Starting work on integralTheory
-arm_opsemTheory                            examples/arm/v7 (12s)  [↓523]     OK
-Starting work on head_reductionTheory
-lift_ieeeTheory                         src/floating-point  (9s)  [↓522]     OK
-Starting work on real_measureTheory
-head_reductionTheory            examples/lambda/barendregt  (5s)  [↓521]     OK
-Starting work on SpanSpaceTheory
-integralTheory                           src/real/analysis  (8s)  [↓520]     OK
-Starting work on probabilityTheory
-SpanSpaceTheory                    examples/algebra/linear  (4s)  [↓519]     OK
-Starting work on arm_decoderTheory
-real_measureTheory             examples/probability/legacy  (9s)  [↓518]     OK
-Starting work on polyMultiplicityTheory
-arm_decoderTheory                          examples/arm/v7  (6s)  [↓517]     OK
-Starting work on refutePersistDiamondTheory
-refutePersistDiamondTheory             src/.../persistence  (1s)  [↓516]     OK
-Starting work on refutePersistCrossTheory
-refutePersistCrossTheory src/.../loading_tests/persistence  (1s)  [↓515]     OK
-Starting work on refutePersistDescendantTheory
-polyMultiplicityTheory         examples/algebra/polynomial  (7s)  [↓514]     OK
-Starting work on LinearIndepTheory
-refutePersistDescendantTheory          src/.../persistence  (1s)  [↓513]     OK
-Starting work on refutePersistBadVersionTheory
-refutePersistBadVersionTheory          src/.../persistence  (0s)  [↓512]     OK
-Starting work on bad_version.exe
-bad_version.exe    src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on conflict.exe
-conflict.exe       src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on cross.exe
-cross.exe          src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on descendant.exe
-descendant.exe     src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on diamond.exe
-diamond.exe        src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on diamond_early.exe
-diamond_early.exe  src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on early.exe
-early.exe          src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on late.exe
-late.exe           src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on preferred.exe
-preferred.exe      src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on bad_version.exe
-bad_version.exe    src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on conflict.exe
-conflict.exe       src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on cross.exe
-cross.exe          src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on descendant.exe
-descendant.exe     src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on diamond.exe
-diamond.exe        src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on diamond_early.exe
-diamond_early.exe  src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on early.exe
-early.exe          src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on late.exe
-late.exe           src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on preferred.exe
-preferred.exe      src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on persistence-selftest.log
-LinearIndepTheory                  examples/algebra/linear  (3s)  [↓511]     OK
-Starting work on standardisationTheory
-probabilityTheory                          src/probability (19s)  [↓510]     OK
-Starting work on ffBasicTheory
-standardisationTheory           examples/lambda/barendregt  (4s)  [↓509]     OK
-Starting work on lebesgue_measureTheory
-ffBasicTheory                 examples/algebra/finitefield  (4s)  [↓508]     OK
-Starting work on FiniteVSpaceTheory
-FiniteVSpaceTheory                 examples/algebra/linear  (3s)  [↓507]     OK
-Starting work on armTheory
-armTheory                                  examples/arm/v7  (4s)  [↓506]     OK
-Starting work on real_lebesgueTheory
-lebesgue_measureTheory                     src/probability (13s)  [↓505]     OK
-Starting work on normal_orderTheory
-normal_orderTheory              examples/lambda/barendregt  (3s)  [↓504]     OK
-Starting work on polyMapTheory
-real_lebesgueTheory            examples/probability/legacy (12s)  [↓503]     OK
-Starting work on ffAdvancedTheory
-Finished examples/algebra/linear [#theories: 4]                        (17.131s)
-polyMapTheory                  examples/algebra/polynomial  (8s)  [↓502]     OK
-Starting work on arm_stepTheory
-ffAdvancedTheory              examples/algebra/finitefield  (8s)  [↓501]     OK
-Starting work on solvableTheory
-solvableTheory                  examples/lambda/barendregt  (3s)  [↓500]     OK
-Starting work on boehmTheory
-arm_stepTheory                             examples/arm/v7 (17s)  [↓499]     OK
-Starting work on ffPolyTheory
-boehmTheory                     examples/lambda/barendregt (12s)  [↓498]     OK
-Starting work on split-lifecycle
-ffPolyTheory                  examples/algebra/finitefield  (6s)  [↓497]     OK
-Starting work on heap
-heap                                  examples/probability (11s)             OK
-Starting work on fieldBinomialTheory
-fieldBinomialTheory                 examples/algebra/field  (5s)  [↓496]     OK
-Starting work on real_probabilityTheory
-real_probabilityTheory         examples/probability/legacy  (8s)  [↓495]     OK
-Starting work on skiTheory
-skiTheory                        examples/miller/ho_prover  (0s)  [↓494]     OK
-Starting work on ho_proverToolsContextTheory
-ho_proverToolsContextTheory      examples/miller/ho_prover  (0s)  [↓493]     OK
-Starting work on subtypeTheory
-subtypeTheory                     examples/miller/subtypes  (1s)  [↓492]     OK
-Starting work on extra_boolTheory
-extra_boolTheory                 examples/miller/formalize  (0s)  [↓491]     OK
-Starting work on extra_numTheory
-extra_numTheory                  examples/miller/formalize  (1s)  [↓490]     OK
-Starting work on extra_listTheory
-extra_listTheory                 examples/miller/formalize  (1s)  [↓489]     OK
-Starting work on state_transformerTheory
-state_transformerTheory              src/monad/more_monads  (0s)  [↓488]     OK
-Starting work on extra_pred_setTheory
-Finished examples/miller/ho_prover [#theories: 2]                       (0.901s)
-Finished examples/miller/subtypes [#theories: 1]                        (1.484s)
-persistence-selftest.log src/.../loading_tests/persistence (82s)             OK
-Starting work on ffMasterTheory
-extra_pred_setTheory             examples/miller/formalize  (3s)  [↓487]     OK
-Starting work on machine_ieeeTheory
-machine_ieeeTheory                      src/floating-point  (7s)  [↓486]     OK
-Starting work on RBDTheory
-Finished examples/probability/legacy [#theories: 3]                    (33.282s)
-ffMasterTheory                examples/algebra/finitefield (11s)  [↓485]     OK
-Starting work on updateTheory
-updateTheory                                    src/update  (0s)  [↓484]     OK
-Starting work on armv7-selftest.log
-RBDTheory                       examples/dependability/RBD (13s)  [↓483]     OK
-Starting work on separabilityTheory
-split-lifecycle                               src/simp/src (55s)             OK
-Starting work on ffCycloTheory
-ffCycloTheory                 examples/algebra/finitefield  (7s)  [↓482]     OK
-Starting work on polyCyclicTheory
-polyCyclicTheory               examples/algebra/polynomial  (6s)  [↓481]     OK
-Starting work on distributionTheory
-distributionTheory                    examples/probability (14s)  [↓480]     OK
-Starting work on native-floating-point-selftest.log
-armv7-selftest.log                         examples/arm/v7 (56s)             OK
-Finished examples/arm/v7 [#theories: 7]                               (118.587s)
-Starting work on modalBasicsTheory
-modalBasicsTheory            examples/logic/modal-tableaux  (0s)  [↓479]     OK
-Starting work on chap1Theory
-chap1Theory                    examples/logic/modal-models  (1s)  [↓478]     OK
-Starting work on ffUnityTheory
-Finished examples/algebra/polynomial [#theories: 21]                  (177.988s)
-separabilityTheory              examples/lambda/barendregt (47s)  [↓477]     OK
-Starting work on chap2_1Theory
-chap2_1Theory                  examples/logic/modal-models  (3s)  [↓476]     OK
-Starting work on sigmaProtocolTheory
-ffUnityTheory                 examples/algebra/finitefield  (8s)  [↓475]     OK
-Starting work on equiv_on_partitionTheory
-equiv_on_partitionTheory       examples/logic/modal-models (12s)  [↓474]     OK
-Starting work on stochastic_processTheory
-stochastic_processTheory              examples/probability  (5s)  [↓473]     OK
-Starting work on VDCTheory
-native-floating-point-selftest.log          src/.../native (49s)             OK
-Starting work on fresh-load-regressions
-fresh-load-regressions                        src/simp/src  (0s)             OK
-Starting work on chap2_2Theory
-VDCTheory                       examples/dependability/RBD (11s)  [↓472]     OK
-Starting work on FT_deepTheory
-chap2_2Theory                  examples/logic/modal-models  (8s)  [↓471]     OK
-Starting work on lsp-integer-selftest.log
-FT_deepTheory                    examples/dependability/FT (11s)  [↓470]     OK
-Starting work on realAutoSeedTheory
-sigmaProtocolTheory          examples/Crypto/sigmaProtocol (47s)  [↓469]     OK
-Starting work on ffMinimalTheory
-realAutoSeedTheory                          src/auto/seeds  (6s)  [↓468]     OK
-Starting work on central_limitTheory
-ffMinimalTheory               examples/algebra/finitefield  (5s)  [↓467]     OK
-Starting work on CCSTheory
-CCSTheory                                     examples/CCS  (7s)  [↓466]     OK
-Starting work on integerAutoSeedTheory
-integerAutoSeedTheory                       src/auto/seeds  (5s)  [↓465]     OK
-Starting work on folLangTheory
-folLangTheory                examples/logic/folcompactness  (1s)  [↓464]     OK
-Starting work on finite_mapAutoSeedTheory
-lsp-integer-selftest.log      tools-poly/lsp/tests/integer (41s)             OK
-Finished tools-poly/lsp/tests/integer                                  (45.055s)
-Starting work on pred_setAutoSeedTheory
-finite_mapAutoSeedTheory                    src/auto/seeds  (3s)  [↓463]     OK
-Starting work on listAutoSeedTheory
-pred_setAutoSeedTheory                      src/auto/seeds  (3s)  [↓462]     OK
-Starting work on folModelsTheory
-folModelsTheory              examples/logic/folcompactness  (0s)  [↓461]     OK
-Starting work on arithmeticAutoSeedTheory
-listAutoSeedTheory                          src/auto/seeds  (3s)  [↓460]     OK
-Starting work on rich_listAutoSeedTheory
-arithmeticAutoSeedTheory                    src/auto/seeds  (3s)  [↓459]     OK
-Starting work on sortingAutoSeedTheory
-rich_listAutoSeedTheory                     src/auto/seeds  (3s)  [↓458]     OK
-Starting work on stringAutoSeedTheory
-sortingAutoSeedTheory                       src/auto/seeds  (3s)  [↓457]     OK
-Starting work on pairAutoSeedTheory
-stringAutoSeedTheory                        src/auto/seeds  (3s)  [↓456]     OK
-Starting work on optionAutoSeedTheory
-pairAutoSeedTheory                          src/auto/seeds  (3s)  [↓455]     OK
-Starting work on ultrafilterTheory
-optionAutoSeedTheory                        src/auto/seeds  (3s)  [↓454]     OK
-Starting work on chap2_4Theory
-ultrafilterTheory              examples/logic/modal-models  (2s)  [↓453]     OK
-Starting work on aesop-selftest.log
-central_limitTheory                   examples/probability (38s)  [↓452]     OK
-Starting work on ffConjugateTheory
-chap2_4Theory                  examples/logic/modal-models  (2s)  [↓451]     OK
-Starting work on ASN_gatewayTheory
-Finished examples/dependability/RBD [#theories: 2]                     (27.574s)
-ffConjugateTheory             examples/algebra/finitefield  (9s)  [↓450]     OK
-Starting work on ultraproductTheory
-ASN_gatewayTheory                examples/dependability/FT (15s)  [↓449]     OK
-Starting work on autoSeedTheory
-ultraproductTheory             examples/logic/modal-models  (8s)  [↓448]     OK
-Starting work on StrongEQTheory
-StrongEQTheory                                examples/CCS  (1s)  [↓447]     OK
-Starting work on WeakEQTheory
-autoSeedTheory                              src/auto/seeds  (4s)  [↓446]     OK
-Starting work on StrongLawsTheory
-WeakEQTheory                                  examples/CCS  (2s)  [↓445]     OK
-Starting work on GoldblattRLTheory
-StrongLawsTheory                              examples/CCS  (1s)  [↓444]     OK
-Starting work on sptreeTheory
-GoldblattRLTheory            examples/logic/relevant-logic  (3s)  [↓443]     OK
-Starting work on FinitePSLPathTheory
-FinitePSLPathTheory                      examples/PSL/path  (3s)  [↓442]     OK
-Starting work on clasimp-selftest.log
-aesop-selftest.log                          src/auto/aesop (31s)             OK
-Finished src/auto/aesop                                                (34.222s)
-Starting work on WeakLawsTheory
-sptreeTheory                               src/finite_maps  (9s)  [↓441]     OK
-Starting work on cv_typeTheory
-WeakLawsTheory                                examples/CCS  (1s)  [↓440]     OK
-Starting work on seeds-selftest.log
-cv_typeTheory       src/num/theories/cv_compute/automation  (2s)  [↓439]     OK
-Starting work on ObsCongrTheory
-ObsCongrTheory                                examples/CCS  (1s)  [↓438]     OK
-Starting work on RLRulesTheory
-RLRulesTheory                examples/logic/relevant-logic  (4s)  [↓437]     OK
-Starting work on byteTheory
-byteTheory                                       src/n-bit  (6s)  [↓436]     OK
-Starting work on cv_repTheory
-cv_repTheory        src/num/theories/cv_compute/automation  (1s)  [↓435]     OK
-Starting work on PSLPathTheory
-PSLPathTheory                            examples/PSL/path  (3s)  [↓434]     OK
-Starting work on prop2_29Theory
-clasimp-selftest.log                      src/auto/clasimp (24s)             OK
-Finished src/auto/clasimp                                              (28.223s)
-Starting work on ObsCongrLawsTheory
-prop2_29Theory                 examples/logic/modal-models  (3s)  [↓433]     OK
-Starting work on lemma2_73Theory
-ObsCongrLawsTheory                            examples/CCS  (1s)  [↓432]     OK
-Starting work on SyntaxTheory
-SyntaxTheory           examples/PSL/1.1/official-semantics  (1s)  [↓431]     OK
-Starting work on api-audit
-seeds-selftest.log                          src/auto/seeds (27s)             OK
-Finished src/auto/seeds [#theories: 12]                                (83.573s)
-Starting work on cv_primTheory
-cv_primTheory       src/num/theories/cv_compute/automation  (4s)  [↓430]     OK
-Starting work on ffExistTheory
-lemma2_73Theory                examples/logic/modal-models  (6s)  [↓429]     OK
-Starting work on SyntaxTheory
-SyntaxTheory          examples/PSL/1.01/official-semantics  (1s)  [↓428]     OK
-Starting work on folPrenexTheory
-folPrenexTheory              examples/logic/folcompactness  (1s)  [↓427]     OK
-Starting work on BisimulationUptoTheory
-BisimulationUptoTheory                        examples/CCS  (2s)  [↓426]     OK
-Starting work on SyntacticSugarTheory
-SyntacticSugarTheory   examples/PSL/1.1/official-semantics  (3s)  [↓425]     OK
-Starting work on SyntacticSugarTheory
-ffExistTheory                 examples/algebra/finitefield  (9s)  [↓424]     OK
-Starting work on folSkolemTheory
-SyntacticSugarTheory  examples/PSL/1.01/official-semantics  (3s)  [↓423]     OK
-Starting work on composeTheory
-folSkolemTheory              examples/logic/folcompactness  (3s)  [↓422]     OK
-Starting work on helperTwosqTheory
-helperTwosqTheory                    examples/fermat/twosq  (2s)  [↓421]     OK
-Starting work on ModelTheory
-Finished examples/PSL/path [#theories: 2]                               (8.577s)
-ModelTheory            examples/PSL/1.1/official-semantics  (0s)  [↓420]     OK
-Starting work on chap2_3Theory
-api-audit                                     src/simp/src (21s)             OK
-Starting work on NaturalDeductionTheory
-composeTheory                                 examples/dev (11s)  [↓419]     OK
-Starting work on relation_extraTheory
-relation_extraTheory       examples/arm/armv8-memory-model  (1s)  [↓418]     OK
-Starting work on UnclockedSemanticsTheory
-UnclockedSemanticsTheory   examples/.../official-semantics  (0s)  [↓417]     OK
-Starting work on CongruenceTheory
-CongruenceTheory                              examples/CCS  (3s)  [↓416]     OK
-Starting work on CBPV_Mutual_RecursiveTheory
-CBPV_Mutual_RecursiveTheory   examples/.../cbpv-reasonable  (0s)  [↓415]     OK
-Starting work on forTheory
-chap2_3Theory                  examples/logic/modal-models (21s)  [↓414]     OK
-Starting work on chap2_5Theory
-chap2_5Theory                  examples/logic/modal-models  (2s)  [↓413]     OK
-Starting work on ClockedSemanticsTheory
-ClockedSemanticsTheory examples/PSL/1.1/official-semantics  (0s)  [↓412]     OK
-Starting work on folPropTheory
-NaturalDeductionTheory       examples/logic/relevant-logic (22s)  [↓411]     OK
-Starting work on KripkeTheory
-folPropTheory                examples/logic/folcompactness  (0s)  [↓410]     OK
-Starting work on ProgramTheory
-KripkeTheory          examples/PSL/1.01/official-semantics  (0s)  [↓409]     OK
-Starting work on cv_stdTheory
-forTheory                        examples/pl-semantics/for (11s)  [↓408]     OK
-Starting work on involuteTheory
-involuteTheory                       examples/fermat/twosq  (1s)  [↓407]     OK
-Starting work on mmTheory
-mmTheory                   examples/arm/armv8-memory-model  (0s)  [↓406]     OK
-Starting work on RewritesTheory
-RewritesTheory         examples/PSL/1.1/official-semantics  (0s)  [↓405]     OK
-Starting work on UnclockedSemanticsTheory
-cv_stdTheory        src/num/theories/cv_compute/automation  (6s)  [↓404]     OK
-Starting work on folCanonTheory
-folCanonTheory               examples/logic/folcompactness  (1s)  [↓403]     OK
-Starting work on TraceTheory
-UnclockedSemanticsTheory   examples/.../official-semantics  (3s)  [↓402]     OK
-Starting work on LemmasTheory
-ProgramTheory              examples/lambda/cbpv-reasonable (10s)  [↓401]     OK
-Starting work on mm_lemmasTheory
-TraceTheory                                   examples/CCS  (1s)  [↓400]     OK
-Starting work on involuteFixTheory
-LemmasTheory           examples/PSL/1.1/official-semantics  (2s)  [↓399]     OK
-Starting work on locationTheory
-locationTheory      examples/formal-languages/context-free  (0s)  [↓398]     OK
-Starting work on smart_gridTheory
-Finished examples/dependability/FT [#theories: 2]                      (28.698s)
-involuteFixTheory                    examples/fermat/twosq  (2s)  [↓397]     OK
-Starting work on grammarTheory
-grammarTheory       examples/formal-languages/context-free  (1s)  [↓396]     OK
-Starting work on chap2_6Theory
-Finished examples/logic/folcompactness [#theories: 6]                   (9.643s)
-mm_lemmasTheory            examples/arm/armv8-memory-model  (5s)  [↓395]     OK
-Starting work on iterationTheory
-iterationTheory                      examples/fermat/twosq  (1s)  [↓394]     OK
-Starting work on alignmentTheory
-alignmentTheory                                  src/n-bit  (2s)  [↓393]     OK
-Starting work on CoarsestCongrTheory
-CoarsestCongrTheory                           examples/CCS  (2s)  [↓392]     OK
-Starting work on simp-ext
-smart_gridTheory       examples/dependability/case_studies (10s)  [↓391]     OK
-Starting work on nu_natTheory
-nu_natTheory                               examples/padics  (0s)  [↓390]     OK
-Starting work on lprefix_lubTheory
-lprefix_lubTheory        examples/pl-semantics/lprefix_lub  (1s)  [↓389]     OK
-Starting work on ExpansionTheory
-ExpansionTheory                               examples/CCS  (2s)  [↓388]     OK
-Starting work on RewritesPropertiesTheory
-chap2_6Theory                  examples/logic/modal-models (16s)  [↓387]     OK
-Starting work on ProgramHeapTheory
-RewritesPropertiesTheory   examples/.../official-semantics  (2s)  [↓386]     OK
-Starting work on pegTheory
-pegTheory           examples/formal-languages/context-free  (4s)  [↓385]     OK
-Starting work on nu_ratTheory
-simp-ext                                      src/simp/src (14s)             OK
-Starting work on RewritesTheory
-ProgramHeapTheory          examples/lambda/cbpv-reasonable  (9s)  [↓384]     OK
-Starting work on windmillTheory
-nu_ratTheory                               examples/padics  (4s)  [↓383]     OK
-Starting work on iterateComputeTheory
-iterateComputeTheory                 examples/fermat/twosq  (1s)  [↓382]     OK
-Starting work on refuteHarvestEarlyTypeTheory
-refuteHarvestEarlyTypeTheory    src/.../loading_tests/core  (0s)  [↓381]     OK
-Starting work on refuteHarvestEarlyAbsTheory
-RewritesTheory        examples/PSL/1.01/official-semantics  (3s)  [↓380]     OK
-Starting work on heap
-refuteHarvestEarlyAbsTheory     src/.../loading_tests/core  (0s)  [↓379]     OK
-Starting work on harvest.exe
-harvest.exe               src/HolRefute/loading_tests/core  (0s)             OK
-Starting work on selftest.exe
-selftest.exe              src/HolRefute/loading_tests/core  (0s)             OK
-Starting work on harvest.exe
-harvest.exe               src/HolRefute/loading_tests/core  (0s)             OK
-Starting work on selftest.exe
-selftest.exe              src/HolRefute/loading_tests/core  (0s)             OK
-Starting work on loading-selftest.log
-windmillTheory                       examples/fermat/twosq  (4s)  [↓378]     OK
-Starting work on pi_agentTheory
-heap                                 examples/algebra/ring  (5s)             OK
-Starting work on split-persistence
-pi_agentTheory       examples/formal-languages/pi-calculus (11s)  [↓377]     OK
-Starting work on while_langTheory
-Finished examples/pl-semantics/lprefix_lub [#theories: 1]               (2.107s)
-while_langTheory             examples/Hoare-for-divergence  (2s)  [↓376]     OK
-Starting work on ContractionTheory
-loading-selftest.log      src/HolRefute/loading_tests/core (16s)             OK
-Starting work on native-extension
-split-persistence                             src/simp/src (13s)             OK
-Starting work on arm8_commonTheory
-ContractionTheory                             examples/CCS  (3s)  [↓375]     OK
-Starting work on ffExtendTheory
-arm8_commonTheory          examples/arm/armv8-memory-model  (0s)  [↓374]     OK
-Starting work on set_sepTheory
-set_sepTheory           examples/machine-code/hoare-triple  (1s)  [↓373]     OK
-Starting work on ProjectionTheory
-ffExtendTheory                examples/algebra/finitefield  (5s)  [↓372]     OK
-Starting work on fresh-load-regressions
-ProjectionTheory       examples/PSL/1.1/official-semantics  (8s)  [↓371]     OK
-Starting work on iterateComposeTheory
-native-extension                              src/simp/src (13s)             OK
-Starting work on impTheory
-impTheory                        examples/pl-semantics/imp  (1s)  [↓370]     OK
-Starting work on arm8_egcTheory
-arm8_egcTheory             examples/arm/armv8-memory-model  (0s)  [↓369]     OK
-Starting work on cv_string_fmapTheory
-iterateComposeTheory                 examples/fermat/twosq  (2s)  [↓368]     OK
-Starting work on arm8_ecTheory
-arm8_ecTheory              examples/arm/armv8-memory-model  (0s)  [↓367]     OK
-Starting work on ClockedSemanticsTheory
-ClockedSemanticsTheory     examples/.../official-semantics  (1s)  [↓366]     OK
-Starting work on onestepTheory
-onestepTheory               examples/arm/arm6-verification  (0s)  [↓365]     OK
-Starting work on arm8_evTheory
-arm8_evTheory              examples/arm/armv8-memory-model  (0s)  [↓364]     OK
-Starting work on involuteActionTheory
-fresh-load-regressions                        src/simp/src (12s)             OK
-Starting work on arm8_equivTheory
-involuteActionTheory                 examples/fermat/twosq  (2s)  [↓363]     OK
-Starting work on more_setTheory
-more_setTheory                       src/quotient/examples  (0s)  [↓362]     OK
-Starting work on pure_dBTheory
-cv_string_fmapTheory         src/.../cv_compute/automation  (7s)  [↓361]     OK
-Starting work on io_onestepTheory
-io_onestepTheory            examples/arm/arm6-verification  (1s)  [↓360]     OK
-Starting work on listImpTheory
-Finished examples/pl-semantics/imp [#theories: 1]                       (1.350s)
-pure_dBTheory                 examples/lambda/other-models  (3s)  [↓359]     OK
-Starting work on lpc_uartTheory
-listImpTheory                examples/pl-semantics/listImp  (1s)  [↓358]     OK
-Starting work on tailrecTheory
-tailrecTheory           examples/machine-code/hoare-triple  (0s)  [↓357]     OK
-Starting work on more_listTheory
-more_listTheory                      src/quotient/examples  (0s)  [↓356]     OK
-Starting work on PropertiesTheory
-lpc_uartTheory                   examples/arm/experimental  (4s)  [↓355]     OK
-Starting work on pegexecTheory
-PropertiesTheory      examples/PSL/1.01/official-semantics  (5s)  [↓354]     OK
-Starting work on progTheory
-pegexecTheory       examples/formal-languages/context-free  (3s)  [↓353]     OK
-Starting work on while_lang_lemmasTheory
-arm8_equivTheory           examples/arm/armv8-memory-model (14s)  [↓352]     OK
-Starting work on variableTheory
-progTheory              examples/machine-code/hoare-triple  (2s)  [↓351]     OK
-Starting work on padic_metricTheory
-variableTheory                src/quotient/examples/lambda  (1s)  [↓350]     OK
-Starting work on coimpTheory
-Finished examples/pl-semantics/listImp [#theories: 1]                   (1.249s)
-while_lang_lemmasTheory      examples/Hoare-for-divergence  (3s)  [↓349]     OK
-Starting work on tableauBasicsTheory
-tableauBasicsTheory          examples/logic/modal-tableaux  (2s)  [↓348]     OK
-Starting work on twoSquaresTheory
-padic_metricTheory                         examples/padics  (6s)  [↓347]     OK
-Starting work on UniqueSolutionsTheory
-twoSquaresTheory                     examples/fermat/twosq  (3s)  [↓346]     OK
-Starting work on armTheory
-UniqueSolutionsTheory                         examples/CCS  (2s)  [↓345]     OK
-Starting work on regexpTheory
-regexpTheory                           examples/PSL/regexp  (0s)  [↓344]     OK
-Starting work on linarith-selftest.log
-armTheory                   examples/arm/arm6-verification  (3s)  [↓343]     OK
-Starting work on devTheory
-coimpTheory                    examples/pl-semantics/coimp (12s)  [↓342]     OK
-Starting work on std_logicTheory
-std_logicTheory              examples/Hoare-for-divergence  (2s)  [↓341]     OK
-Starting work on quarityTheory
-quarityTheory                        examples/fermat/twosq  (2s)  [↓340]     OK
-Starting work on large_numberTheory
-devTheory                                     examples/dev  (8s)  [↓339]     OK
-Starting work on for_ndTheory
-for_ndTheory                     examples/pl-semantics/for  (1s)  [↓338]     OK
-Starting work on termTheory
-linarith-selftest.log                    src/auto/linarith (10s)             OK
-Finished src/auto/linarith                                             (11.824s)
-Starting work on ffInstancesTheory
-termTheory                    src/quotient/examples/lambda  (1s)  [↓337]     OK
-Starting work on variableTheory
-variableTheory                 src/quotient/examples/sigma  (1s)  [↓336]     OK
-Starting work on simpleSexpTheory
-simpleSexpTheory    examples/formal-languages/context-free  (1s)  [↓335]     OK
-Starting work on totoTheory
-totoTheory                                 src/finite_maps  (1s)  [↓334]     OK
-Starting work on PrelimsTheory
-PrelimsTheory              examples/lambda/wcbv-reasonable  (0s)  [↓333]     OK
-Starting work on matcherTheory
-large_numberTheory                    examples/probability (12s)  [↓332]     OK
-Starting work on fibonacciTheory
-matcherTheory                          examples/PSL/regexp  (3s)  [↓331]     OK
-Starting work on SubstMachineTheory
-ffInstancesTheory             examples/algebra/finitefield (12s)  [↓330]     OK
-Starting work on addressTheory
-fibonacciTheory                              examples/misc  (6s)  [↓329]     OK
-Starting work on weak_CBVTheory
-addressTheory           examples/machine-code/hoare-triple  (4s)  [↓328]     OK
-Starting work on for_nd_semTheory
-weak_CBVTheory             examples/lambda/wcbv-reasonable  (5s)  [↓327]     OK
-Starting work on ringLibTheory
-SubstMachineTheory         examples/lambda/cbpv-reasonable (11s)  [↓326]     OK
-Starting work on tableauS4Theory
-for_nd_semTheory                 examples/pl-semantics/for  (4s)  [↓325]     OK
-Starting work on alphaTheory
-alphaTheory                   src/quotient/examples/lambda  (1s)  [↓324]     OK
-Starting work on objectTheory
-objectTheory                   src/quotient/examples/sigma  (1s)  [↓323]     OK
-Starting work on comparisonTheory
-ringLibTheory                        examples/algebra/ring  (3s)  [↓322]     OK
-Starting work on selftest.exe
-selftest.exe              src/HolRefute/loading_tests/real  (0s)             OK
-Starting work on selftest.exe
-selftest.exe              src/HolRefute/loading_tests/real  (0s)             OK
-Starting work on loading-selftest.log
-comparisonTheory                           src/finite_maps  (5s)  [↓321]     OK
-Starting work on ctermTheory
-tableauS4Theory              examples/logic/modal-tableaux (11s)  [↓320]     OK
-ctermTheory                         examples/lambda/basics  (3s)  [↓319]     OK
-Starting work on EVAL_semiringTheory
-Starting work on mapCountTheory
-EVAL_semiringTheory                         examples/rings  (0s)  [↓318]     OK
-Starting work on EVAL_quoteTheory
-EVAL_quoteTheory                            examples/rings  (0s)  [↓317]     OK
-Starting work on simpleSexpPEGTheory
-mapCountTheory                       examples/fermat/count  (2s)  [↓316]     OK
-Starting work on for_compileTheory
-loading-selftest.log      src/HolRefute/loading_tests/real (10s)             OK
-Finished src/HolRefute/loading_tests/real                              (11.987s)
-Starting work on AvailabilityTheory
-simpleSexpPEGTheory examples/formal-languages/context-free  (2s)  [↓315]     OK
-Starting work on selftest.exe
-selftest.exe               src/HolRefute/loading_tests/rat  (0s)             OK
-Starting work on selftest.exe
-selftest.exe               src/HolRefute/loading_tests/rat  (0s)             OK
-Starting work on loading-selftest.log
-for_compileTheory                examples/pl-semantics/for (10s)  [↓314]     OK
-Starting work on ffSplitTheory
-loading-selftest.log       src/HolRefute/loading_tests/rat  (9s)             OK
-Finished src/HolRefute/loading_tests/rat                               (11.164s)
-Starting work on MultivariateTheory
-AvailabilityTheory                  examples/dependability (10s)  [↓313]     OK
-Starting work on EVAL_canonicalTheory
-EVAL_canonicalTheory                        examples/rings  (1s)  [↓312]     OK
-Starting work on enumeralTheory
-enumeralTheory                             src/finite_maps  (2s)  [↓311]     OK
-Starting work on WSNTheory
-MultivariateTheory                            examples/CCS  (4s)  [↓310]     OK
-Starting work on railwayTheory
-ffSplitTheory                 examples/algebra/finitefield (10s)  [↓309]     OK
-Starting work on lpc_devicesTheory
-railwayTheory          examples/dependability/case_studies  (9s)  [↓308]     OK
-Starting work on std_logic_soundnessTheory
-lpc_devicesTheory                examples/arm/experimental  (3s)  [↓307]     OK
-Starting work on div_logicTheory
-WSNTheory              examples/dependability/case_studies  (9s)  [↓306]     OK
-Starting work on linarith-instances-selftest.log
-std_logic_soundnessTheory    examples/Hoare-for-divergence  (2s)  [↓305]     OK
-Starting work on aatmonoidTheory
-div_logicTheory              examples/Hoare-for-divergence  (2s)  [↓304]     OK
-Starting work on chap4Theory
-chap4Theory                     examples/lambda/barendregt  (2s)  [↓303]     OK
-Starting work on cycleTheory
-cycleTheory                         examples/fermat/little  (1s)  [↓302]     OK
-Starting work on EVAL_ringTheory
-EVAL_ringTheory                             examples/rings  (0s)  [↓301]     OK
-Starting work on frogpTheory
-linarith-instances-selftest.log src/.../linarith/instances  (8s)             OK
-Finished src/auto/linarith/instances                                    (9.507s)
-Starting work on messageDigestPaddingTheory
-aatmonoidTheory                       examples/algebra/aat  (6s)  [↓300]     OK
-Starting work on transform_FT_RBDTheory
-messageDigestPaddingTheory              examples/Crypto/MD  (4s)  [↓299]     OK
-Starting work on liftTheory
-frogpTheory            examples/dependability/case_studies  (9s)  [↓298]     OK
-Starting work on hoppingTheory
-liftTheory                    src/quotient/examples/lambda  (2s)  [↓297]     OK
-Starting work on md5Theory
-transform_FT_RBDTheory              examples/dependability  (9s)  [↓296]     OK
-Starting work on alphaTheory
-md5Theory                              examples/Crypto/MD5  (2s)  [↓295]     OK
-Starting work on DeepSyntaxTheory
-alphaTheory                    src/quotient/examples/sigma  (1s)  [↓294]     OK
-Starting work on EVAL_ringNormTheory
-DeepSyntaxTheory                               src/integer  (1s)  [↓293]     OK
-Starting work on patriciaTheory
-EVAL_ringNormTheory                         examples/rings  (0s)  [↓292]     OK
-Starting work on heap
-heap                      examples/formal-languages/lambek  (0s)             OK
-Starting work on coreTheory
-hoppingTheory                        examples/fermat/twosq  (8s)  [↓291]     OK
-patriciaTheory                             src/finite_maps  (2s)  [↓290]     OK
-Starting work on LambekTheory
-Starting work on temporalTheory
-coreTheory                  examples/arm/arm6-verification  (3s)  [↓289]     OK
-Starting work on RMSemanticsTheory
-temporalTheory          examples/machine-code/hoare-triple  (1s)  [↓288]     OK
-Starting work on ratRingTheory
-LambekTheory              examples/formal-languages/lambek  (2s)  [↓287]     OK
-Starting work on ExtendedSyntaxTheory
-ratRingTheory                               examples/rings  (3s)  [↓286]     OK
-Starting work on selftest.log
-RMSemanticsTheory            examples/logic/relevant-logic  (7s)  [↓285]     OK
-Starting work on ExecuteSemanticsTheory
-ExtendedSyntaxTheory  examples/PSL/1.01/official-semantics  (8s)  [↓284]     OK
-Starting work on fieldRingTheory
-selftest.log        src/num/theories/cv_compute/automation  (8s)             OK
-Starting work on symmetryTheory
-fieldRingTheory                     examples/algebra/field  (2s)  [↓283]     OK
-Starting work on simpleSexpParseTheory
-ExecuteSemanticsTheory   examples/.../executable-semantics  (8s)  [↓282]     OK
-Starting work on fmaptreeTheory
-symmetryTheory                       examples/fermat/count  (3s)  [↓281]     OK
-Starting work on HeapMachineTheory
-fmaptreeTheory                             src/finite_maps  (0s)  [↓280]     OK
-Starting work on spt_closureTheory
-spt_closureTheory                      examples/algorithms  (1s)  [↓279]     OK
-Starting work on patternTheory
-simpleSexpParseTheory            examples/.../context-free  (7s)  [↓278]     OK
-Starting work on cvrepbaseTheory
-patternTheory                       examples/fermat/little  (1s)  [↓277]     OK
-Starting work on bitArithTheory
-bitArithTheory                                    src/real  (1s)  [↓276]     OK
-Starting work on simpleSetCatTheory
-cvrepbaseTheory src/.../cv_compute/automation/theory_tests  (2s)  [↓275]     OK
-Starting work on liftTheory
-HeapMachineTheory          examples/lambda/cbpv-reasonable  (7s)  [↓274]     OK
-Starting work on integer2-selftest.log
-simpleSetCatTheory          src/pred_set/src/more_theories  (2s)  [↓273]     OK
-Starting work on fmapalTheory
-liftTheory                     src/quotient/examples/sigma  (3s)  [↓272]     OK
-Starting work on nominalFmapTreeTheory
-nominalFmapTreeTheory          examples/lambda/plotkin1975  (0s)  [↓271]     OK
-Starting work on ModelLemmasTheory
-fmapalTheory                               src/finite_maps  (3s)  [↓270]     OK
-Starting work on lameta_completeTheory
-integer2-selftest.log                  src/integer/testing  (6s)             OK
-Starting work on pre_emitTheory
-pre_emitTheory                                    src/emit  (1s)  [↓269]     OK
-Starting work on plotkin2_TechPrelimsTheory
-lameta_completeTheory           examples/lambda/barendregt  (4s)  [↓268]     OK
-Starting work on floating-point-selftest.log
-plotkin2_TechPrelimsTheory     examples/lambda/plotkin1975  (0s)  [↓267]     OK
-Starting work on ExtendedSyntaxTheory
-ModelLemmasTheory      examples/PSL/1.1/official-semantics  (7s)  [↓266]     OK
-Starting work on SlaneyRLTheory
-SlaneyRLTheory               examples/logic/relevant-logic  (4s)  [↓265]     OK
-Starting work on div_logic_soundnessTheory
-floating-point-selftest.log             src/floating-point  (6s)             OK
-Starting work on binary_ieeePropsTheory
-ExtendedSyntaxTheory   examples/PSL/1.1/official-semantics  (6s)  [↓264]     OK
-Starting work on Temporal_LogicTheory
-div_logic_soundnessTheory    examples/Hoare-for-divergence  (3s)  [↓263]     OK
-Starting work on ieeeTheory
-Temporal_LogicTheory           examples/logic/temporal/src  (1s)  [↓262]     OK
-Starting work on extra_realTheory
-ieeeTheory                                       src/float  (1s)  [↓261]     OK
-Starting work on real_algebraTheory
-binary_ieeePropsTheory                  src/floating-point  (6s)  [↓260]     OK
-Starting work on FormalLangTheory
-real_algebraTheory                                src/real  (3s)  [↓259]     OK
-Starting work on padicTheory
-FormalLangTheory                 examples/formal-languages  (2s)  [↓258]     OK
-Starting work on for_nd_compileTheory
-extra_realTheory                 examples/miller/formalize  (6s)  [↓257]     OK
-Starting work on stateTheory
-stateTheory                examples/l3-machine-code/common  (3s)  [↓256]     OK
-Starting work on md5-selftest.log
-padicTheory                                examples/padics  (6s)  [↓255]     OK
-Starting work on std_logic_completenessTheory
-for_nd_compileTheory             examples/pl-semantics/for  (6s)  [↓254]     OK
-Starting work on reductionTheory
-reductionTheory               src/quotient/examples/lambda  (1s)  [↓253]     OK
-Starting work on plotkin3_SECDTheory
-std_logic_completenessTheory examples/Hoare-for-divergence  (2s)  [↓252]     OK
-Starting work on hilbertTheory
-md5-selftest.log                       examples/Crypto/MD5  (6s)             OK
-Finished examples/Crypto/MD5 [#theories: 1]                             (9.673s)
-Starting work on topological_sortTheory
-plotkin3_SECDTheory            examples/lambda/plotkin1975  (6s)  [↓251]     OK
-Starting work on split-registration
-split-registration                            src/simp/src  (0s)             OK
-Starting work on FLTnecklaceTheory
-hilbertTheory     examples/axiomatic-developments/geometry  (6s)  [↓250]     OK
-Starting work on CutFreeTheory
-FLTnecklaceTheory                   examples/fermat/little  (1s)  [↓249]     OK
-Starting work on n-bit-selftest.log
-topological_sortTheory                 examples/algorithms  (6s)  [↓248]     OK
-Starting work on patricia_castsTheory
-CutFreeTheory             examples/formal-languages/lambek  (1s)  [↓247]     OK
-Starting work on regexSemanticsTheory
-regexSemanticsTheory examples/.../regular/regular-play/src  (0s)  [↓246]     OK
-Starting work on exclusion-contracts
-exclusion-contracts                           src/simp/src  (0s)             OK
-Starting work on ordinalTheory
-patricia_castsTheory                       src/finite_maps  (3s)  [↓245]     OK
-Starting work on basis_emitTheory
-ordinalTheory               src/pred_set/src/more_theories  (3s)  [↓244]     OK
-Starting work on ProgramsTheory
-ProgramsTheory             examples/lambda/wcbv-reasonable  (1s)  [↓243]     OK
-Starting work on dBTheory
-n-bit-selftest.log                               src/n-bit  (5s)             OK
-Starting work on real-selftest.log
-basis_emitTheory                                  src/emit  (2s)  [↓242]     OK
-Starting work on lpc_progTheory
-dBTheory                      examples/lambda/other-models  (1s)  [↓241]     OK
-Starting work on AVL_treeTheory
-lpc_progTheory                   examples/arm/experimental  (5s)  [↓240]     OK
-Starting work on lift_machine_ieeeTheory
-real-selftest.log                                 src/real  (5s)             OK
-Starting work on ExampleTheory
-AVL_treeTheory           examples/data-structures/AVL_tree  (5s)  [↓239]     OK
-Starting work on regexExecutableTheory
-regexExecutableTheory        examples/.../regular-play/src  (0s)  [↓238]     OK
-Starting work on lemmasTheory
-ExampleTheory                                 examples/CCS  (2s)  [↓237]     OK
-Starting work on parse_jsonTheory
-lift_machine_ieeeTheory                 src/floating-point  (5s)  [↓236]     OK
-Starting work on integerRingTheory
-integerRingTheory                           examples/rings  (0s)  [↓235]     OK
-Starting work on fieldProjectiveTheory
-lemmasTheory                examples/arm/arm6-verification  (5s)  [↓234]     OK
-Starting work on coalgAxiomsTheory
-parse_jsonTheory            examples/formal-languages/json  (5s)  [↓233]     OK
-Starting work on order-selftest.log
-coalgAxiomsTheory                           src/coalgebras  (4s)  [↓232]     OK
-Starting work on polyTheory
-fieldProjectiveTheory               examples/algebra/field  (5s)  [↓231]     OK
-Starting work on alist_treeTheory
-order-selftest.log                          src/auto/order  (4s)             OK
-Finished src/auto/order                                                 (5.112s)
-Starting work on CoverSemanticsTheory
-alist_treeTheory                           src/finite_maps  (1s)  [↓230]     OK
-Starting work on cvrepleftTheory
-cvrepleftTheory src/.../cv_compute/automation/theory_tests  (2s)  [↓229]     OK
-Starting work on traversal-contracts
-traversal-contracts                           src/simp/src  (0s)             OK
-Starting work on cvrepclash1Theory
-polyTheory                               src/real/analysis  (4s)  [↓228]     OK
-Starting work on cvrepclash2Theory
-CoverSemanticsTheory         examples/logic/relevant-logic  (4s)  [↓227]     OK
-Starting work on cvreprightTheory
-cvrepclash1Theory          src/.../automation/theory_tests  (2s)  [↓226]     OK
-Starting work on finite_fun_exampleTheory
-cvrepclash2Theory          src/.../automation/theory_tests  (2s)  [↓225]     OK
-Starting work on Past_Temporal_LogicTheory
-cvreprightTheory           src/.../automation/theory_tests  (2s)  [↓224]     OK
-Starting work on EVAL_numRingTheory
-EVAL_numRingTheory                          examples/rings  (0s)  [↓223]     OK
-Starting work on floatTheory
-Past_Temporal_LogicTheory      examples/logic/temporal/src  (2s)  [↓222]     OK
-Starting work on prob-selftest.log
-finite_fun_exampleTheory               examples/cv_compute  (4s)  [↓221]     OK
-Starting work on nextTheory
-nextTheory                                examples/dev/dff  (0s)  [↓220]     OK
-Starting work on stableTheory
-stableTheory                              examples/dev/dff  (0s)  [↓219]     OK
-Starting work on tcTheory
-floatTheory                                      src/float  (4s)  [↓218]     OK
-Starting work on complexTheory
-tcTheory                                   src/finite_maps  (1s)  [↓217]     OK
-Starting work on regexMarkedTheory
-regexMarkedTheory    examples/.../regular/regular-play/src  (0s)  [↓216]     OK
-Starting work on contig_supportTheory
-contig_supportTheory      examples/formal-languages/contig  (0s)  [↓215]     OK
-Starting work on betaTheory
-prob-selftest.log                          src/probability  (4s)             OK
-Starting work on tempabsTheory
-tempabsTheory                             examples/dev/dff  (0s)  [↓214]     OK
-Starting work on sha2Theory
-Finished examples/Crypto/MD [#theories: 1]                              (5.355s)
-complexTheory                            src/real/analysis  (4s)  [↓213]     OK
-Starting work on pattern_match_demoTheory
-betaTheory                    src/quotient/examples/lambda  (2s)  [↓212]     OK
-Starting work on ring-selftest.log
-sha2Theory                           examples/Crypto/SHA-2  (4s)  [↓211]     OK
-Starting work on open_bisimulationTheory
-pattern_match_demoTheory                     examples/misc  (4s)  [↓210]     OK
-Starting work on FLTactionTheory
-ring-selftest.log                           examples/rings  (4s)             OK
-Starting work on contextlistsTheory
-contextlistsTheory                  examples/lambda/typing  (0s)  [↓209]     OK
-Starting work on zfset_axiomsTheory
-zfset_axiomsTheory           examples/.../set-theory/zfset  (0s)  [↓208]     OK
-Starting work on ncTheory
-FLTactionTheory                     examples/fermat/little  (2s)  [↓207]     OK
-Starting work on AbstractSubstMachineTheory
-open_bisimulationTheory           examples/.../pi-calculus  (4s)  [↓206]     OK
-Starting work on dffTheory
-dffTheory                                 examples/dev/dff  (0s)  [↓205]     OK
-Starting work on ExampleTheory
-ncTheory                      examples/lambda/other-models  (1s)  [↓204]     OK
-Starting work on ordinalNotationTheory
-ExampleTheory             examples/formal-languages/lambek  (1s)  [↓203]     OK
-Starting work on primrecfnsTheory
-ordinalNotationTheory       src/pred_set/src/more_theories  (2s)  [↓202]     OK
-Starting work on pedersenCommitmentTheory
-AbstractSubstMachineTheory examples/lambda/wcbv-reasonable  (4s)  [↓201]     OK
-Starting work on contigTheory
-Finished examples/formal-languages [#theories: 1]                       (2.716s)
-primrecfnsTheory                    examples/computability  (1s)  [↓200]     OK
-Starting work on cv_golTheory
-pedersenCommitmentTheory   examples/.../pedersenCommitment  (3s)  [↓199]     OK
-Starting work on termination_proverTheory
-contigTheory              examples/formal-languages/contig  (3s)  [↓198]     OK
-Starting work on EncodeTheory
-cv_golTheory                           examples/cv_compute  (3s)  [↓197]     OK
-Starting work on zfsetTheory
-EncodeTheory                               src/Boolify/src  (0s)  [↓196]     OK
-Starting work on cvwordbytesTheory
-termination_proverTheory                  src/tfl/examples  (4s)  [↓195]     OK
-Starting work on regexCachedMarkedTheory
-zfsetTheory                  examples/.../set-theory/zfset  (3s)  [↓194]     OK
-Starting work on compileTheory
-Finished examples/dev/dff [#theories: 4]                                (1.593s)
-regexCachedMarkedTheory      examples/.../regular-play/src  (1s)  [↓193]     OK
-Starting work on permutationTheory
-cvwordbytesTheory          src/.../automation/theory_tests  (3s)  [↓192]     OK
-Starting work on root2Theory
-compileTheory                                 examples/dev  (1s)  [↓191]     OK
-Starting work on diagsTheory
-diagsTheory                   examples/lambda/other-models  (1s)  [↓190]     OK
-Starting work on finite-maps-selftest.log
-root2Theory                                  examples/misc  (3s)  [↓189]     OK
-Starting work on real-selftest2.log
-permutationTheory                    examples/fermat/count  (3s)  [↓188]     OK
-Starting work on standard-recipes
-finite-maps-selftest.log                   src/finite_maps  (3s)             OK
-Starting work on sttTheory
-standard-recipes                              src/simp/src  (2s)             OK
-Starting work on reductionTheory
-real-selftest2.log                       src/real/analysis  (4s)             OK
-Starting work on absConseqTheory
-absConseqTheory        examples/logic/abstract_consequence  (0s)  [↓187]     OK
-Starting work on tamarackTheory
-sttTheory                           examples/lambda/typing  (2s)  [↓186]     OK
-Starting work on ctlTheory
-reductionTheory                src/quotient/examples/sigma  (1s)  [↓185]     OK
-Starting work on div_logic_completenessTheory
-tamarackTheory       examples/hardware/port-full/tamarack2  (3s)  [↓184]     OK
-Starting work on rational-selftest.log
-ctlTheory                                 src/tfl/examples  (3s)  [↓183]     OK
-Starting work on thery-done
-div_logic_completenessTheory examples/Hoare-for-divergence  (3s)  [↓182]     OK
-Starting work on lassocListTheory
-thery-done                                   examples/misc  (3s)             OK
-Starting work on int_bitwiseTheory
-rational-selftest.log                         src/rational  (3s)             OK
-Starting work on aatgroupTheory
-lassocListTheory                             examples/misc  (3s)  [↓181]     OK
-Starting work on AbstractHeapMachineTheory
-int_bitwiseTheory                              src/integer  (3s)  [↓180]     OK
-Starting work on ncfolLangTheory
-Finished examples/logic/abstract_consequence [#theories: 1]             (0.431s)
-aatgroupTheory                        examples/algebra/aat  (3s)  [↓179]     OK
-Starting work on /home/lukasz/work/HOL/worktrees/isabelle-tactics/bin/mkmunge.exe
-mkmunge.exe                                            bin  (0s)             OK
-Starting work on holindex.grm-sig
-holindex.grm-sig                                   src/TeX  (0s)             OK
-Starting work on holindex.lex
-holindex.lex                                       src/TeX  (0s)             OK
-Starting work on holindex.grm-sig
-holindex.grm-sig                                   src/TeX  (0s)             OK
-Starting work on munge.exe
-AbstractHeapMachineTheory  examples/lambda/wcbv-reasonable  (3s)  [↓178]     OK
-Starting work on inttoTheory
-ncfolLangTheory                 examples/logic/ncfolproofs  (3s)  [↓177]     OK
-Starting work on type_schemasTheory
-munge.exe                                     examples/CCS  (3s)             OK
-Starting work on cv_eval_exampleTheory
-inttoTheory                                    src/integer  (3s)  [↓176]     OK
-Starting work on NTpropertiesTheory
-type_schemasTheory                  examples/lambda/typing  (3s)  [↓175]     OK
-Starting work on split-registration
-cv_eval_exampleTheory                  examples/cv_compute  (3s)  [↓174]     OK
-Starting work on mdtTheory
-NTpropertiesTheory  examples/formal-languages/context-free  (3s)  [↓173]     OK
-Starting work on temporal_stateTheory
-mdtTheory                             src/TeX/theory_tests  (0s)  [↓172]     OK
-Starting work on fieldRealTheory
-split-registration                            src/simp/src  (2s)             OK
-Starting work on vbgsetTheory
-vbgsetTheory                   examples/.../set-theory/vbg  (1s)  [↓171]     OK
-Starting work on swapTheory
-temporal_stateTheory       examples/l3-machine-code/common  (2s)  [↓170]     OK
-Starting work on fieldProductTheory
-fieldRealTheory                     examples/algebra/field  (2s)  [↓169]     OK
-Starting work on integer-selftest.log
-swapTheory                    examples/lambda/other-models  (1s)  [↓168]     OK
-Starting work on DecodeTheory
-fieldProductTheory                  examples/algebra/field  (2s)  [↓167]     OK
-Starting work on exclusion-contracts
-DecodeTheory                               src/Boolify/src  (1s)  [↓166]     OK
-Starting work on proj1ATheory
-integer-selftest.log                           src/integer  (2s)             OK
-Starting work on sampleTreeTheory
-proj1ATheory                    src/TeX/theory_tests/proj1  (0s)  [↓165]     OK
-Starting work on munge.exe
-sampleTreeTheory        examples/latex-generation/theories  (0s)  [↓164]     OK
-Starting work on ringExamplesTheory
-exclusion-contracts                           src/simp/src  (2s)             OK
-Starting work on congruence-ext
-munge.exe                 examples/formal-languages/lambek  (2s)             OK
-Finished examples/formal-languages/lambek [#theories: 3]               (10.212s)
-Starting work on bag248Theory
-bag248Theory                          src/TeX/theory_tests  (0s)  [↓163]     OK
-Starting work on tableauKTTheory
-ringExamplesTheory                          examples/rings  (2s)  [↓162]     OK
-Starting work on extended_emitTheory
-congruence-ext                                src/simp/src  (2s)             OK
-Starting work on heap
-Finished src/TeX/theory_tests/proj1 [#theories: 1]                      (0.228s)
-heap                       src/TeX/theory_tests/proj1paper  (0s)             OK
-Starting work on fieldUnitTheory
-tableauKTTheory              examples/logic/modal-tableaux  (2s)  [↓161]     OK
-Starting work on ninetyOneTheory
-extended_emitTheory                               src/emit  (2s)  [↓160]     OK
-Starting work on injected_strlitTheory
-injected_strlitTheory             src/string/theorytesting  (0s)  [↓159]     OK
-Starting work on foo248Theory
-foo248Theory                          src/TeX/theory_tests  (0s)  [↓158]     OK
-Starting work on semi_sensibleTheory
-fieldUnitTheory                     examples/algebra/field  (2s)  [↓157]     OK
-Starting work on cornerTheory
-ninetyOneTheory                           src/tfl/examples  (2s)  [↓156]     OK
-Starting work on Omega_AutomataTheory
-semi_sensibleTheory             examples/lambda/barendregt  (2s)  [↓155]     OK
-Starting work on munger
-cornerTheory                         examples/fermat/twosq  (2s)  [↓154]     OK
-Starting work on concreteBNFTheory
-Omega_AutomataTheory           examples/logic/temporal/src  (2s)  [↓153]     OK
-Starting work on tyabbrevTheory
-munger                                 src/integer/testing  (2s)             OK
-Starting work on test1
-tyabbrevTheory                        src/TeX/theory_tests  (0s)  [↓152]     OK
-Starting work on cvrepdiamondTheory
-concreteBNFTheory                   examples/bnf-datatypes  (2s)  [↓151]     OK
-Starting work on cvrepclashuseTheory
-test1                          src/n-bit/interactive_tests  (2s)             OK
-Starting work on dupop20171208aTheory
-dupop20171208aTheory                  src/TeX/theory_tests  (0s)  [↓150]     OK
-Starting work on bstTheory
-bstTheory               examples/latex-generation/theories  (0s)  [↓149]     OK
-Starting work on traversal-contracts
-cvrepdiamondTheory         src/.../automation/theory_tests  (2s)  [↓148]     OK
-Starting work on someplaceguyTheory
-cvrepclashuseTheory        src/.../automation/theory_tests  (2s)  [↓147]     OK
-Starting work on tableauKTheory
-traversal-contracts                           src/simp/src  (2s)             OK
-Starting work on bnfFixpointFmapTheory
-someplaceguyTheory         src/.../automation/theory_tests  (2s)  [↓146]     OK
-Starting work on pp248Theory
-pp248Theory                           src/TeX/theory_tests  (0s)  [↓145]     OK
-Starting work on FactTheory
-tableauKTheory               examples/logic/modal-tableaux  (2s)  [↓144]     OK
-Starting work on munge.exe
-bnfFixpointFmapTheory               examples/bnf-datatypes  (2s)  [↓143]     OK
-Starting work on lsp-sorting-selftest.log
-FactTheory                                    examples/dev  (2s)  [↓142]     OK
-Starting work on munge.exe
-munge.exe                             src/TeX/theory_tests  (2s)             OK
-Starting work on plotkin4A_CBVPrelimsTheory
-lsp-sorting-selftest.log      tools-poly/lsp/tests/sorting  (2s)             OK
-Finished tools-poly/lsp/tests/sorting                                   (2.748s)
-Starting work on untyabbrevTheory
-untyabbrevTheory                      src/TeX/theory_tests  (0s)  [↓141]     OK
-Starting work on recursivefnsTheory
-munge.exe                         src/string/theorytesting  (2s)             OK
-Starting work on MPlambdaTheory
-recursivefnsTheory                  examples/computability  (0s)  [↓140]     OK
-Starting work on dupop20171208bTheory
-plotkin4A_CBVPrelimsTheory     examples/lambda/plotkin1975  (2s)  [↓139]     OK
-Starting work on foltypesTheory
-dupop20171208bTheory                  src/TeX/theory_tests  (0s)  [↓138]     OK
-Starting work on ipropSyntaxTheory
-ipropSyntaxTheory       examples/logic/propositional_logic  (0s)  [↓137]     OK
-Starting work on dijkstraTheory
-MPlambdaTheory                examples/lambda/other-models  (2s)  [↓136]     OK
-Starting work on munge248.exe
-foltypesTheory                              examples/logic  (2s)  [↓135]     OK
-Starting work on combinML
-Finished examples/formal-languages/regular/regular-play/src [#theories: 4] (3.868s)
-dijkstraTheory                         examples/algorithms  (2s)  [↓134]     OK
-Starting work on ppTheory
-ppTheory                   src/TeX/theory_tests/proj1paper  (0s)  [↓133]     OK
-Starting work on munge
-Finished examples/latex-generation/theories [#theories: 2]              (0.730s)
-munge248.exe                          src/TeX/theory_tests  (2s)             OK
-Starting work on utymunge.exe
-combinML            examples/.../regular/regular-play/emit  (1s)  [↓132]     OK
-Starting work on etaTheory
-munge                      examples/latex-generation/paper  (2s)             OK
-Starting work on type-boundaries
-utymunge.exe                          src/TeX/theory_tests  (2s)             OK
-Starting work on bnfAlgebraTheory
-etaTheory                     src/quotient/examples/lambda  (2s)  [↓131]     OK
-Starting work on test_wordppTheory
-type-boundaries                               src/simp/src  (1s)             OK
-Starting work on GoldblattSlaneyEquivTheory
-bnfAlgebraTheory                    examples/bnf-datatypes  (2s)  [↓130]     OK
-Starting work on autopilotTheory
-test_wordppTheory              src/n-bit/interactive_tests  (2s)  [↓129]     OK
-Starting work on munge.exe
-GoldblattSlaneyEquivTheory   examples/logic/relevant-logic  (2s)  [↓128]     OK
-Starting work on bnfDatatypeTestTheory
-munge.exe                  src/TeX/theory_tests/proj1paper  (2s)             OK
-Starting work on tymunge.exe
-autopilotTheory                              examples/misc  (2s)  [↓127]     OK
-Starting work on FLTfixedpointTheory
-bnfDatatypeTestTheory               examples/bnf-datatypes  (2s)  [↓126]     OK
-Starting work on FLTpetersenTheory
-tymunge.exe                           src/TeX/theory_tests  (2s)             OK
-Starting work on munge_d20171208.exe
-FLTfixedpointTheory                 examples/fermat/little  (2s)  [↓125]     OK
-Starting work on FLTeulerTheory
-FLTpetersenTheory                   examples/fermat/little  (1s)  [↓124]     OK
-Starting work on orderTheory
-munge_d20171208.exe                   src/TeX/theory_tests  (2s)             OK
-Starting work on chap2_7Theory
-FLTeulerTheory                      examples/fermat/little  (1s)  [↓123]     OK
-Starting work on bnfFixpointTheory
-orderTheory                      examples/miller/formalize  (2s)  [↓122]     OK
-Starting work on compilationTheory
-chap2_7Theory                  examples/logic/modal-models  (2s)  [↓121]     OK
-Starting work on finite_setTheory
-bnfFixpointTheory                   examples/bnf-datatypes  (1s)  [↓120]     OK
-Starting work on raw_syntaxTheory
-compilationTheory          examples/lambda/cbpv-reasonable  (1s)  [↓119]     OK
-Starting work on FLTgroupTheory
-finite_setTheory                     src/quotient/examples  (2s)  [↓118]     OK
-Starting work on holrlenv.exe
-raw_syntaxTheory              examples/lambda/other-models  (1s)  [↓117]     OK
-Starting work on lambda_holTheory
-FLTgroupTheory                      examples/fermat/little  (1s)  [↓116]     OK
-Starting work on mergesortTheory
-holrlenv.exe                       examples/RL_Environment  (2s)             OK
-Finished examples/RL_Environment                                        (2.639s)
-Starting work on cvxferTheory
-lambda_holTheory                  examples/lambda/examples  (1s)  [↓115]     OK
-Starting work on IntuitionisticNDGTheory
-cvxferTheory                         src/transfer/examples  (0s)  [↓114]     OK
-Starting work on ptopTheory
-mergesortTheory                                   src/sort  (1s)  [↓113]     OK
-Starting work on emitOrdinalTheory
-ptopTheory                             examples/imperative  (0s)  [↓112]     OK
-Starting work on tamarackTheory
-tamarackTheory            examples/hardware/port/tamarack2  (0s)  [↓111]     OK
-Starting work on ordNotationSemanticsTheory
-IntuitionisticNDGTheory examples/logic/propositional_logic  (1s)  [↓110]     OK
-Starting work on context-free-test.log
-emitOrdinalTheory                                 src/emit  (1s)  [↓109]     OK
-Starting work on vbgnatsTheory
-ordNotationSemanticsTheory  src/pred_set/src/more_theories  (1s)  [↓108]     OK
-Starting work on aweTheory
-vbgnatsTheory                  examples/.../set-theory/vbg  (0s)  [↓107]     OK
-Starting work on emit-selftest.log
-context-free-test.log            examples/.../context-free  (1s)             OK
-Starting work on semanticsTheory
-aweTheory                                 src/tfl/examples  (1s)  [↓106]     OK
-Starting work on unary_recfnsTheory
-emit-selftest.log                                 src/emit  (1s)             OK
-Starting work on utilsLibSupportTheory
-semanticsTheory                src/quotient/examples/sigma  (1s)  [↓105]     OK
-Starting work on STETheory
-unary_recfnsTheory                  examples/computability  (1s)  [↓104]     OK
-Starting work on pdbTransferTheory
-utilsLibSupportTheory      examples/l3-machine-code/common  (1s)  [↓103]     OK
-Starting work on ccs-selftest.log
-STETheory                                     examples/STE  (1s)  [↓102]     OK
-Starting work on gmtermTheory
-pdbTransferTheory             examples/lambda/other-models  (1s)  [↓101]     OK
-Starting work on imperativeTheory
-ccs-selftest.log                              examples/CCS  (1s)             OK
-Finished examples/CCS [#theories: 16]                                  (54.581s)
-Starting work on summationTheory
-imperativeTheory                       examples/imperative  (0s)  [↓100]     OK
-Starting work on FLTnumberTheory
-summationTheory                        examples/Crypto/RSA  (0s)   [↓99]     OK
-Starting work on examplesTheory
-gmtermTheory                  examples/lambda/other-models  (1s)   [↓98]     OK
-Starting work on IntuitionisticHilbertTheory
-IntuitionisticHilbertTheory  .../logic/propositional_logic  (0s)   [↓97]     OK
-Starting work on ext_finite_setTheory
-FLTnumberTheory                     examples/fermat/little  (1s)   [↓96]     OK
-Starting work on powerTheory
-examplesTheory                         examples/cv_compute  (1s)   [↓95]     OK
-Starting work on tripleTheory
-powerTheory                            examples/Crypto/RSA  (0s)   [↓94]     OK
-Starting work on errorStateMonadTheory
-errorStateMonadTheory                src/monad/more_monads  (0s)   [↓93]     OK
-Starting work on tamarackProof1Theory
-ext_finite_setTheory                 src/quotient/examples  (1s)   [↓92]     OK
-Starting work on msgTheory
-tripleTheory               examples/l3-machine-code/common  (1s)   [↓91]     OK
-Starting work on PropLogicTheory
-tamarackProof1Theory      examples/hardware/port/tamarack2  (0s)   [↓90]     OK
-Starting work on cfree_quotientTheory
-msgTheory                            src/quotient/examples  (1s)   [↓89]     OK
-Starting work on decompilerLibSupportTheory
-PropLogicTheory         examples/logic/propositional_logic  (1s)   [↓88]     OK
-Starting work on nfmbstTheory
-cfree_quotientTheory                   src/quotient/choice  (1s)   [↓87]     OK
-Starting work on lnamelessTheory
-decompilerLibSupportTheory         examples/.../decompiler  (1s)   [↓86]     OK
-Starting work on sexpcodeTheory
-nfmbstTheory                         src/transfer/examples  (1s)   [↓85]     OK
-Starting work on congruentTheory
-lnamelessTheory               examples/lambda/other-models  (1s)   [↓84]     OK
-Starting work on IntuitionisticSemanticsTheory
-congruentTheory                        examples/Crypto/RSA  (0s)   [↓83]     OK
-Starting work on clTheory
-IntuitionisticSemanticsTheory      .../propositional_logic  (0s)   [↓82]     OK
-Starting work on sttVariantsTheory
-sexpcodeTheory      examples/formal-languages/context-free  (1s)   [↓81]     OK
-Starting work on imperative-selftest.log
-clTheory                                  examples/ind_def  (0s)   [↓80]     OK
-Starting work on fmspTheory
-sttVariantsTheory                   examples/lambda/typing  (1s)   [↓79]     OK
-Starting work on binomialTheory
-imperative-selftest.log                examples/imperative  (1s)             OK
-Finished examples/imperative [#theories: 2]                             (2.122s)
-Starting work on ordinalTheory
-binomialTheory                         examples/Crypto/RSA  (0s)   [↓78]     OK
-Starting work on traverse-ext
-fmspTheory                           src/transfer/examples  (1s)   [↓77]     OK
-Starting work on CoderTheory
-ordinalTheory                  examples/.../set-theory/vbg  (1s)   [↓76]     OK
-Starting work on bnfMutualTestTheory
-traverse-ext                                  src/simp/src  (0s)             OK
-Starting work on for_monadicTheory
-CoderTheory                                src/Boolify/src  (0s)   [↓75]     OK
-Starting work on takahashiTheory
-bnfMutualTestTheory                 examples/bnf-datatypes  (1s)   [↓74]     OK
-Starting work on FLTbinomialTheory
-for_monadicTheory                examples/pl-semantics/for  (1s)   [↓73]     OK
-Starting work on psl-regexp-selftest.log
-takahashiTheory                 examples/lambda/barendregt  (1s)   [↓72]     OK
-Starting work on bnfFixBNFTestTheory
-FLTbinomialTheory                   examples/fermat/little  (1s)   [↓71]     OK
-Starting work on cvxferExamplesTheory
-psl-regexp-selftest.log                examples/PSL/regexp  (1s)             OK
-Finished examples/PSL/regexp [#theories: 2]                             (6.350s)
-Starting work on dirGraphTheory
-bnfFixBNFTestTheory                 examples/bnf-datatypes  (1s)   [↓70]     OK
-Starting work on hfsTheory
-dirGraphTheory                                  src/search  (0s)   [↓69]     OK
-Starting work on binder-basics-selftest.log
-cvxferExamplesTheory                 src/transfer/examples  (0s)   [↓68]     OK
-Starting work on opsemTheory
-hfsTheory                                     examples/hfs  (0s)   [↓67]     OK
-Starting work on pegSampleTheory
-binder-basics-selftest.log          examples/lambda/basics  (0s)             OK
-Finished examples/lambda/basics [#theories: 6]                         (20.938s)
-Starting work on hoasTheory
-opsemTheory                               examples/ind_def  (1s)   [↓66]     OK
-Starting work on hol_dpllTheory
-pegSampleTheory     examples/formal-languages/context-free  (1s)   [↓65]     OK
-Starting work on countable_typesTheory
-hoasTheory                    examples/lambda/other-models  (0s)   [↓64]     OK
-Starting work on mweTheory
-countable_typesTheory       src/pred_set/src/more_theories  (0s)   [↓63]     OK
-Starting work on gh1431Theory
-hol_dpllTheory          examples/logic/propositional_logic  (0s)   [↓62]     OK
-Starting work on fermatTheory
-fermatTheory                           examples/Crypto/RSA  (0s)   [↓61]     OK
-Starting work on tamarackProof2Theory
-gh1431Theory                  src/finite_maps/theory_tests  (0s)   [↓60]     OK
-Starting work on bnfRegisterTheory
-mweTheory                                 src/tfl/examples  (0s)   [↓59]     OK
-Starting work on IntuitionisticMetaTheory
-tamarackProof2Theory      examples/hardware/port/tamarack2  (0s)   [↓58]     OK
-Starting work on bnfDeriveFmapTheory
-bnfRegisterTheory                   examples/bnf-datatypes  (0s)   [↓57]     OK
-Starting work on MLTheory
-IntuitionisticMetaTheory  examples/.../propositional_logic  (0s)   [↓56]     OK
-Starting work on sequenceTheory
-bnfDeriveFmapTheory                 examples/bnf-datatypes  (0s)   [↓55]     OK
-Starting work on goedelCodeTheory
-MLTheory                                 examples/MLsyntax  (0s)   [↓54]     OK
-Starting work on fsetsTheory
-sequenceTheory                   examples/miller/formalize  (0s)   [↓53]     OK
-Starting work on string_encodingTheory
-goedelCodeTheory                    examples/computability  (0s)   [↓52]     OK
-Starting work on string-selftest.log
-fsetsTheory                          src/transfer/examples  (0s)   [↓51]     OK
-Starting work on veblenTheory
-string_encodingTheory                           src/string  (0s)   [↓50]     OK
-Starting work on lsp-init-selftest.log
-string-selftest.log                             src/string  (0s)             OK
-Starting work on lambda_substTheory
-lsp-init-selftest.log                 tools-poly/lsp/tests  (0s)             OK
-Starting work on bnfShapesTheory
-veblenTheory                src/pred_set/src/more_theories  (0s)   [↓49]     OK
-Starting work on errorMonadTheory
-lambda_substTheory                        src/tfl/examples  (0s)   [↓48]     OK
-Starting work on tailrecAckermannTheory
-errorMonadTheory                     src/monad/more_monads  (0s)   [↓47]     OK
-Starting work on countcharsTheory
-bnfShapesTheory                     examples/bnf-datatypes  (0s)   [↓46]     OK
-Starting work on bftTheory
-tailrecAckermannTheory                       examples/misc  (0s)   [↓45]     OK
-Starting work on more-set-selftest.log
-countcharsTheory                       examples/countchars  (0s)   [↓44]     OK
-Starting work on streamTheory
-bftTheory                                       src/search  (0s)   [↓43]     OK
-Starting work on gh1612ATheory
-gh1612ATheory                         src/TeX/theory_tests  (0s)   [↓42]     OK
-Starting work on replay-order
-more-set-selftest.log       src/pred_set/src/more_theories  (0s)             OK
-Starting work on dftTheory
-replay-order                                  src/simp/src  (0s)             OK
-Starting work on ring-selftest.log
-streamTheory                                src/coalgebras  (0s)   [↓41]     OK
-Starting work on concreteBNF2Theory
-dftTheory                                       src/search  (0s)   [↓40]     OK
-Starting work on lsp-init-bare-selftest.log
-ring-selftest.log                    examples/algebra/ring  (0s)             OK
-Finished examples/algebra/ring [#theories: 1]                          (10.809s)
-Starting work on balancedParensTheory
-concreteBNF2Theory                  examples/bnf-datatypes  (0s)   [↓39]     OK
-Starting work on algebraTheory
-lsp-init-bare-selftest.log            tools-poly/lsp/tests  (0s)             OK
-Starting work on cond-rewr-ext
-balancedParensTheory                         examples/misc  (0s)   [↓38]     OK
-Starting work on tacticparse-selftest.log
-algebraTheory                             examples/ind_def  (0s)   [↓37]     OK
-Starting work on prnlistTheory
-tacticparse-selftest.log              tools-poly/lsp/tests  (0s)             OK
-Finished tools-poly/lsp/tests                                         (251.782s)
-Starting work on precparserTheory
-cond-rewr-ext                                 src/simp/src  (0s)             OK
-Starting work on zipperTheory
-prnlistTheory                       examples/computability  (0s)   [↓36]     OK
-Starting work on more-monads-selftest.log
-precparserTheory    examples/formal-languages/context-free  (0s)   [↓35]     OK
-Starting work on injected_strlit2Theory
-zipperTheory                      examples/data-structures  (0s)   [↓34]     OK
-Starting work on Iflag-selftest.log
-injected_strlit2Theory            src/string/theorytesting  (0s)   [↓33]     OK
-Starting work on PARITYTheory
-more-monads-selftest.log             src/monad/more_monads  (0s)             OK
-Starting work on gh1612BTheory
-Iflag-selftest.log               tools/Holmake/tests/Iflag  (0s)             OK
-Finished tools/Holmake/tests/Iflag                                      (0.630s)
-PARITYTheory                               examples/parity  (0s)   [↓32]     OK
-Starting work on tex-selftest.log
-Starting work on delTheory
-gh1612BTheory                         src/TeX/theory_tests  (0s)   [↓31]     OK
-Starting work on my_listTheory
-tex-selftest.log                                   src/TeX  (0s)             OK
-Starting work on rsaTheory
-delTheory                                 src/tfl/examples  (0s)   [↓30]     OK
-Starting work on bag-selftest.log
-my_listTheory               examples/arm/arm6-verification  (0s)   [↓29]     OK
-Starting work on cpsTheory
-rsaTheory                              examples/Crypto/RSA  (0s)   [↓28]     OK
-Starting work on bnfInitialTestTheory
-bag-selftest.log                                   src/bag  (0s)             OK
-Starting work on EncodeVarTheory
-cpsTheory                            src/transfer/examples  (0s)   [↓27]     OK
-Starting work on BmarkTheory
-bnfInitialTestTheory                examples/bnf-datatypes  (0s)   [↓26]     OK
-Starting work on regular-play-selftest.log
-Finished examples/formal-languages/regular/regular-play/emit [#theories: 1] (2.178s)
-Finished examples/formal-languages/regular/regular-play/lib             (0.000s)
-EncodeVarTheory                            src/Boolify/src  (0s)   [↓25]     OK
-Starting work on tamarackProof3Theory
-BmarkTheory                                  examples/misc  (0s)   [↓24]     OK
-Starting work on sampleTheory
-tamarackProof3Theory      examples/hardware/port/tamarack2  (0s)   [↓23]     OK
-sampleTheory                      src/string/theorytesting  (0s)   [↓22]     OK
-Starting work on contMonadTheory
-Starting work on inftreeTheory
-regular-play-selftest.log        examples/.../regular-play  (0s)             OK
-Finished examples/formal-languages/regular/regular-play                 (0.531s)
-Starting work on selftest.log
-inftreeTheory                         src/datatype/inftree  (0s)   [↓21]     OK
-Starting work on tailcallcvexampleTheory
-selftest.log                               src/Boolify/src  (0s)             OK
-Starting work on coalgebra-selftest.log
-contMonadTheory                              examples/misc  (0s)   [↓20]     OK
-Starting work on sort-selftest.log
-tailcallcvexampleTheory              src/transfer/examples  (0s)   [↓19]     OK
-Starting work on monoidTreeTheory
-coalgebra-selftest.log                      src/coalgebras  (0s)             OK
-sort-selftest.log                                 src/sort  (0s)             OK
-Starting work on BTheory
-Starting work on errorLogMonadTheory
-BTheory                     examples/developers/ThmSetData  (0s)   [↓18]     OK
-Starting work on ATheory
-monoidTreeTheory                  examples/data-structures  (0s)   [↓17]     OK
-Starting work on readerMonadTheory
-errorLogMonadTheory                  src/monad/more_monads  (0s)   [↓16]     OK
-Starting work on replay-order
-ATheory                     examples/developers/ThmSetData  (0s)   [↓15]     OK
-Starting work on wardTheory
-readerMonadTheory                    src/monad/more_monads  (0s)   [↓14]     OK
-replay-order                                  src/simp/src  (0s)             OK
-Finished src/simp/src                                                 (170.556s)
-Starting work on cond_expTheory
-Starting work on transfer-selftest.log
-wardTheory                                   examples/misc  (0s)   [↓13]     OK
-Starting work on milTheory
-cond_expTheory                            src/tfl/examples  (0s)   [↓12]     OK
-transfer-selftest.log                         src/transfer  (0s)             OK
-Starting work on PARITY_exercisesTheory
-Starting work on injected_strlit3Theory
-milTheory                                 examples/ind_def  (0s)   [↓11]     OK
-Starting work on revTheory
-PARITY_exercisesTheory                     examples/parity  (0s)   [↓10]     OK
-Starting work on monosetTheory
-injected_strlit3Theory            src/string/theorytesting  (0s)    [↓9]     OK
-Starting work on cpsExamplesTheory
-revTheory                                 src/tfl/examples  (0s)    [↓8]     OK
-Starting work on oddfunpowTheory
-monosetTheory                             examples/ind_def  (0s)    [↓7]     OK
-Starting work on nested_zeroTheory
-cpsExamplesTheory                    src/transfer/examples  (0s)    [↓6]     OK
-Starting work on hfbTheory
-oddfunpowTheory                              examples/misc  (0s)    [↓5]     OK
-Starting work on check_gh248
-nested_zeroTheory                         src/tfl/examples  (0s)    [↓4]     OK
-check_gh248                           src/TeX/theory_tests  (0s)             OK
-Starting work on otherTheory
-Starting work on CTheory
-hfbTheory                                     examples/hfs  (0s)    [↓3]     OK
-Starting work on gh1612CTheory
-otherTheory                       src/string/theorytesting  (0s)    [↓2]     OK
-Starting work on stringlit_output
-CTheory                     examples/developers/ThmSetData  (0s)    [↓1]     OK
-Starting work on check_gh242
-stringlit_output                  src/string/theorytesting  (0s)             OK
-Starting work on modTex.tex
-gh1612CTheory                         src/TeX/theory_tests  (0s)    [↓0]     OK
-Starting work on paper.tex
-check_gh242                           src/TeX/theory_tests  (0s)             OK
-modTex.tex                             src/integer/testing  (0s)             OK
-Starting work on check_gh248
-Starting work on output
-check_gh248                           src/TeX/theory_tests  (0s)             OK
-Starting work on utyabb_output
-paper.tex                  examples/latex-generation/paper  (0s)             OK
-Finished examples/latex-generation/paper                                (3.173s)
-output                                src/TeX/theory_tests  (0s)             OK
-Starting work on stringlit_output
-Starting work on check_gh242
-stringlit_output                  src/string/theorytesting  (0s)             OK
-Starting work on tyabb_output
-check_gh242                           src/TeX/theory_tests  (0s)             OK
-Starting work on paper.tex
-utyabb_output                         src/TeX/theory_tests  (0s)             OK
-Starting work on link-to-sigobj
-tyabb_output                          src/TeX/theory_tests  (0s)             OK
-Starting work on replacement-tests
-paper.tex                  src/TeX/theory_tests/proj1paper  (0s)             OK
-Finished src/TeX/theory_tests/proj1paper [#theories: 1]                 (3.481s)
-link-to-sigobj                             src/probability  (0s)             OK
-Finished src/probability [#theories: 9]                               (173.050s)
-Starting work on dupop20171208
-Starting work on link-to-sigobj
-replacement-tests  src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on replacement-tests
-dupop20171208                         src/TeX/theory_tests  (0s)             OK
-link-to-sigobj                              src/coalgebras  (0s)             OK
-Finished src/coalgebras [#theories: 9]                                 (33.337s)
-Starting work on dupop20171208
-Starting work on link-to-sigobj
-replacement-tests  src/HolRefute/loading_tests/persistence  (0s)             OK
-dupop20171208                         src/TeX/theory_tests  (0s)             OK
-Starting work on replacement-tests
-Starting work on link-to-sigobj
-link-to-sigobj                                  src/string  (0s)             OK
-Finished src/string [#theories: 3]                                      (3.776s)
-Starting work on link-to-sigobj
-replacement-tests  src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on replacement-tests
-link-to-sigobj                                src/rational  (0s)             OK
-Finished src/rational                                                   (3.968s)
-Starting work on link-to-sigobj
-link-to-sigobj                                   src/hol88  (0s)             OK
-Finished src/hol88                                                      (0.007s)
-replacement-tests  src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on replacement-tests
-Starting work on link-to-sigobj
-link-to-sigobj                           src/real/analysis  (0s)             OK
-Finished src/real/analysis [#theories: 10]                            (154.452s)
-Starting work on link-to-sigobj
-link-to-sigobj                 examples/logic/temporal/src  (0s)             OK
-Finished examples/logic/temporal/src [#theories: 3]                     (7.800s)
-Starting work on link-to-sigobj
-link-to-sigobj                              examples/rings  (0s)             OK
-Finished examples/rings [#theories: 9]                                 (17.274s)
-Starting work on check_utyabb_output
-link-to-sigobj                                  src/HolSmt  (0s)             OK
-Finished src/HolSmt [#theories: 1]                                    (124.215s)
-Starting work on link-to-sigobj
-check_utyabb_output                   src/TeX/theory_tests  (0s)             OK
-Starting work on link-to-sigobj
-link-to-sigobj                                     src/bag  (0s)             OK
-Finished src/bag                                                        (0.619s)
-link-to-sigobj                             src/finite_maps  (0s)             OK
-Finished src/finite_maps [#theories: 11]                               (39.989s)
-Starting work on link-to-sigobj
-Starting work on link-to-sigobj
-link-to-sigobj              src/pred_set/src/more_theories  (0s)             OK
-Finished src/pred_set/src/more_theories [#theories: 8]                 (20.014s)
-Starting work on link-to-sigobj
-link-to-sigobj      src/num/theories/cv_compute/automation  (0s)             OK
-Finished src/num/theories/cv_compute/automation [#theories: 5]         (32.717s)
-Starting work on link-to-sigobj
-link-to-sigobj                                    src/real  (0s)             OK
-Finished src/real [#theories: 7]                                       (49.244s)
-Starting work on link-to-sigobj
-link-to-sigobj                                  src/update  (0s)             OK
-Finished src/update [#theories: 1]                                      (0.521s)
-Starting work on link-to-sigobj
-link-to-sigobj                       src/monad/more_monads  (0s)             OK
-Finished src/monad/more_monads [#theories: 5]                           (3.824s)
-Starting work on link-to-sigobj
-link-to-sigobj                          src/floating-point  (0s)             OK
-Finished src/floating-point [#theories: 5]                             (58.476s)
-Starting work on link-to-sigobj
-link-to-sigobj                                    src/emit  (0s)             OK
-Finished src/emit [#theories: 4]                                       (12.181s)
-Starting work on link-to-sigobj
-link-to-sigobj                             src/Boolify/src  (0s)             OK
-Finished src/Boolify/src [#theories: 4]                                 (4.874s)
-Starting work on check_output
-link-to-sigobj                               src/HolRefute  (0s)             OK
-Finished src/HolRefute [#theories: 2]                                   (4.829s)
-Starting work on link-to-sigobj
-check_output                          src/TeX/theory_tests  (0s)             OK
-Starting work on link-to-sigobj
-link-to-sigobj                                  src/search  (0s)             OK
-Finished src/search [#theories: 3]                                      (2.077s)
-Starting work on link-to-sigobj
-link-to-sigobj                                    src/sort  (0s)             OK
-Finished src/sort [#theories: 1]                                        (2.466s)
-link-to-sigobj                                     src/TeX  (0s)             OK
-Starting work on link-to-sigobj
-Starting work on link-to-sigobj
-link-to-sigobj                                   src/n-bit  (0s)             OK
-Finished src/n-bit [#theories: 7]                                      (40.732s)
-Starting work on link-to-sigobj
-link-to-sigobj                            src/res_quan/src  (0s)             OK
-Finished src/res_quan/src [#theories: 1]                                (7.202s)
-Starting work on link-to-sigobj
-link-to-sigobj                                src/transfer  (0s)             OK
-Finished src/transfer [#theories: 1]                                    (1.108s)
-Starting work on link-to-sigobj
-link-to-sigobj                                 src/integer  (0s)             OK
-Finished src/integer [#theories: 4]                                    (21.875s)
-Starting work on link-to-sigobj
-link-to-sigobj                            src/algebra/base  (0s)             OK
-Finished src/algebra/base                                               (0.011s)
-Starting work on check_tyabb_output
-link-to-sigobj                    src/algebra/construction  (0s)             OK
-Finished src/algebra/construction [#theories: 2]                       (38.997s)
-Starting work on link-to-sigobj
-check_tyabb_output                    src/TeX/theory_tests  (0s)             OK
-Starting work on link-to-sigobj
-link-to-sigobj                        src/datatype/inftree  (0s)             OK
-Finished src/datatype/inftree [#theories: 1]                            (0.472s)
-Starting work on link-to-sigobj
-link-to-sigobj                                   src/float  (0s)             OK
-Finished src/float [#theories: 2]                                       (7.267s)
-link-to-sigobj                   src/floating-point/native  (0s)             OK
-Finished src/floating-point/native                                     (51.303s)
-Starting work on modTeX_comparison
-Finished examples/Crypto/RSA [#theories: 6]                             (2.603s)
-Finished examples/Crypto/SHA-2 [#theories: 1]                           (5.095s)
-Finished examples/algebra/field [#theories: 11]                        (56.357s)
-Finished examples/Crypto/pedersenCommitment [#theories: 1]              (4.372s)
-Finished examples/Crypto/sigmaProtocol [#theories: 1]                  (49.907s)
-Finished examples/Hoare-for-divergence [#theories: 8]                  (26.951s)
-Finished examples/MLsyntax [#theories: 1]                               (0.937s)
-Finished examples/PSL/1.01/official-semantics [#theories: 8]           (31.570s)
-Finished examples/PSL/1.01/executable-semantics [#theories: 1]          (9.184s)
-Finished examples/PSL/1.1/official-semantics [#theories: 11]           (39.370s)
-Finished examples/STE [#theories: 1]                                    (1.986s)
-Finished examples/algebra/aat [#theories: 2]                           (10.865s)
-Finished examples/algorithms [#theories: 3]                            (10.676s)
-Finished examples/arm/arm6-verification [#theories: 6]                 (16.917s)
-Finished examples/arm/armv8-memory-model [#theories: 8]                (25.889s)
-Finished examples/machine-code/hoare-triple [#theories: 5]             (12.371s)
-Finished examples/machine-code/decompiler [#theories: 1]                (1.635s)
-Finished examples/arm/experimental [#theories: 3]                      (15.619s)
-Finished examples/axiomatic-developments/geometry [#theories: 1]        (6.612s)
-Finished examples/axiomatic-developments/set-theory/vbg [#theories: 3]  (3.330s)
-Finished examples/axiomatic-developments/set-theory/zfset [#theories: 2] (5.058s)
-Finished examples/bnf-datatypes [#theories: 12]                        (18.894s)
-Finished examples/computability [#theories: 5]                          (5.996s)
-Finished examples/countchars [#theories: 1]                             (0.798s)
-Finished examples/cv_compute [#theories: 4]                            (15.198s)
-Finished examples/data-structures [#theories: 2]                        (1.051s)
-Finished examples/misc [#theories: 11]                                 (29.246s)
-Finished examples/data-structures/AVL_tree [#theories: 1]               (6.328s)
-Finished examples/miller/formalize [#theories: 7]                      (18.602s)
-Finished examples/dependability/case_studies [#theories: 4]            (43.320s)
-Finished examples/dependability [#theories: 2]                         (22.749s)
-Finished examples/dev [#theories: 4]                                   (26.364s)
-Finished examples/developers/ThmSetData [#theories: 3]                  (0.688s)
-Finished examples/algebra/finitefield [#theories: 12]                 (111.011s)
-Finished examples/fermat/little [#theories: 10]                        (20.690s)
-Finished examples/fermat/twosq [#theories: 12]                         (40.725s)
-Finished examples/fermat/count [#theories: 3]                          (11.313s)
-Finished examples/formal-languages/context-free [#theories: 11]        (31.283s)
-Finished examples/formal-languages/contig [#theories: 2]                (5.157s)
-Finished examples/formal-languages/json [#theories: 1]                  (5.837s)
-Finished examples/formal-languages/pi-calculus [#theories: 2]          (17.020s)
-Finished examples/formal-languages/regular/regular-play/test            (0.000s)
-Finished examples/hardware/port-full/tamarack2 [#theories: 1]           (3.918s)
-Finished examples/hardware/port/tamarack2 [#theories: 4]                (2.170s)
-Finished examples/hfs [#theories: 2]                                    (1.301s)
-Finished examples/ind_def [#theories: 5]                                (3.695s)
-Finished examples/l3-machine-code/common [#theories: 4]                (10.770s)
-Finished examples/lambda/barendregt [#theories: 18]                   (126.840s)
-Finished examples/lambda/other-models [#theories: 11]                  (21.695s)
-Finished examples/lambda/wcbv-reasonable [#theories: 5]                (16.225s)
-Finished examples/lambda/cbpv-reasonable [#theories: 6]                (44.427s)
-Finished examples/lambda/examples [#theories: 1]                        (2.043s)
-Finished examples/lambda/plotkin1975 [#theories: 4]                    (11.037s)
-Finished examples/lambda/typing [#theories: 4]                          (8.379s)
-Finished examples/logic [#theories: 1]                                  (2.466s)
-Finished examples/logic/modal-tableaux [#theories: 5]                  (20.185s)
-Finished examples/logic/modal-models [#theories: 13]                   (99.113s)
-Finished examples/logic/ncfolproofs [#theories: 1]                      (3.514s)
-Finished examples/logic/propositional_logic [#theories: 7]              (7.580s)
-Finished examples/logic/relevant-logic [#theories: 7]                  (56.094s)
-Finished examples/padics [#theories: 4]                                (20.813s)
-Finished examples/parity [#theories: 2]                                 (0.614s)
-Finished examples/pl-semantics/coimp [#theories: 1]                    (13.483s)
-Finished examples/pl-semantics/for [#theories: 6]                      (38.005s)
-Finished examples/probability [#theories: 4]                           (86.111s)
-Finished src/HolQbf                                                     (0.000s)
-Finished src/HolRefute/loading_tests/core [#theories: 2]               (19.664s)
-Finished src/TeX/theory_tests [#theories: 11]                          (18.021s)
-Finished src/finite_maps/theory_tests [#theories: 1]                    (1.061s)
-Finished src/n-bit/interactive_tests [#theories: 1]                     (5.181s)
-Finished src/num/theories/cv_compute/automation/theory_tests [#theories: 9] (27.054s)
-Finished src/quotient/choice [#theories: 1]                             (1.581s)
-Finished src/quotient/examples [#theories: 5]                           (7.278s)
-Finished src/quotient/examples/lambda [#theories: 7]                   (14.813s)
-Finished src/quotient/examples/sigma [#theories: 6]                    (13.225s)
-Finished src/string/theorytesting [#theories: 5]                        (4.468s)
-Finished src/tfl/examples [#theories: 10]                              (16.561s)
-Finished src/transfer/examples [#theories: 8]                           (6.622s)
-modTeX_comparison                      src/integer/testing  (0s)             OK
-Finished src/integer/testing                                           (10.720s)
-replacement-tests  src/HolRefute/loading_tests/persistence (17s)             OK
-Starting work on replacement-tests
-replacement-tests  src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on replacement-tests
-replacement-tests  src/HolRefute/loading_tests/persistence (16s)             OK
-Finished src/HolRefute/loading_tests/persistence [#theories: 12]      (208.606s)
-Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/auto/rules/theory_tests [21 Nov, 22:03:25]
-[0mScanned 2 directories
-Starting work on state-replay-check
-Starting work on reload-check
-reload-check                                                (0s)             OK
-state-replay-check                                          (0s)             OK
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/auto/rules/theory_tests built successfully.
-[1mBuilding directory src/auto/linarith/theory_tests [21 Nov, 22:03:26]
-[0mScanned 6 directories
-Building 6 theory files
-Starting work on linarithDiamondRootTheory
-Starting work on linarithRoundTripBaseTheory
-linarithDiamondRootTheory                                  (12s)   [1/6]     OK
-Starting work on linarithDiamondRemoveTheory
-Starting work on linarithDiamondAddTheory
-linarithRoundTripBaseTheory                                (13s)   [2/6]     OK
-Starting work on linarithRoundTripChildTheory
-linarithDiamondAddTheory                                   (12s)   [3/6]     OK
-linarithDiamondRemoveTheory                                (12s)   [4/6]     OK
-Starting work on linarithDiamondChildTheory
-linarithRoundTripChildTheory                               (12s)   [5/6]     OK
-linarithDiamondChildTheory                                 (12s)   [6/6]     OK
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/auto/linarith/theory_tests built successfully.
-[1mBuilding directory src/auto/clasimp/theory_tests [21 Nov, 22:04:12]
-[0mScanned 9 directories
-Building 16 theory files
-Starting work on iffDiamondRootTheory
-Starting work on transportPersistentBaseTheory
-Starting work on iffWithinRemoveTheory
-iffDiamondRootTheory                                       (14s)  [1/16]     OK
-Starting work on iffBottomUpTheory
-transportPersistentBaseTheory                              (14s)  [2/16]     OK
-Starting work on iffRoundTripBaseTheory
-iffWithinRemoveTheory                                      (15s)  [3/16]     OK
-Starting work on iffDiamondAddTheory
-iffDiamondAddTheory                                        (14s)  [4/16]     OK
-Starting work on iffBatchTheory
-iffBottomUpTheory                                          (15s)  [5/16]     OK
-Starting work on iffDiamondRemoveTheory
-iffRoundTripBaseTheory                                     (15s)  [6/16]     OK
-Starting work on transportPersistentChildTheory
-iffBatchTheory                                             (15s)  [7/16]     OK
-Starting work on iffWithinRemoveChildTheory
-iffDiamondRemoveTheory                                     (14s)  [8/16]     OK
-Starting work on iffDiamondChildTheory
-transportPersistentChildTheory                             (15s)  [9/16]     OK
-Starting work on iffBottomUpChildTheory
-iffDiamondChildTheory                                      (14s) [10/16]     OK
-Starting work on iffRoundTripChildTheory
-iffWithinRemoveChildTheory                                 (15s) [11/16]     OK
-Starting work on iffBatchChildTheory
-iffBottomUpChildTheory                                     (15s) [12/16]     OK
-Starting work on splitIntegrationTheory
-splitIntegrationTheory                                      (9s) [13/16]     OK
-Starting work on splitAttrTheory
-iffBatchChildTheory                                        (14s) [14/16]     OK
-iffRoundTripChildTheory                                    (15s) [15/16]     OK
-splitAttrTheory                                             (7s) [16/16]     OK
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/auto/clasimp/theory_tests built successfully.
-[1mBuilding directory src/auto/aesop/theory_tests [21 Nov, 22:05:43]
-[0mScanned 10 directories
-Building 2 theory files
-Starting work on aesopSimpRoundTripBaseTheory
-aesopSimpRoundTripBaseTheory                               (14s)   [1/2]     OK
-Starting work on aesopSimpRoundTripChildTheory
-aesopSimpRoundTripChildTheory                              (14s)   [2/2]     OK
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/auto/aesop/theory_tests built successfully.
-[1mBuilding directory src/emit/theory_tests [21 Nov, 22:06:17]
-[0mBuilding 1 theory file
-Starting work on emitrecordTheory
-emitrecordTheory                                            (1s)   [1/1]     OK
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/emit/theory_tests built successfully.
-[1mBuilding directory src/emit/theory_tests1 [21 Nov, 22:06:19]
-[0mScanned 16 directories
-Building 1 theory file
-Starting work on useEmitRecordTheory
-Finished src/emit/ML                                                    (0.000s)
-useEmitRecordTheory                 src/emit/theory_tests1  (1s)   [1/1]     OK
-Finished src/emit/theory_tests1 [#theories: 1]                          (1.807s)
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/emit/theory_tests1 built successfully.
-Starting work on process_docfiles
-Starting work on AliasGen.exe
-AliasGen.exe                                                (0s)             OK
-Starting work on /home/lukasz/work/HOL/worktrees/isabelle-tactics/help/generated-alias-docs/.stamp
-.stamp                           help/generated-alias-docs  (0s)             OK
-Starting work on /home/lukasz/work/HOL/worktrees/isabelle-tactics/help/generated-alias-docs/.stamp
-.stamp                           help/generated-alias-docs  (0s)             OK
-process_docfiles                                            (2s)             OK
-Polyscripting Docfiles and generating .txt outputs...
-Processing 1753 entries from /home/lukasz/work/HOL/worktrees/isabelle-tactics/help/Docfiles, /home/lukasz/work/HOL/worktrees/isabelle-tactics/help/generated-alias-docs
-[|] 1753 remaining   [/] 1752 remaining   [-] 1751 remaining   [\] 1750 remaining   [|] 1749 remaining   [/] 1748 remaining   [-] 1747 remaining   [\] 1746 remaining   [|] 1745 remaining   [/] 1744 remaining   [-] 1743 remaining   [\] 1742 remaining   [|] 1741 remaining   [/] 1740 remaining   [-] 1739 remaining   [\] 1738 remaining   [|] 1737 remaining   [/] 1736 remaining   [-] 1735 remaining   [\] 1734 remaining   [|] 1733 remaining   [/] 1732 remaining   [-] 1731 remaining   [\] 1730 remaining   [|] 1729 remaining   [/] 1728 remaining   [-] 1727 remaining   [\] 1726 remaining   [|] 1725 remaining   [/] 1724 remaining   [-] 1723 remaining   [\] 1722 remaining   [|] 1721 remaining   [/] 1720 remaining   [-] 1719 remaining   [\] 1718 remaining   [|] 1717 remaining   [/] 1716 remaining   [-] 1715 remaining   [\] 1714 remaining   [|] 1713 remaining   [/] 1712 remaining   [-] 1711 remaining   [\] 1710 remaining   [|] 1709 remaining   [/] 1708 remaining   [-] 1707 remaining   [\] 1706 remaining   [|] 1705 remaining   [/] 1704 remaining   [-] 1703 remaining   [\] 1702 remaining   [|] 1701 remaining   [/] 1700 remaining   [-] 1699 remaining   [\] 1698 remaining   [|] 1697 remaining   [/] 1696 remaining   [-] 1695 remaining   [\] 1694 remaining   [|] 1693 remaining   [/] 1692 remaining   [-] 1691 remaining   [\] 1690 remaining   [|] 1689 remaining   [/] 1688 remaining   [-] 1687 remaining   [\] 1686 remaining   [|] 1685 remaining   [/] 1684 remaining   [-] 1683 remaining   [\] 1682 remaining   [|] 1681 remaining   [/] 1680 remaining   [-] 1679 remaining   [\] 1678 remaining   [|] 1677 remaining   [/] 1676 remaining   [-] 1675 remaining   [\] 1674 remaining   [|] 1673 remaining   [/] 1672 remaining   [-] 1671 remaining   [\] 1670 remaining   [|] 1669 remaining   [/] 1668 remaining   [-] 1667 remaining   [\] 1666 remaining   [|] 1665 remaining   [/] 1664 remaining   [-] 1663 remaining   [\] 1662 remaining   [|] 1661 remaining   [/] 1660 remaining   [-] 1659 remaining   [\] 1658 remaining   [|] 1657 remaining   [/] 1656 remaining   [-] 1655 remaining   [\] 1654 remaining   [|] 1653 remaining   [/] 1652 remaining   [-] 1651 remaining   [\] 1650 remaining   [|] 1649 remaining   [/] 1648 remaining   [-] 1647 remaining   [\] 1646 remaining   [|] 1645 remaining   [/] 1644 remaining   [-] 1643 remaining   [\] 1642 remaining   [|] 1641 remaining   [/] 1640 remaining   [-] 1639 remaining   [\] 1638 remaining   [|] 1637 remaining   [/] 1636 remaining   [-] 1635 remaining   [\] 1634 remaining   [|] 1633 remaining   [/] 1632 remaining   [-] 1631 remaining   [\] 1630 remaining   [|] 1629 remaining   [/] 1628 remaining   [-] 1627 remaining   [\] 1626 remaining   [|] 1625 remaining   [/] 1624 remaining   [-] 1623 remaining   [\] 1622 remaining   [|] 1621 remaining   [/] 1620 remaining   [-] 1619 remaining   [\] 1618 remaining   [|] 1617 remaining   [/] 1616 remaining   [-] 1615 remaining   [\] 1614 remaining   [|] 1613 remaining   [/] 1612 remaining   [-] 1611 remaining   [\] 1610 remaining   [|] 1609 remaining   [/] 1608 remaining   [-] 1607 remaining   [\] 1606 remaining   [|] 1605 remaining   [/] 1604 remaining   [-] 1603 remaining   [\] 1602 remaining   [|] 1601 remaining   [/] 1600 remaining   [-] 1599 remaining   [\] 1598 remaining   [|] 1597 remaining   [/] 1596 remaining   [-] 1595 remaining   [\] 1594 remaining   [|] 1593 remaining   [/] 1592 remaining   [-] 1591 remaining   [\] 1590 remaining   [|] 1589 remaining   [/] 1588 remaining   [-] 1587 remaining   [\] 1586 remaining   [|] 1585 remaining   [/] 1584 remaining   [-] 1583 remaining   [\] 1582 remaining   [|] 1581 remaining   [/] 1580 remaining   [-] 1579 remaining   [\] 1578 remaining   [|] 1577 remaining   [/] 1576 remaining   [-] 1575 remaining   [\] 1574 remaining   [|] 1573 remaining   [/] 1572 remaining   [-] 1571 remaining   [\] 1570 remaining   [|] 1569 remaining   [/] 1568 remaining   [-] 1567 remaining   [\] 1566 remaining   [|] 1565 remaining   [/] 1564 remaining   [-] 1563 remaining   [\] 1562 remaining   [|] 1561 remaining   [/] 1560 remaining   [-] 1559 remaining   [\] 1558 remaining   [|] 1557 remaining   [/] 1556 remaining   [-] 1555 remaining   [\] 1554 remaining   [|] 1553 remaining   [/] 1552 remaining   [-] 1551 remaining   [\] 1550 remaining   [|] 1549 remaining   [/] 1548 remaining   [-] 1547 remaining   [\] 1546 remaining   [|] 1545 remaining   [/] 1544 remaining   [-] 1543 remaining   [\] 1542 remaining   [|] 1541 remaining   [/] 1540 remaining   [-] 1539 remaining   [\] 1538 remaining   [|] 1537 remaining   [/] 1536 remaining   [-] 1535 remaining   [\] 1534 remaining   [|] 1533 remaining   [/] 1532 remaining   [-] 1531 remaining   [\] 1530 remaining   [|] 1529 remaining   [/] 1528 remaining   [-] 1527 remaining   [\] 1526 remaining   [|] 1525 remaining   [/] 1524 remaining   [-] 1523 remaining   [\] 1522 remaining   [|] 1521 remaining   [/] 1520 remaining   [-] 1519 remaining   [\] 1518 remaining   [|] 1517 remaining   [/] 1516 remaining   [-] 1515 remaining   [\] 1514 remaining   [|] 1513 remaining   [/] 1512 remaining   [-] 1511 remaining   [\] 1510 remaining   [|] 1509 remaining   [/] 1508 remaining   [-] 1507 remaining   [\] 1506 remaining   [|] 1505 remaining   [/] 1504 remaining   [-] 1503 remaining   [\] 1502 remaining   [|] 1501 remaining   [/] 1500 remaining   [-] 1499 remaining   [\] 1498 remaining   [|] 1497 remaining   [/] 1496 remaining   [-] 1495 remaining   [\] 1494 remaining   [|] 1493 remaining   [/] 1492 remaining   [-] 1491 remaining   [\] 1490 remaining   [|] 1489 remaining   [/] 1488 remaining   [-] 1487 remaining   [\] 1486 remaining   [|] 1485 remaining   [/] 1484 remaining   [-] 1483 remaining   [\] 1482 remaining   [|] 1481 remaining   [/] 1480 remaining   [-] 1479 remaining   [\] 1478 remaining   [|] 1477 remaining   [/] 1476 remaining   [-] 1475 remaining   [\] 1474 remaining   [|] 1473 remaining   [/] 1472 remaining   [-] 1471 remaining   [\] 1470 remaining   [|] 1469 remaining   [/] 1468 remaining   [-] 1467 remaining   [\] 1466 remaining   [|] 1465 remaining   [/] 1464 remaining   [-] 1463 remaining   [\] 1462 remaining   [|] 1461 remaining   [/] 1460 remaining   [-] 1459 remaining   [\] 1458 remaining   [|] 1457 remaining   [/] 1456 remaining   [-] 1455 remaining   [\] 1454 remaining   [|] 1453 remaining   [/] 1452 remaining   [-] 1451 remaining   [\] 1450 remaining   [|] 1449 remaining   [/] 1448 remaining   [-] 1447 remaining   [\] 1446 remaining   [|] 1445 remaining   [/] 1444 remaining   [-] 1443 remaining   [\] 1442 remaining   [|] 1441 remaining   [/] 1440 remaining   [-] 1439 remaining   [\] 1438 remaining   [|] 1437 remaining   [/] 1436 remaining   [-] 1435 remaining   [\] 1434 remaining   [|] 1433 remaining   [/] 1432 remaining   [-] 1431 remaining   [\] 1430 remaining   [|] 1429 remaining   [/] 1428 remaining   [-] 1427 remaining   [\] 1426 remaining   [|] 1425 remaining   [/] 1424 remaining   [-] 1423 remaining   [\] 1422 remaining   [|] 1421 remaining   [/] 1420 remaining   [-] 1419 remaining   [\] 1418 remaining   [|] 1417 remaining   [/] 1416 remaining   [-] 1415 remaining   [\] 1414 remaining   [|] 1413 remaining   [/] 1412 remaining   [-] 1411 remaining   [\] 1410 remaining   [|] 1409 remaining   [/] 1408 remaining   [-] 1407 remaining   [\] 1406 remaining   [|] 1405 remaining   [/] 1404 remaining   [-] 1403 remaining   [\] 1402 remaining   [|] 1401 remaining   [/] 1400 remaining   [-] 1399 remaining   [\] 1398 remaining   [|] 1397 remaining   [/] 1396 remaining   [-] 1395 remaining   [\] 1394 remaining   [|] 1393 remaining   [/] 1392 remaining   [-] 1391 remaining   [\] 1390 remaining   [|] 1389 remaining   [/] 1388 remaining   [-] 1387 remaining   [\] 1386 remaining   [|] 1385 remaining   [/] 1384 remaining   [-] 1383 remaining   [\] 1382 remaining   [|] 1381 remaining   [/] 1380 remaining   [-] 1379 remaining   [\] 1378 remaining   [|] 1377 remaining   [/] 1376 remaining   [-] 1375 remaining   [\] 1374 remaining   [|] 1373 remaining   [/] 1372 remaining   [-] 1371 remaining   [\] 1370 remaining   [|] 1369 remaining   [/] 1368 remaining   [-] 1367 remaining   [\] 1366 remaining   [|] 1365 remaining   [/] 1364 remaining   [-] 1363 remaining   [\] 1362 remaining   [|] 1361 remaining   [/] 1360 remaining   [-] 1359 remaining   [\] 1358 remaining   [|] 1357 remaining   [/] 1356 remaining   [-] 1355 remaining   [\] 1354 remaining   [|] 1353 remaining   [/] 1352 remaining   [-] 1351 remaining   [\] 1350 remaining   [|] 1349 remaining   [/] 1348 remaining   [-] 1347 remaining   [\] 1346 remaining   [|] 1345 remaining   [/] 1344 remaining   [-] 1343 remaining   [\] 1342 remaining   [|] 1341 remaining   [/] 1340 remaining   [-] 1339 remaining   [\] 1338 remaining   [|] 1337 remaining   [/] 1336 remaining   [-] 1335 remaining   [\] 1334 remaining   [|] 1333 remaining   [/] 1332 remaining   [-] 1331 remaining   [\] 1330 remaining   [|] 1329 remaining   [/] 1328 remaining   [-] 1327 remaining   [\] 1326 remaining   [|] 1325 remaining   [/] 1324 remaining   [-] 1323 remaining   [\] 1322 remaining   [|] 1321 remaining   [/] 1320 remaining   [-] 1319 remaining   [\] 1318 remaining   [|] 1317 remaining   [/] 1316 remaining   [-] 1315 remaining   [\] 1314 remaining   [|] 1313 remaining   [/] 1312 remaining   [-] 1311 remaining   [\] 1310 remaining   [|] 1309 remaining   [/] 1308 remaining   [-] 1307 remaining   [\] 1306 remaining   [|] 1305 remaining   [/] 1304 remaining   [-] 1303 remaining   [\] 1302 remaining   [|] 1301 remaining   [/] 1300 remaining   [-] 1299 remaining   [\] 1298 remaining   [|] 1297 remaining   [/] 1296 remaining   [-] 1295 remaining   [\] 1294 remaining   [|] 1293 remaining   [/] 1292 remaining   [-] 1291 remaining   [\] 1290 remaining   [|] 1289 remaining   [/] 1288 remaining   [-] 1287 remaining   [\] 1286 remaining   [|] 1285 remaining   [/] 1284 remaining   [-] 1283 remaining   [\] 1282 remaining   [|] 1281 remaining   [/] 1280 remaining   [-] 1279 remaining   [\] 1278 remaining   [|] 1277 remaining   [/] 1276 remaining   [-] 1275 remaining   [\] 1274 remaining   [|] 1273 remaining   [/] 1272 remaining   [-] 1271 remaining   [\] 1270 remaining   [|] 1269 remaining   [/] 1268 remaining   [-] 1267 remaining   [\] 1266 remaining   [|] 1265 remaining   [/] 1264 remaining   [-] 1263 remaining   [\] 1262 remaining   [|] 1261 remaining   [/] 1260 remaining   [-] 1259 remaining   [\] 1258 remaining   [|] 1257 remaining   [/] 1256 remaining   [-] 1255 remaining   [\] 1254 remaining   [|] 1253 remaining   [/] 1252 remaining   [-] 1251 remaining   [\] 1250 remaining   [|] 1249 remaining   [/] 1248 remaining   [-] 1247 remaining   [\] 1246 remaining   [|] 1245 remaining   [/] 1244 remaining   [-] 1243 remaining   [\] 1242 remaining   [|] 1241 remaining   [/] 1240 remaining   [-] 1239 remaining   [\] 1238 remaining   [|] 1237 remaining   [/] 1236 remaining   [-] 1235 remaining   [\] 1234 remaining   [|] 1233 remaining   [/] 1232 remaining   [-] 1231 remaining   [\] 1230 remaining   [|] 1229 remaining   [/] 1228 remaining   [-] 1227 remaining   [\] 1226 remaining   [|] 1225 remaining   [/] 1224 remaining   [-] 1223 remaining   [\] 1222 remaining   [|] 1221 remaining   [/] 1220 remaining   [-] 1219 remaining   [\] 1218 remaining   [|] 1217 remaining   [/] 1216 remaining   [-] 1215 remaining   [\] 1214 remaining   [|] 1213 remaining   [/] 1212 remaining   [-] 1211 remaining   [\] 1210 remaining   [|] 1209 remaining   [/] 1208 remaining   [-] 1207 remaining   [\] 1206 remaining   [|] 1205 remaining   [/] 1204 remaining   [-] 1203 remaining   [\] 1202 remaining   [|] 1201 remaining   [/] 1200 remaining   [-] 1199 remaining   [\] 1198 remaining   [|] 1197 remaining   [/] 1196 remaining   [-] 1195 remaining   [\] 1194 remaining   [|] 1193 remaining   [/] 1192 remaining   [-] 1191 remaining   [\] 1190 remaining   [|] 1189 remaining   [/] 1188 remaining   [-] 1187 remaining   [\] 1186 remaining   [|] 1185 remaining   [/] 1184 remaining   [-] 1183 remaining   [\] 1182 remaining   [|] 1181 remaining   [/] 1180 remaining   [-] 1179 remaining   [\] 1178 remaining   [|] 1177 remaining   [/] 1176 remaining   [-] 1175 remaining   [\] 1174 remaining   [|] 1173 remaining   [/] 1172 remaining   [-] 1171 remaining   [\] 1170 remaining   [|] 1169 remaining   [/] 1168 remaining   [-] 1167 remaining   [\] 1166 remaining   [|] 1165 remaining   [/] 1164 remaining   [-] 1163 remaining   [\] 1162 remaining   [|] 1161 remaining   [/] 1160 remaining   [-] 1159 remaining   [\] 1158 remaining   [|] 1157 remaining   [/] 1156 remaining   [-] 1155 remaining   [\] 1154 remaining   [|] 1153 remaining   [/] 1152 remaining   [-] 1151 remaining   [\] 1150 remaining   [|] 1149 remaining   [/] 1148 remaining   [-] 1147 remaining   [\] 1146 remaining   [|] 1145 remaining   [/] 1144 remaining   [-] 1143 remaining   [\] 1142 remaining   [|] 1141 remaining   [/] 1140 remaining   [-] 1139 remaining   [\] 1138 remaining   [|] 1137 remaining   [/] 1136 remaining   [-] 1135 remaining   [\] 1134 remaining   [|] 1133 remaining   [/] 1132 remaining   [-] 1131 remaining   [\] 1130 remaining   [|] 1129 remaining   [/] 1128 remaining   [-] 1127 remaining   [\] 1126 remaining   [|] 1125 remaining   [/] 1124 remaining   [-] 1123 remaining   [\] 1122 remaining   [|] 1121 remaining   [/] 1120 remaining   [-] 1119 remaining   [\] 1118 remaining   [|] 1117 remaining   [/] 1116 remaining   [-] 1115 remaining   [\] 1114 remaining   [|] 1113 remaining   [/] 1112 remaining   [-] 1111 remaining   [\] 1110 remaining   [|] 1109 remaining   [/] 1108 remaining   [-] 1107 remaining   [\] 1106 remaining   [|] 1105 remaining   [/] 1104 remaining   [-] 1103 remaining   [\] 1102 remaining   [|] 1101 remaining   [/] 1100 remaining   [-] 1099 remaining   [\] 1098 remaining   [|] 1097 remaining   [/] 1096 remaining   [-] 1095 remaining   [\] 1094 remaining   [|] 1093 remaining   [/] 1092 remaining   [-] 1091 remaining   [\] 1090 remaining   [|] 1089 remaining   [/] 1088 remaining   [-] 1087 remaining   [\] 1086 remaining   [|] 1085 remaining   [/] 1084 remaining   [-] 1083 remaining   [\] 1082 remaining   [|] 1081 remaining   [/] 1080 remaining   [-] 1079 remaining   [\] 1078 remaining   [|] 1077 remaining   [/] 1076 remaining   [-] 1075 remaining   [\] 1074 remaining   [|] 1073 remaining   [/] 1072 remaining   [-] 1071 remaining   [\] 1070 remaining   [|] 1069 remaining   [/] 1068 remaining   [-] 1067 remaining   [\] 1066 remaining   [|] 1065 remaining   [/] 1064 remaining   [-] 1063 remaining   [\] 1062 remaining   [|] 1061 remaining   [/] 1060 remaining   [-] 1059 remaining   [\] 1058 remaining   [|] 1057 remaining   [/] 1056 remaining   [-] 1055 remaining   [\] 1054 remaining   [|] 1053 remaining   [/] 1052 remaining   [-] 1051 remaining   [\] 1050 remaining   [|] 1049 remaining   [/] 1048 remaining   [-] 1047 remaining   [\] 1046 remaining   [|] 1045 remaining   [/] 1044 remaining   [-] 1043 remaining   [\] 1042 remaining   [|] 1041 remaining   [/] 1040 remaining   [-] 1039 remaining   [\] 1038 remaining   [|] 1037 remaining   [/] 1036 remaining   [-] 1035 remaining   [\] 1034 remaining   [|] 1033 remaining   [/] 1032 remaining   [-] 1031 remaining   [\] 1030 remaining   [|] 1029 remaining   [/] 1028 remaining   [-] 1027 remaining   [\] 1026 remaining   [|] 1025 remaining   [/] 1024 remaining   [-] 1023 remaining   [\] 1022 remaining   [|] 1021 remaining   [/] 1020 remaining   [-] 1019 remaining   [\] 1018 remaining   [|] 1017 remaining   [/] 1016 remaining   [-] 1015 remaining   [\] 1014 remaining   [|] 1013 remaining   [/] 1012 remaining   [-] 1011 remaining   [\] 1010 remaining   [|] 1009 remaining   [/] 1008 remaining   [-] 1007 remaining   [\] 1006 remaining   [|] 1005 remaining   [/] 1004 remaining   [-] 1003 remaining   [\] 1002 remaining   [|] 1001 remaining   [/] 1000 remaining   [-] 999 remaining   [\] 998 remaining   [|] 997 remaining   [/] 996 remaining   [-] 995 remaining   [\] 994 remaining   [|] 993 remaining   [/] 992 remaining   [-] 991 remaining   [\] 990 remaining   [|] 989 remaining   [/] 988 remaining   [-] 987 remaining   [\] 986 remaining   [|] 985 remaining   [/] 984 remaining   [-] 983 remaining   [\] 982 remaining   [|] 981 remaining   [/] 980 remaining   [-] 979 remaining   [\] 978 remaining   [|] 977 remaining   [/] 976 remaining   [-] 975 remaining   [\] 974 remaining   [|] 973 remaining   [/] 972 remaining   [-] 971 remaining   [\] 970 remaining   [|] 969 remaining   [/] 968 remaining   [-] 967 remaining   [\] 966 remaining   [|] 965 remaining   [/] 964 remaining   [-] 963 remaining   [\] 962 remaining   [|] 961 remaining   [/] 960 remaining   [-] 959 remaining   [\] 958 remaining   [|] 957 remaining   [/] 956 remaining   [-] 955 remaining   [\] 954 remaining   [|] 953 remaining   [/] 952 remaining   [-] 951 remaining   [\] 950 remaining   [|] 949 remaining   [/] 948 remaining   [-] 947 remaining   [\] 946 remaining   [|] 945 remaining   [/] 944 remaining   [-] 943 remaining   [\] 942 remaining   [|] 941 remaining   [/] 940 remaining   [-] 939 remaining   [\] 938 remaining   [|] 937 remaining   [/] 936 remaining   [-] 935 remaining   [\] 934 remaining   [|] 933 remaining   [/] 932 remaining   [-] 931 remaining   [\] 930 remaining   [|] 929 remaining   [/] 928 remaining   [-] 927 remaining   [\] 926 remaining   [|] 925 remaining   [/] 924 remaining   [-] 923 remaining   [\] 922 remaining   [|] 921 remaining   [/] 920 remaining   [-] 919 remaining   [\] 918 remaining   [|] 917 remaining   [/] 916 remaining   [-] 915 remaining   [\] 914 remaining   [|] 913 remaining   [/] 912 remaining   [-] 911 remaining   [\] 910 remaining   [|] 909 remaining   [/] 908 remaining   [-] 907 remaining   [\] 906 remaining   [|] 905 remaining   [/] 904 remaining   [-] 903 remaining   [\] 902 remaining   [|] 901 remaining   [/] 900 remaining   [-] 899 remaining   [\] 898 remaining   [|] 897 remaining   [/] 896 remaining   [-] 895 remaining   [\] 894 remaining   [|] 893 remaining   [/] 892 remaining   [-] 891 remaining   [\] 890 remaining   [|] 889 remaining   [/] 888 remaining   [-] 887 remaining   [\] 886 remaining   [|] 885 remaining   [/] 884 remaining   [-] 883 remaining   [\] 882 remaining   [|] 881 remaining   [/] 880 remaining   [-] 879 remaining   [\] 878 remaining   [|] 877 remaining   [/] 876 remaining   [-] 875 remaining   [\] 874 remaining   [|] 873 remaining   [/] 872 remaining   [-] 871 remaining   [\] 870 remaining   [|] 869 remaining   [/] 868 remaining   [-] 867 remaining   [\] 866 remaining   [|] 865 remaining   [/] 864 remaining   [-] 863 remaining   [\] 862 remaining   [|] 861 remaining   [/] 860 remaining   [-] 859 remaining   [\] 858 remaining   [|] 857 remaining   [/] 856 remaining   [-] 855 remaining   [\] 854 remaining   [|] 853 remaining   [/] 852 remaining   [-] 851 remaining   [\] 850 remaining   [|] 849 remaining   [/] 848 remaining   [-] 847 remaining   [\] 846 remaining   [|] 845 remaining   [/] 844 remaining   [-] 843 remaining   [\] 842 remaining   [|] 841 remaining   [/] 840 remaining   [-] 839 remaining   [\] 838 remaining   [|] 837 remaining   [/] 836 remaining   [-] 835 remaining   [\] 834 remaining   [|] 833 remaining   [/] 832 remaining   [-] 831 remaining   [\] 830 remaining   [|] 829 remaining   [/] 828 remaining   [-] 827 remaining   [\] 826 remaining   [|] 825 remaining   [/] 824 remaining   [-] 823 remaining   [\] 822 remaining   [|] 821 remaining   [/] 820 remaining   [-] 819 remaining   [\] 818 remaining   [|] 817 remaining   [/] 816 remaining   [-] 815 remaining   [\] 814 remaining   [|] 813 remaining   [/] 812 remaining   [-] 811 remaining   [\] 810 remaining   [|] 809 remaining   [/] 808 remaining   [-] 807 remaining   [\] 806 remaining   [|] 805 remaining   [/] 804 remaining   [-] 803 remaining   [\] 802 remaining   [|] 801 remaining   [/] 800 remaining   [-] 799 remaining   [\] 798 remaining   [|] 797 remaining   [/] 796 remaining   [-] 795 remaining   [\] 794 remaining   [|] 793 remaining   [/] 792 remaining   [-] 791 remaining   [\] 790 remaining   [|] 789 remaining   [/] 788 remaining   [-] 787 remaining   [\] 786 remaining   [|] 785 remaining   [/] 784 remaining   [-] 783 remaining   [\] 782 remaining   [|] 781 remaining   [/] 780 remaining   [-] 779 remaining   [\] 778 remaining   [|] 777 remaining   [/] 776 remaining   [-] 775 remaining   [\] 774 remaining   [|] 773 remaining   [/] 772 remaining   [-] 771 remaining   [\] 770 remaining   [|] 769 remaining   [/] 768 remaining   [-] 767 remaining   [\] 766 remaining   [|] 765 remaining   [/] 764 remaining   [-] 763 remaining   [\] 762 remaining   [|] 761 remaining   [/] 760 remaining   [-] 759 remaining   [\] 758 remaining   [|] 757 remaining   [/] 756 remaining   [-] 755 remaining   [\] 754 remaining   [|] 753 remaining   [/] 752 remaining   [-] 751 remaining   [\] 750 remaining   [|] 749 remaining   [/] 748 remaining   [-] 747 remaining   [\] 746 remaining   [|] 745 remaining   [/] 744 remaining   [-] 743 remaining   [\] 742 remaining   [|] 741 remaining   [/] 740 remaining   [-] 739 remaining   [\] 738 remaining   [|] 737 remaining   [/] 736 remaining   [-] 735 remaining   [\] 734 remaining   [|] 733 remaining   [/] 732 remaining   [-] 731 remaining   [\] 730 remaining   [|] 729 remaining   [/] 728 remaining   [-] 727 remaining   [\] 726 remaining   [|] 725 remaining   [/] 724 remaining   [-] 723 remaining   [\] 722 remaining   [|] 721 remaining   [/] 720 remaining   [-] 719 remaining   [\] 718 remaining   [|] 717 remaining   [/] 716 remaining   [-] 715 remaining   [\] 714 remaining   [|] 713 remaining   [/] 712 remaining   [-] 711 remaining   [\] 710 remaining   [|] 709 remaining   [/] 708 remaining   [-] 707 remaining   [\] 706 remaining   [|] 705 remaining   [/] 704 remaining   [-] 703 remaining   [\] 702 remaining   [|] 701 remaining   [/] 700 remaining   [-] 699 remaining   [\] 698 remaining   [|] 697 remaining   [/] 696 remaining   [-] 695 remaining   [\] 694 remaining   [|] 693 remaining   [/] 692 remaining   [-] 691 remaining   [\] 690 remaining   [|] 689 remaining   [/] 688 remaining   [-] 687 remaining   [\] 686 remaining   [|] 685 remaining   [/] 684 remaining   [-] 683 remaining   [\] 682 remaining   [|] 681 remaining   [/] 680 remaining   [-] 679 remaining   [\] 678 remaining   [|] 677 remaining   [/] 676 remaining   [-] 675 remaining   [\] 674 remaining   [|] 673 remaining   [/] 672 remaining   [-] 671 remaining   [\] 670 remaining   [|] 669 remaining   [/] 668 remaining   [-] 667 remaining   [\] 666 remaining   [|] 665 remaining   [/] 664 remaining   [-] 663 remaining   [\] 662 remaining   [|] 661 remaining   [/] 660 remaining   [-] 659 remaining   [\] 658 remaining   [|] 657 remaining   [/] 656 remaining   [-] 655 remaining   [\] 654 remaining   [|] 653 remaining   [/] 652 remaining   [-] 651 remaining   [\] 650 remaining   [|] 649 remaining   [/] 648 remaining   [-] 647 remaining   [\] 646 remaining   [|] 645 remaining   [/] 644 remaining   [-] 643 remaining   [\] 642 remaining   [|] 641 remaining   [/] 640 remaining   [-] 639 remaining   [\] 638 remaining   [|] 637 remaining   [/] 636 remaining   [-] 635 remaining   [\] 634 remaining   [|] 633 remaining   [/] 632 remaining   [-] 631 remaining   [\] 630 remaining   [|] 629 remaining   [/] 628 remaining   [-] 627 remaining   [\] 626 remaining   [|] 625 remaining   [/] 624 remaining   [-] 623 remaining   [\] 622 remaining   [|] 621 remaining   [/] 620 remaining   [-] 619 remaining   [\] 618 remaining   [|] 617 remaining   [/] 616 remaining   [-] 615 remaining   [\] 614 remaining   [|] 613 remaining   [/] 612 remaining   [-] 611 remaining   [\] 610 remaining   [|] 609 remaining   [/] 608 remaining   [-] 607 remaining   [\] 606 remaining   [|] 605 remaining   [/] 604 remaining   [-] 603 remaining   [\] 602 remaining   [|] 601 remaining   [/] 600 remaining   [-] 599 remaining   [\] 598 remaining   [|] 597 remaining   [/] 596 remaining   [-] 595 remaining   [\] 594 remaining   [|] 593 remaining   [/] 592 remaining   [-] 591 remaining   [\] 590 remaining   [|] 589 remaining   [/] 588 remaining   [-] 587 remaining   [\] 586 remaining   [|] 585 remaining   [/] 584 remaining   [-] 583 remaining   [\] 582 remaining   [|] 581 remaining   [/] 580 remaining   [-] 579 remaining   [\] 578 remaining   [|] 577 remaining   [/] 576 remaining   [-] 575 remaining   [\] 574 remaining   [|] 573 remaining   [/] 572 remaining   [-] 571 remaining   [\] 570 remaining   [|] 569 remaining   [/] 568 remaining   [-] 567 remaining   [\] 566 remaining   [|] 565 remaining   [/] 564 remaining   [-] 563 remaining   [\] 562 remaining   [|] 561 remaining   [/] 560 remaining   [-] 559 remaining   [\] 558 remaining   [|] 557 remaining   [/] 556 remaining   [-] 555 remaining   [\] 554 remaining   [|] 553 remaining   [/] 552 remaining   [-] 551 remaining   [\] 550 remaining   [|] 549 remaining   [/] 548 remaining   [-] 547 remaining   [\] 546 remaining   [|] 545 remaining   [/] 544 remaining   [-] 543 remaining   [\] 542 remaining   [|] 541 remaining   [/] 540 remaining   [-] 539 remaining   [\] 538 remaining   [|] 537 remaining   [/] 536 remaining   [-] 535 remaining   [\] 534 remaining   [|] 533 remaining   [/] 532 remaining   [-] 531 remaining   [\] 530 remaining   [|] 529 remaining   [/] 528 remaining   [-] 527 remaining   [\] 526 remaining   [|] 525 remaining   [/] 524 remaining   [-] 523 remaining   [\] 522 remaining   [|] 521 remaining   [/] 520 remaining   [-] 519 remaining   [\] 518 remaining   [|] 517 remaining   [/] 516 remaining   [-] 515 remaining   [\] 514 remaining   [|] 513 remaining   [/] 512 remaining   [-] 511 remaining   [\] 510 remaining   [|] 509 remaining   [/] 508 remaining   [-] 507 remaining   [\] 506 remaining   [|] 505 remaining   [/] 504 remaining   [-] 503 remaining   [\] 502 remaining   [|] 501 remaining   [/] 500 remaining   [-] 499 remaining   [\] 498 remaining   [|] 497 remaining   [/] 496 remaining   [-] 495 remaining   [\] 494 remaining   [|] 493 remaining   [/] 492 remaining   [-] 491 remaining   [\] 490 remaining   [|] 489 remaining   [/] 488 remaining   [-] 487 remaining   [\] 486 remaining   [|] 485 remaining   [/] 484 remaining   [-] 483 remaining   [\] 482 remaining   [|] 481 remaining   [/] 480 remaining   [-] 479 remaining   [\] 478 remaining   [|] 477 remaining   [/] 476 remaining   [-] 475 remaining   [\] 474 remaining   [|] 473 remaining   [/] 472 remaining   [-] 471 remaining   [\] 470 remaining   [|] 469 remaining   [/] 468 remaining   [-] 467 remaining   [\] 466 remaining   [|] 465 remaining   [/] 464 remaining   [-] 463 remaining   [\] 462 remaining   [|] 461 remaining   [/] 460 remaining   [-] 459 remaining   [\] 458 remaining   [|] 457 remaining   [/] 456 remaining   [-] 455 remaining   [\] 454 remaining   [|] 453 remaining   [/] 452 remaining   [-] 451 remaining   [\] 450 remaining   [|] 449 remaining   [/] 448 remaining   [-] 447 remaining   [\] 446 remaining   [|] 445 remaining   [/] 444 remaining   [-] 443 remaining   [\] 442 remaining   [|] 441 remaining   [/] 440 remaining   [-] 439 remaining   [\] 438 remaining   [|] 437 remaining   [/] 436 remaining   [-] 435 remaining   [\] 434 remaining   [|] 433 remaining   [/] 432 remaining   [-] 431 remaining   [\] 430 remaining   [|] 429 remaining   [/] 428 remaining   [-] 427 remaining   [\] 426 remaining   [|] 425 remaining   [/] 424 remaining   [-] 423 remaining   [\] 422 remaining   [|] 421 remaining   [/] 420 remaining   [-] 419 remaining   [\] 418 remaining   [|] 417 remaining   [/] 416 remaining   [-] 415 remaining   [\] 414 remaining   [|] 413 remaining   [/] 412 remaining   [-] 411 remaining   [\] 410 remaining   [|] 409 remaining   [/] 408 remaining   [-] 407 remaining   [\] 406 remaining   [|] 405 remaining   [/] 404 remaining   [-] 403 remaining   [\] 402 remaining   [|] 401 remaining   [/] 400 remaining   [-] 399 remaining   [\] 398 remaining   [|] 397 remaining   [/] 396 remaining   [-] 395 remaining   [\] 394 remaining   [|] 393 remaining   [/] 392 remaining   [-] 391 remaining   [\] 390 remaining   [|] 389 remaining   [/] 388 remaining   [-] 387 remaining   [\] 386 remaining   [|] 385 remaining   [/] 384 remaining   [-] 383 remaining   [\] 382 remaining   [|] 381 remaining   [/] 380 remaining   [-] 379 remaining   [\] 378 remaining   [|] 377 remaining   [/] 376 remaining   [-] 375 remaining   [\] 374 remaining   [|] 373 remaining   [/] 372 remaining   [-] 371 remaining   [\] 370 remaining   [|] 369 remaining   [/] 368 remaining   [-] 367 remaining   [\] 366 remaining   [|] 365 remaining   [/] 364 remaining   [-] 363 remaining   [\] 362 remaining   [|] 361 remaining   [/] 360 remaining   [-] 359 remaining   [\] 358 remaining   [|] 357 remaining   [/] 356 remaining   [-] 355 remaining   [\] 354 remaining   [|] 353 remaining   [/] 352 remaining   [-] 351 remaining   [\] 350 remaining   [|] 349 remaining   [/] 348 remaining   [-] 347 remaining   [\] 346 remaining   [|] 345 remaining   [/] 344 remaining   [-] 343 remaining   [\] 342 remaining   [|] 341 remaining   [/] 340 remaining   [-] 339 remaining   [\] 338 remaining   [|] 337 remaining   [/] 336 remaining   [-] 335 remaining   [\] 334 remaining   [|] 333 remaining   [/] 332 remaining   [-] 331 remaining   [\] 330 remaining   [|] 329 remaining   [/] 328 remaining   [-] 327 remaining   [\] 326 remaining   [|] 325 remaining   [/] 324 remaining   [-] 323 remaining   [\] 322 remaining   [|] 321 remaining   [/] 320 remaining   [-] 319 remaining   [\] 318 remaining   [|] 317 remaining   [/] 316 remaining   [-] 315 remaining   [\] 314 remaining   [|] 313 remaining   [/] 312 remaining   [-] 311 remaining   [\] 310 remaining   [|] 309 remaining   [/] 308 remaining   [-] 307 remaining   [\] 306 remaining   [|] 305 remaining   [/] 304 remaining   [-] 303 remaining   [\] 302 remaining   [|] 301 remaining   [/] 300 remaining   [-] 299 remaining   [\] 298 remaining   [|] 297 remaining   [/] 296 remaining   [-] 295 remaining   [\] 294 remaining   [|] 293 remaining   [/] 292 remaining   [-] 291 remaining   [\] 290 remaining   [|] 289 remaining   [/] 288 remaining   [-] 287 remaining   [\] 286 remaining   [|] 285 remaining   [/] 284 remaining   [-] 283 remaining   [\] 282 remaining   [|] 281 remaining   [/] 280 remaining   [-] 279 remaining   [\] 278 remaining   [|] 277 remaining   [/] 276 remaining   [-] 275 remaining   [\] 274 remaining   [|] 273 remaining   [/] 272 remaining   [-] 271 remaining   [\] 270 remaining   [|] 269 remaining   [/] 268 remaining   [-] 267 remaining   [\] 266 remaining   [|] 265 remaining   [/] 264 remaining   [-] 263 remaining   [\] 262 remaining   [|] 261 remaining   [/] 260 remaining   [-] 259 remaining   [\] 258 remaining   [|] 257 remaining   [/] 256 remaining   [-] 255 remaining   [\] 254 remaining   [|] 253 remaining   [/] 252 remaining   [-] 251 remaining   [\] 250 remaining   [|] 249 remaining   [/] 248 remaining   [-] 247 remaining   [\] 246 remaining   [|] 245 remaining   [/] 244 remaining   [-] 243 remaining   [\] 242 remaining   [|] 241 remaining   [/] 240 remaining   [-] 239 remaining   [\] 238 remaining   [|] 237 remaining   [/] 236 remaining   [-] 235 remaining   [\] 234 remaining   [|] 233 remaining   [/] 232 remaining   [-] 231 remaining   [\] 230 remaining   [|] 229 remaining   [/] 228 remaining   [-] 227 remaining   [\] 226 remaining   [|] 225 remaining   [/] 224 remaining   [-] 223 remaining   [\] 222 remaining   [|] 221 remaining   [/] 220 remaining   [-] 219 remaining   [\] 218 remaining   [|] 217 remaining   [/] 216 remaining   [-] 215 remaining   [\] 214 remaining   [|] 213 remaining   [/] 212 remaining   [-] 211 remaining   [\] 210 remaining   [|] 209 remaining   [/] 208 remaining   [-] 207 remaining   [\] 206 remaining   [|] 205 remaining   [/] 204 remaining   [-] 203 remaining   [\] 202 remaining   [|] 201 remaining   [/] 200 remaining   [-] 199 remaining   [\] 198 remaining   [|] 197 remaining   [/] 196 remaining   [-] 195 remaining   [\] 194 remaining   [|] 193 remaining   [/] 192 remaining   [-] 191 remaining   [\] 190 remaining   [|] 189 remaining   [/] 188 remaining   [-] 187 remaining   [\] 186 remaining   [|] 185 remaining   [/] 184 remaining   [-] 183 remaining   [\] 182 remaining   [|] 181 remaining   [/] 180 remaining   [-] 179 remaining   [\] 178 remaining   [|] 177 remaining   [/] 176 remaining   [-] 175 remaining   [\] 174 remaining   [|] 173 remaining   [/] 172 remaining   [-] 171 remaining   [\] 170 remaining   [|] 169 remaining   [/] 168 remaining   [-] 167 remaining   [\] 166 remaining   [|] 165 remaining   [/] 164 remaining   [-] 163 remaining   [\] 162 remaining   [|] 161 remaining   [/] 160 remaining   [-] 159 remaining   [\] 158 remaining   [|] 157 remaining   [/] 156 remaining   [-] 155 remaining   [\] 154 remaining   [|] 153 remaining   [/] 152 remaining   [-] 151 remaining   [\] 150 remaining   [|] 149 remaining   [/] 148 remaining   [-] 147 remaining   [\] 146 remaining   [|] 145 remaining   [/] 144 remaining   [-] 143 remaining   [\] 142 remaining   [|] 141 remaining   [/] 140 remaining   [-] 139 remaining   [\] 138 remaining   [|] 137 remaining   [/] 136 remaining   [-] 135 remaining   [\] 134 remaining   [|] 133 remaining   [/] 132 remaining   [-] 131 remaining   [\] 130 remaining   [|] 129 remaining   [/] 128 remaining   [-] 127 remaining   [\] 126 remaining   [|] 125 remaining   [/] 124 remaining   [-] 123 remaining   [\] 122 remaining   [|] 121 remaining   [/] 120 remaining   [-] 119 remaining   [\] 118 remaining   [|] 117 remaining   [/] 116 remaining   [-] 115 remaining   [\] 114 remaining   [|] 113 remaining   [/] 112 remaining   [-] 111 remaining   [\] 110 remaining   [|] 109 remaining   [/] 108 remaining   [-] 107 remaining   [\] 106 remaining   [|] 105 remaining   [/] 104 remaining   [-] 103 remaining   [\] 102 remaining   [|] 101 remaining   [/] 100 remaining   [-] 99 remaining   [\] 98 remaining   [|] 97 remaining   [/] 96 remaining   [-] 95 remaining   [\] 94 remaining   [|] 93 remaining   [/] 92 remaining   [-] 91 remaining   [\] 90 remaining   [|] 89 remaining   [/] 88 remaining   [-] 87 remaining   [\] 86 remaining   [|] 85 remaining   [/] 84 remaining   [-] 83 remaining   [\] 82 remaining   [|] 81 remaining   [/] 80 remaining   [-] 79 remaining   [\] 78 remaining   [|] 77 remaining   [/] 76 remaining   [-] 75 remaining   [\] 74 remaining   [|] 73 remaining   [/] 72 remaining   [-] 71 remaining   [\] 70 remaining   [|] 69 remaining   [/] 68 remaining   [-] 67 remaining   [\] 66 remaining   [|] 65 remaining   [/] 64 remaining   [-] 63 remaining   [\] 62 remaining   [|] 61 remaining   [/] 60 remaining   [-] 59 remaining   [\] 58 remaining   [|] 57 remaining   [/] 56 remaining   [-] 55 remaining   [\] 54 remaining   [|] 53 remaining   [/] 52 remaining   [-] 51 remaining   [\] 50 remaining   [|] 49 remaining   [/] 48 remaining   [-] 47 remaining   [\] 46 remaining   [|] 45 remaining   [/] 44 remaining   [-] 43 remaining   [\] 42 remaining   [|] 41 remaining   [/] 40 remaining   [-] 39 remaining   [\] 38 remaining   [|] 37 remaining   [/] 36 remaining   [-] 35 remaining   [\] 34 remaining   [|] 33 remaining   [/] 32 remaining   [-] 31 remaining   [\] 30 remaining   [|] 29 remaining   [/] 28 remaining   [-] 27 remaining   [\] 26 remaining   [|] 25 remaining   [/] 24 remaining   [-] 23 remaining   [\] 22 remaining   [|] 21 remaining   [/] 20 remaining   [-] 19 remaining   [\] 18 remaining   [|] 17 remaining   [/] 16 remaining   [-] 15 remaining   [\] 14 remaining   [|] 13 remaining   [/] 12 remaining   [-] 11 remaining   [\] 10 remaining   [|] 9 remaining   [/] 8 remaining   [-] 7 remaining   [\] 6 remaining   [|] 5 remaining   [/] 4 remaining   [-] 3 remaining   [\] 2 remaining   [|] 1 remaining                                 ...polyscripter pass done
-...wrote 1753 .txt files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/help/Docfiles, /home/lukasz/work/HOL/worktrees/isabelle-tactics/help/generated-alias-docs
-...wrote 1753 .html files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/help/Docfiles/HTML
-Generating chapter-stems.mk in Description, Tutorial, Logic...
-Scanned 28 directories
-Starting work on gen_chap_lists
-gen_chap_lists                                Manual/Tools  (1s)             OK
-Finished Manual/Tools                                                   (1.942s)
-Starting work on chapter-stems.mk
-chapter-stems.mk                        Manual/Description  (0s)             OK
-Finished Manual/Description                                             (0.030s)
-Scanned 23 directories
-Starting work on chapter-stems.mk
-chapter-stems.mk                                            (0s)             OK
-Scanned 21 directories
-Starting work on chapter-stems.mk
-chapter-stems.mk                                            (0s)             OK
-Building Help DB
-Reading signatures in directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-and writing help database in file /home/lukasz/work/HOL/worktrees/isabelle-tactics/help/HOL.Help
-docdirs = help/Docfiles, help/generated-alias-docs
-
-Processed 49136 entries in total.
-Building database...
-Writing database to file /home/lukasz/work/HOL/worktrees/isabelle-tactics/help/HOL.Help
-
-Writing ASCII signature index in file index.txt
-
-Writing Latex signature index in file index.tex
-
-Creating HTML versions of signature files
-Directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/Manual/book/htmlsigs exists
-
-Writing HTML signature index in file /home/lukasz/work/HOL/worktrees/isabelle-tactics/Manual/book/htmlsigs/idIndex.html
-
-Writing HTML theory signature index in file /home/lukasz/work/HOL/worktrees/isabelle-tactics/Manual/book/htmlsigs/TheoryIndex.html
-
-Writing lander fragment to /home/lukasz/work/HOL/worktrees/isabelle-tactics/help/HOL.LanderFragment.html
-*** If you had a copy of the dot tool installed, I might try
-*** to build a theory graph at this point
-
-Hol built successfully.
-exit=0

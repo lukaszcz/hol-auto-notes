@@ -1,566 +1,0 @@
-*** Using kernel spec --stdknl from earlier build command;
-    use one of --expk, --stdknl, --otknl, --trknl to override
-Cleaning out /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-/home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj cleaned
-[1mBuilding directory tools/check-builds [22 Nov, 11:49:24]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory tools/Holmake/tests/recursiveclean [22 Nov, 11:49:24]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/recursiveclean built successfully.
-[1mBuilding directory tools/Holmake/tests/dashn_works [22 Nov, 11:49:24]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/dashn_works built successfully.
-[1mBuilding directory tools/set_mtime [22 Nov, 11:49:24]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory tools/mlyacc/mlyacclib [22 Nov, 11:49:24]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/portableML/poly [22 Nov, 11:49:24]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/portableML [22 Nov, 11:49:24]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory tools/quote-filter [22 Nov, 11:49:25]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/quote-filter built successfully.
-[1mBuilding directory src/portableML/monads [22 Nov, 11:49:25]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/portableML/rawtheory [22 Nov, 11:49:25]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/portableML/json [22 Nov, 11:49:25]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/portableML/poly/concurrent [22 Nov, 11:49:25]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/portableML/testsrc [22 Nov, 11:49:25]
-[0mScanned 4 directories
-Starting work on all
-all                                                         (2s)             OK
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/portableML/testsrc built successfully.
-[1mBuilding directory src/prekernel [22 Nov, 11:49:31]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/0 [22 Nov, 11:49:31]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/thm [22 Nov, 11:49:31]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/tracing [22 Nov, 11:49:31]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/tracing/no [22 Nov, 11:49:31]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/postkernel [22 Nov, 11:49:31]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/postkernel/prooftrace [22 Nov, 11:49:31]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/parse [22 Nov, 11:49:31]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory tools/Holmake/tests/badincludes [22 Nov, 11:49:31]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/badincludes built successfully.
-[1mBuilding directory src/opentheory [22 Nov, 11:49:31]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/bool [22 Nov, 11:49:31]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/1 [22 Nov, 11:49:32]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/proofman [22 Nov, 11:49:32]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/proofman/tests [22 Nov, 11:49:32]
-[0mScanned 2 directories
-Starting work on gh725
-gh725                                                       (0s)             OK
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/proofman/tests built successfully.
-[1mBuilding directory src/proofman/interactive_tests [22 Nov, 11:49:32]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/proofman/interactive_tests built successfully.
-[1mBuilding directory tools/Holmake/tests/preexec [22 Nov, 11:49:32]
-[0mExecuting /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/preexec/.hol_preexec:
-  HOLORIG=/home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/preexec /bin/rm -f sibling/sibling-tgt
-Executing /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/preexec/sibling/.hol_preexec:
-  HOLORIG=/home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/preexec echo test > sibling-tgt
-Scanned 2 directories
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/preexec built successfully.
-[1mBuilding directory tools/Holmake/tests/parallel_tests [22 Nov, 11:49:32]
-[0mScanned 112 directories
-Starting work on all
-Starting work on test
-Starting work on all
-Starting work on check
-check                $(HOLDIR)/tools/Holmake/tests/hollogs  (0s)             OK
-Starting work on check
-check                $(HOLDIR)/tools/Holmake/tests/hollogs  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/hollogs                          (0.007s)
-Starting work on test
-test                  $(HOLDIR)/tools/Holmake/tests/holdep  (0s)             OK
-all             $(HOLDIR)/tools/Holmake/tests/quote-filter  (0s)             OK
-Starting work on test
-Starting work on all
-all                                      $(proj2)/heaptest  (0s)             OK
-Starting work on all
-test    $(HOLDIR)/tools/Holmake/tests/commandmacros/subdir  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/commandmacros/subdir             (0.004s)
-test                  $(HOLDIR)/tools/Holmake/tests/holdep  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/holdep                           (0.009s)
-Starting work on test1
-Starting work on test2
-all             $(HOLDIR)/tools/Holmake/tests/quote-filter  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/quote-filter                     (0.009s)
-Starting work on test1
-test1       $(HOLDIR)/tools/Holmake/tests/dupcommands/sub1  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/dupcommands/sub1                 (0.002s)
-Starting work on test2
-test1          $(HOLDIR)/tools/Holmake/tests/commandmacros  (0s)             OK
-Starting work on gen_call_count_test
-test2          $(HOLDIR)/tools/Holmake/tests/commandmacros  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/commandmacros                    (0.007s)
-Starting work on test2
-test2       $(HOLDIR)/tools/Holmake/tests/dupcommands/sub2  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/dupcommands/sub2                 (0.002s)
-Starting work on test3
-gen_call_count_test $(HOLDIR)/.../tests/indepchildren/base  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/indepchildren/base               (0.002s)
-test2               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
-Starting work on final_test
-Starting work on all
-all                                      $(proj2)/heaptest  (0s)             OK
-Finished $(proj2)/heaptest                                              (0.024s)
-test3               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
-Starting work on test_callcount
-Starting work on all
-final_test       $(HOLDIR)/tools/Holmake/tests/dupcommands  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/dupcommands                      (0.001s)
-all                                        $(proj1)/subdir  (0s)             OK
-Finished $(proj1)/subdir                                                (0.001s)
-Starting work on test1
-Starting work on test4
-test_callcount $(HOLDIR)/tools/Holmake/tests/indepchildren  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/indepchildren                    (0.001s)
-all             $(HOLDIR)/tools/Holmake/tests/varextension  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/varextension                     (0.001s)
-Starting work on test5
-Starting work on test6
-test1               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
-test4               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
-Starting work on test7
-Starting work on test8
-test5               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
-test6               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
-test7               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
-test8               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
-Finished $(HOLDIR)/tools/Holmake/tests/wildcard                         (0.009s)
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/parallel_tests built successfully.
-[1mBuilding directory tools/Holmake/tests/repl [22 Nov, 11:49:32]
-[0mHolmake: HOL state-file already set; ignoring earlier spec
-Scanned 2 directories
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/repl built successfully.
-[1mBuilding directory src/1/theory_tests [22 Nov, 11:49:32]
-[0mHolmake: HOL state-file already set; ignoring earlier spec
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/1/theory_tests built successfully.
-[1mBuilding directory src/compute/src [22 Nov, 11:49:33]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/HolSat/sat_solvers/minisat [22 Nov, 11:49:33]
-[0mBuilding minisat (release)
-Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/HolSat/sat_solvers/zc2hs [22 Nov, 11:49:33]
-[0mmake: Nothing to be done for 'all'.
-Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/HolSat [22 Nov, 11:49:33]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/taut [22 Nov, 11:49:33]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory tools/Holmake/tests/incs_vs_sigobj/dir2 [22 Nov, 11:49:33]
-[0mScanned 2 directories
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/incs_vs_sigobj/dir2 built successfully.
-[1mBuilding directory src/marker [22 Nov, 11:49:33]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/q [22 Nov, 11:49:33]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/combin [22 Nov, 11:49:33]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/lite [22 Nov, 11:49:33]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/refute [22 Nov, 11:49:33]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/simp/src/poly [22 Nov, 11:49:33]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/simp/src [22 Nov, 11:49:33]
-[0mStarting work on split-lifecycle
-Starting work on fresh-load-regressions
-Starting work on api-audit
-Starting work on simp-ext
-Starting work on split-persistence
-Starting work on native-extension
-Starting work on split-registration
-Starting work on exclusion-contracts
-Starting work on traversal-contracts
-Starting work on standard-recipes
-Starting work on congruence-ext
-Starting work on type-boundaries
-Starting work on traverse-ext
-Starting work on replay-order
-Starting work on cond-rewr-ext
-fresh-load-regressions                                      (0s)             OK
-Starting work on fresh-load-regressions
-exclusion-contracts                                         (0s)             OK
-Starting work on exclusion-contracts
-split-registration                                          (0s)             OK
-traversal-contracts                                         (0s)             OK
-replay-order                                                (0s)             OK
-Starting work on split-registration
-Starting work on traversal-contracts
-Starting work on replay-order
-replay-order                                                (0s)             OK
-cond-rewr-ext                                               (0s)             OK
-traverse-ext                                                (1s)             OK
-type-boundaries                                             (1s)             OK
-traversal-contracts                                         (2s)             OK
-congruence-ext                                              (2s)             OK
-split-registration                                          (2s)             OK
-exclusion-contracts                                         (2s)             OK
-standard-recipes                                            (2s)             OK
-native-extension                                           (12s)             OK
-fresh-load-regressions                                     (12s)             OK
-split-persistence                                          (13s)             OK
-simp-ext                                                   (14s)             OK
-api-audit                                                  (20s)             OK
-split-lifecycle                                            (52s)             OK
-Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/metis [22 Nov, 11:50:36]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/meson/src [22 Nov, 11:50:36]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/IndDef [22 Nov, 11:50:36]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/basicProof [22 Nov, 11:50:36]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/basicProof/theory_tests [22 Nov, 11:50:37]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/basicProof/theory_tests built successfully.
-[1mBuilding directory tools/Holmake/tests/dumpheap_resume [22 Nov, 11:50:37]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/dumpheap_resume built successfully.
-[1mBuilding directory src/relation [22 Nov, 11:50:37]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/quotient/src [22 Nov, 11:50:37]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/coretypes [22 Nov, 11:50:37]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/tfl/src [22 Nov, 11:50:37]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/num/theories [22 Nov, 11:50:37]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/num/theories/cv_compute [22 Nov, 11:50:37]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/num/reduce/conv [22 Nov, 11:50:38]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/num/reduce/src [22 Nov, 11:50:38]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/num/arith/src [22 Nov, 11:50:38]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/num/arith/timeout_test [22 Nov, 11:50:38]
-[0mScanned 2 directories
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/num/arith/timeout_test built successfully.
-[1mBuilding directory src/num [22 Nov, 11:50:38]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/num/theories/cv_compute/soundness_check [22 Nov, 11:50:38]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/num/theories/cv_compute/soundness_check built successfully.
-[1mBuilding directory src/num/termination [22 Nov, 11:50:38]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/num/extra_theories [22 Nov, 11:50:38]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/unwind [22 Nov, 11:50:38]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/pred_set/src [22 Nov, 11:50:38]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/datatype/record [22 Nov, 11:50:39]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/datatype [22 Nov, 11:50:39]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/datatype/theory_tests [22 Nov, 11:50:39]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/datatype/theory_tests built successfully.
-[1mBuilding directory src/monad [22 Nov, 11:50:39]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/list/src [22 Nov, 11:50:39]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/simp/tests/native-extension [22 Nov, 11:50:40]
-[0mScanned 2 directories
-Starting work on datatypes-check
-datatypes-check                                            (10s)             OK
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/simp/tests/native-extension built successfully.
-[1mBuilding directory src/quantHeuristics [22 Nov, 11:50:51]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/pattern_matches [22 Nov, 11:50:51]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/pattern_matches/interactive_tests [22 Nov, 11:50:51]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/pattern_matches/interactive_tests built successfully.
-[1mBuilding directory src/HolSat/vector_def_CNF [22 Nov, 11:50:52]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/boss/ml_evaluation [22 Nov, 11:50:52]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/opentheory/reader [22 Nov, 11:50:52]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/boss [22 Nov, 11:50:52]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory tools/Holmake/tests/theory_modules [22 Nov, 11:50:52]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/theory_modules built successfully.
-[1mBuilding directory src/statementdossier [22 Nov, 11:50:52]
-[0mScanned 2 directories
-Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/AI [22 Nov, 11:50:52]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/AI/sml_inspection [22 Nov, 11:50:52]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/AI/proof_search [22 Nov, 11:50:52]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/AI/machine_learning [22 Nov, 11:50:52]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/tactictoe/src [22 Nov, 11:50:52]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/holyhammer [22 Nov, 11:50:52]
-[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/boss/theory_tests [22 Nov, 11:50:52]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/boss/theory_tests built successfully.
-[1mBuilding directory src/tfl/src/test [22 Nov, 11:50:53]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/tfl/src/test built successfully.
-[1mBuilding directory src/parallel_builds/core [22 Nov, 11:50:53]
-[0mScanned 175 directories
-Starting work on holrefute-selftest.log
-Starting work on replacement-tests
-Starting work on persistence-selftest.log
-Starting work on split-lifecycle
-replacement-tests  src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on replacement-tests
-replacement-tests  src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on replacement-tests
-replacement-tests  src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on replacement-tests
-replacement-tests  src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on replacement-tests
-replacement-tests  src/HolRefute/loading_tests/persistence (17s)             OK
-Starting work on replacement-tests
-replacement-tests  src/HolRefute/loading_tests/persistence  (0s)             OK
-Starting work on fresh-load-regressions
-fresh-load-regressions                        src/simp/src  (0s)             OK
-Starting work on replacement-tests
-replacement-tests  src/HolRefute/loading_tests/persistence (17s)             OK
-Starting work on aesop-selftest.log
-split-lifecycle                               src/simp/src (53s)             OK
-Starting work on api-audit
-aesop-selftest.log                          src/auto/aesop (31s)             OK
-Finished src/auto/aesop                                                (33.730s)
-Starting work on loading-selftest.log
-api-audit                                     src/simp/src (21s)             OK
-Starting work on simp-ext
-persistence-selftest.log src/.../loading_tests/persistence (79s)             OK
-Finished src/HolRefute/loading_tests/persistence                      (131.218s)
-Starting work on split-persistence
-loading-selftest.log      src/HolRefute/loading_tests/core (16s)             OK
-Finished src/HolRefute/loading_tests/core                              (18.689s)
-Starting work on native-extension
-simp-ext                                      src/simp/src (14s)             OK
-Starting work on fresh-load-regressions
-split-persistence                             src/simp/src (13s)             OK
-Starting work on loading-selftest.log
-native-extension                              src/simp/src (13s)             OK
-Starting work on loading-selftest.log
-loading-selftest.log      src/HolRefute/loading_tests/real (10s)             OK
-Finished src/HolRefute/loading_tests/real                              (11.596s)
-Starting work on split-registration
-split-registration                            src/simp/src  (0s)             OK
-Starting work on exclusion-contracts
-exclusion-contracts                           src/simp/src  (0s)             OK
-Starting work on traversal-contracts
-traversal-contracts                           src/simp/src  (0s)             OK
-Starting work on standard-recipes
-loading-selftest.log       src/HolRefute/loading_tests/rat  (9s)             OK
-Finished src/HolRefute/loading_tests/rat                               (10.817s)
-Starting work on split-registration
-fresh-load-regressions                        src/simp/src (12s)             OK
-Starting work on exclusion-contracts
-split-registration                            src/simp/src  (2s)             OK
-Starting work on congruence-ext
-standard-recipes                              src/simp/src  (3s)             OK
-Starting work on traversal-contracts
-exclusion-contracts                           src/simp/src  (2s)             OK
-Starting work on type-boundaries
-congruence-ext                                src/simp/src  (2s)             OK
-Starting work on traverse-ext
-traversal-contracts                           src/simp/src  (2s)             OK
-Starting work on replay-order
-replay-order                                  src/simp/src  (0s)             OK
-Starting work on cond-rewr-ext
-cond-rewr-ext                                 src/simp/src  (0s)             OK
-Starting work on check_gh248
-traverse-ext                                  src/simp/src  (0s)             OK
-Starting work on replay-order
-type-boundaries                               src/simp/src  (1s)             OK
-Starting work on check_gh242
-replay-order                                  src/simp/src  (0s)             OK
-Finished src/simp/src                                                 (166.998s)
-Starting work on dupop20171208
-check_gh248                           src/TeX/theory_tests  (0s)             OK
-Starting work on check_gh248
-check_gh248                           src/TeX/theory_tests  (0s)             OK
-Starting work on link-to-sigobj
-link-to-sigobj                                    src/sort  (0s)             OK
-Finished src/sort                                                       (0.007s)
-Starting work on link-to-sigobj
-link-to-sigobj                                 src/integer  (0s)             OK
-Finished src/integer                                                    (0.009s)
-Starting work on link-to-sigobj
-link-to-sigobj                               src/HolRefute  (0s)             OK
-Finished src/HolRefute                                                  (0.010s)
-Starting work on link-to-sigobj
-link-to-sigobj                                     src/TeX  (0s)             OK
-Finished src/TeX                                                        (0.008s)
-Starting work on link-to-sigobj
-link-to-sigobj                             src/finite_maps  (0s)             OK
-Finished src/finite_maps                                                (0.012s)
-Starting work on link-to-sigobj
-link-to-sigobj                                src/rational  (0s)             OK
-Finished src/rational                                                   (0.008s)
-Starting work on link-to-sigobj
-link-to-sigobj                   src/floating-point/native  (0s)             OK
-Finished src/floating-point/native                                      (0.007s)
-Starting work on link-to-sigobj
-link-to-sigobj                                  src/string  (0s)             OK
-Finished src/string                                                     (0.008s)
-Starting work on link-to-sigobj
-check_gh242                           src/TeX/theory_tests  (0s)             OK
-Starting work on check_gh242
-dupop20171208                         src/TeX/theory_tests  (0s)             OK
-link-to-sigobj                                   src/n-bit  (0s)             OK
-Finished src/n-bit                                                      (0.008s)
-Starting work on dupop20171208
-Starting work on link-to-sigobj
-check_gh242                           src/TeX/theory_tests  (0s)             OK
-Starting work on link-to-sigobj
-dupop20171208                         src/TeX/theory_tests  (0s)             OK
-link-to-sigobj                            src/res_quan/src  (0s)             OK
-Finished src/res_quan/src                                               (0.006s)
-Starting work on link-to-sigobj
-Starting work on link-to-sigobj
-link-to-sigobj      src/num/theories/cv_compute/automation  (0s)             OK
-Finished src/num/theories/cv_compute/automation                         (0.008s)
-Starting work on link-to-sigobj
-link-to-sigobj                                   src/hol88  (0s)             OK
-Finished src/hol88                                                      (0.008s)
-link-to-sigobj                                    src/real  (0s)             OK
-Finished src/real                                                       (0.012s)
-link-to-sigobj                           src/real/analysis  (0s)             OK
-Finished src/real/analysis                                              (0.008s)
-Starting work on link-to-sigobj
-Starting work on link-to-sigobj
-Starting work on link-to-sigobj
-link-to-sigobj                          src/floating-point  (0s)             OK
-Finished src/floating-point                                             (0.009s)
-link-to-sigobj                             src/probability  (0s)             OK
-Finished src/probability                                                (0.007s)
-link-to-sigobj                                    src/emit  (0s)             OK
-Finished src/emit                                                       (0.007s)
-Starting work on link-to-sigobj
-Starting work on link-to-sigobj
-Starting work on link-to-sigobj
-link-to-sigobj                 examples/logic/temporal/src  (0s)             OK
-Finished examples/logic/temporal/src                                    (0.008s)
-Starting work on link-to-sigobj
-link-to-sigobj                              examples/rings  (0s)             OK
-Finished examples/rings                                                 (0.007s)
-link-to-sigobj                             src/Boolify/src  (0s)             OK
-Finished src/Boolify/src                                                (0.007s)
-Starting work on modTeX_comparison
-Starting work on link-to-sigobj
-link-to-sigobj                                  src/HolSmt  (0s)             OK
-Finished src/HolSmt                                                     (0.009s)
-Starting work on link-to-sigobj
-modTeX_comparison                      src/integer/testing  (0s)             OK
-Finished src/integer/testing                                            (0.008s)
-link-to-sigobj                                     src/bag  (0s)             OK
-Finished src/bag                                                        (0.008s)
-Starting work on link-to-sigobj
-Starting work on link-to-sigobj
-link-to-sigobj                                src/transfer  (0s)             OK
-Finished src/transfer                                                   (0.009s)
-Starting work on link-to-sigobj
-link-to-sigobj              src/pred_set/src/more_theories  (0s)             OK
-Finished src/pred_set/src/more_theories                                 (0.008s)
-link-to-sigobj                            src/algebra/base  (0s)             OK
-Finished src/algebra/base                                               (0.007s)
-Starting work on link-to-sigobj
-Starting work on link-to-sigobj
-link-to-sigobj                    src/algebra/construction  (0s)             OK
-Finished src/algebra/construction                                       (0.008s)
-Starting work on link-to-sigobj
-link-to-sigobj                              src/coalgebras  (0s)             OK
-Finished src/coalgebras                                                 (0.009s)
-link-to-sigobj                                  src/update  (0s)             OK
-Finished src/update                                                     (0.010s)
-link-to-sigobj                       src/monad/more_monads  (0s)             OK
-Finished src/monad/more_monads                                          (0.009s)
-Starting work on check_output
-Starting work on check_tyabb_output
-Starting work on check_utyabb_output
-check_output                          src/TeX/theory_tests  (0s)             OK
-Starting work on link-to-sigobj
-check_tyabb_output                    src/TeX/theory_tests  (0s)             OK
-check_utyabb_output                   src/TeX/theory_tests  (0s)             OK
-Finished src/TeX/theory_tests                                           (0.397s)
-Starting work on link-to-sigobj
-Starting work on link-to-sigobj
-link-to-sigobj                        src/datatype/inftree  (0s)             OK
-Finished src/datatype/inftree                                           (0.009s)
-link-to-sigobj                                   src/float  (0s)             OK
-Finished src/float                                                      (0.008s)
-link-to-sigobj                                  src/search  (0s)             OK
-Finished src/search                                                     (0.007s)
-holrefute-selftest.log                 src/HolRefute/tests(291s)             OK
-Finished src/HolRefute/tests                                          (331.493s)
-Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-[1mBuilding directory src/auto/rules/theory_tests [22 Nov, 11:56:20]
-[0mScanned 2 directories
-Starting work on state-replay-check
-Starting work on reload-check
-reload-check                                                (0s)             OK
-state-replay-check                                          (0s)             OK
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/auto/rules/theory_tests built successfully.
-[1mBuilding directory src/auto/linarith/theory_tests [22 Nov, 11:56:21]
-[0mScanned 6 directories
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/auto/linarith/theory_tests built successfully.
-[1mBuilding directory src/auto/clasimp/theory_tests [22 Nov, 11:56:21]
-[0mScanned 9 directories
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/auto/clasimp/theory_tests built successfully.
-[1mBuilding directory src/auto/aesop/theory_tests [22 Nov, 11:56:22]
-[0mScanned 10 directories
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/auto/aesop/theory_tests built successfully.
-[1mBuilding directory src/emit/theory_tests [22 Nov, 11:56:22]
-[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/emit/theory_tests built successfully.
-[1mBuilding directory src/emit/theory_tests1 [22 Nov, 11:56:22]
-[0mScanned 16 directories
-Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/emit/theory_tests1 built successfully.
-Starting work on /home/lukasz/work/HOL/worktrees/isabelle-tactics/help/generated-alias-docs/.stamp
-.stamp                           help/generated-alias-docs  (0s)             OK
-Starting work on /home/lukasz/work/HOL/worktrees/isabelle-tactics/help/generated-alias-docs/.stamp
-.stamp                           help/generated-alias-docs  (0s)             OK
-Polyscripting Docfiles and generating .txt outputs...
-Processing 1753 entries from /home/lukasz/work/HOL/worktrees/isabelle-tactics/help/Docfiles, /home/lukasz/work/HOL/worktrees/isabelle-tactics/help/generated-alias-docs
-[|] 1753 remaining   [/] 1752 remaining   [-] 1751 remaining   [\] 1750 remaining   [|] 1749 remaining   [/] 1748 remaining   [-] 1747 remaining   [\] 1746 remaining   [|] 1745 remaining   [/] 1744 remaining   [-] 1743 remaining   [\] 1742 remaining   [|] 1741 remaining   [/] 1740 remaining   [-] 1739 remaining   [\] 1738 remaining   [|] 1737 remaining   [/] 1736 remaining   [-] 1735 remaining   [\] 1734 remaining   [|] 1733 remaining   [/] 1732 remaining   [-] 1731 remaining   [\] 1730 remaining   [|] 1729 remaining   [/] 1728 remaining   [-] 1727 remaining   [\] 1726 remaining   [|] 1725 remaining   [/] 1724 remaining   [-] 1723 remaining   [\] 1722 remaining   [|] 1721 remaining   [/] 1720 remaining   [-] 1719 remaining   [\] 1718 remaining   [|] 1717 remaining   [/] 1716 remaining   [-] 1715 remaining   [\] 1714 remaining   [|] 1713 remaining   [/] 1712 remaining   [-] 1711 remaining   [\] 1710 remaining   [|] 1709 remaining   [/] 1708 remaining   [-] 1707 remaining   [\] 1706 remaining   [|] 1705 remaining   [/] 1704 remaining   [-] 1703 remaining   [\] 1702 remaining   [|] 1701 remaining   [/] 1700 remaining   [-] 1699 remaining   [\] 1698 remaining   [|] 1697 remaining   [/] 1696 remaining   [-] 1695 remaining   [\] 1694 remaining   [|] 1693 remaining   [/] 1692 remaining   [-] 1691 remaining   [\] 1690 remaining   [|] 1689 remaining   [/] 1688 remaining   [-] 1687 remaining   [\] 1686 remaining   [|] 1685 remaining   [/] 1684 remaining   [-] 1683 remaining   [\] 1682 remaining   [|] 1681 remaining   [/] 1680 remaining   [-] 1679 remaining   [\] 1678 remaining   [|] 1677 remaining   [/] 1676 remaining   [-] 1675 remaining   [\] 1674 remaining   [|] 1673 remaining   [/] 1672 remaining   [-] 1671 remaining   [\] 1670 remaining   [|] 1669 remaining   [/] 1668 remaining   [-] 1667 remaining   [\] 1666 remaining   [|] 1665 remaining   [/] 1664 remaining   [-] 1663 remaining   [\] 1662 remaining   [|] 1661 remaining   [/] 1660 remaining   [-] 1659 remaining   [\] 1658 remaining   [|] 1657 remaining   [/] 1656 remaining   [-] 1655 remaining   [\] 1654 remaining   [|] 1653 remaining   [/] 1652 remaining   [-] 1651 remaining   [\] 1650 remaining   [|] 1649 remaining   [/] 1648 remaining   [-] 1647 remaining   [\] 1646 remaining   [|] 1645 remaining   [/] 1644 remaining   [-] 1643 remaining   [\] 1642 remaining   [|] 1641 remaining   [/] 1640 remaining   [-] 1639 remaining   [\] 1638 remaining   [|] 1637 remaining   [/] 1636 remaining   [-] 1635 remaining   [\] 1634 remaining   [|] 1633 remaining   [/] 1632 remaining   [-] 1631 remaining   [\] 1630 remaining   [|] 1629 remaining   [/] 1628 remaining   [-] 1627 remaining   [\] 1626 remaining   [|] 1625 remaining   [/] 1624 remaining   [-] 1623 remaining   [\] 1622 remaining   [|] 1621 remaining   [/] 1620 remaining   [-] 1619 remaining   [\] 1618 remaining   [|] 1617 remaining   [/] 1616 remaining   [-] 1615 remaining   [\] 1614 remaining   [|] 1613 remaining   [/] 1612 remaining   [-] 1611 remaining   [\] 1610 remaining   [|] 1609 remaining   [/] 1608 remaining   [-] 1607 remaining   [\] 1606 remaining   [|] 1605 remaining   [/] 1604 remaining   [-] 1603 remaining   [\] 1602 remaining   [|] 1601 remaining   [/] 1600 remaining   [-] 1599 remaining   [\] 1598 remaining   [|] 1597 remaining   [/] 1596 remaining   [-] 1595 remaining   [\] 1594 remaining   [|] 1593 remaining   [/] 1592 remaining   [-] 1591 remaining   [\] 1590 remaining   [|] 1589 remaining   [/] 1588 remaining   [-] 1587 remaining   [\] 1586 remaining   [|] 1585 remaining   [/] 1584 remaining   [-] 1583 remaining   [\] 1582 remaining   [|] 1581 remaining   [/] 1580 remaining   [-] 1579 remaining   [\] 1578 remaining   [|] 1577 remaining   [/] 1576 remaining   [-] 1575 remaining   [\] 1574 remaining   [|] 1573 remaining   [/] 1572 remaining   [-] 1571 remaining   [\] 1570 remaining   [|] 1569 remaining   [/] 1568 remaining   [-] 1567 remaining   [\] 1566 remaining   [|] 1565 remaining   [/] 1564 remaining   [-] 1563 remaining   [\] 1562 remaining   [|] 1561 remaining   [/] 1560 remaining   [-] 1559 remaining   [\] 1558 remaining   [|] 1557 remaining   [/] 1556 remaining   [-] 1555 remaining   [\] 1554 remaining   [|] 1553 remaining   [/] 1552 remaining   [-] 1551 remaining   [\] 1550 remaining   [|] 1549 remaining   [/] 1548 remaining   [-] 1547 remaining   [\] 1546 remaining   [|] 1545 remaining   [/] 1544 remaining   [-] 1543 remaining   [\] 1542 remaining   [|] 1541 remaining   [/] 1540 remaining   [-] 1539 remaining   [\] 1538 remaining   [|] 1537 remaining   [/] 1536 remaining   [-] 1535 remaining   [\] 1534 remaining   [|] 1533 remaining   [/] 1532 remaining   [-] 1531 remaining   [\] 1530 remaining   [|] 1529 remaining   [/] 1528 remaining   [-] 1527 remaining   [\] 1526 remaining   [|] 1525 remaining   [/] 1524 remaining   [-] 1523 remaining   [\] 1522 remaining   [|] 1521 remaining   [/] 1520 remaining   [-] 1519 remaining   [\] 1518 remaining   [|] 1517 remaining   [/] 1516 remaining   [-] 1515 remaining   [\] 1514 remaining   [|] 1513 remaining   [/] 1512 remaining   [-] 1511 remaining   [\] 1510 remaining   [|] 1509 remaining   [/] 1508 remaining   [-] 1507 remaining   [\] 1506 remaining   [|] 1505 remaining   [/] 1504 remaining   [-] 1503 remaining   [\] 1502 remaining   [|] 1501 remaining   [/] 1500 remaining   [-] 1499 remaining   [\] 1498 remaining   [|] 1497 remaining   [/] 1496 remaining   [-] 1495 remaining   [\] 1494 remaining   [|] 1493 remaining   [/] 1492 remaining   [-] 1491 remaining   [\] 1490 remaining   [|] 1489 remaining   [/] 1488 remaining   [-] 1487 remaining   [\] 1486 remaining   [|] 1485 remaining   [/] 1484 remaining   [-] 1483 remaining   [\] 1482 remaining   [|] 1481 remaining   [/] 1480 remaining   [-] 1479 remaining   [\] 1478 remaining   [|] 1477 remaining   [/] 1476 remaining   [-] 1475 remaining   [\] 1474 remaining   [|] 1473 remaining   [/] 1472 remaining   [-] 1471 remaining   [\] 1470 remaining   [|] 1469 remaining   [/] 1468 remaining   [-] 1467 remaining   [\] 1466 remaining   [|] 1465 remaining   [/] 1464 remaining   [-] 1463 remaining   [\] 1462 remaining   [|] 1461 remaining   [/] 1460 remaining   [-] 1459 remaining   [\] 1458 remaining   [|] 1457 remaining   [/] 1456 remaining   [-] 1455 remaining   [\] 1454 remaining   [|] 1453 remaining   [/] 1452 remaining   [-] 1451 remaining   [\] 1450 remaining   [|] 1449 remaining   [/] 1448 remaining   [-] 1447 remaining   [\] 1446 remaining   [|] 1445 remaining   [/] 1444 remaining   [-] 1443 remaining   [\] 1442 remaining   [|] 1441 remaining   [/] 1440 remaining   [-] 1439 remaining   [\] 1438 remaining   [|] 1437 remaining   [/] 1436 remaining   [-] 1435 remaining   [\] 1434 remaining   [|] 1433 remaining   [/] 1432 remaining   [-] 1431 remaining   [\] 1430 remaining   [|] 1429 remaining   [/] 1428 remaining   [-] 1427 remaining   [\] 1426 remaining   [|] 1425 remaining   [/] 1424 remaining   [-] 1423 remaining   [\] 1422 remaining   [|] 1421 remaining   [/] 1420 remaining   [-] 1419 remaining   [\] 1418 remaining   [|] 1417 remaining   [/] 1416 remaining   [-] 1415 remaining   [\] 1414 remaining   [|] 1413 remaining   [/] 1412 remaining   [-] 1411 remaining   [\] 1410 remaining   [|] 1409 remaining   [/] 1408 remaining   [-] 1407 remaining   [\] 1406 remaining   [|] 1405 remaining   [/] 1404 remaining   [-] 1403 remaining   [\] 1402 remaining   [|] 1401 remaining   [/] 1400 remaining   [-] 1399 remaining   [\] 1398 remaining   [|] 1397 remaining   [/] 1396 remaining   [-] 1395 remaining   [\] 1394 remaining   [|] 1393 remaining   [/] 1392 remaining   [-] 1391 remaining   [\] 1390 remaining   [|] 1389 remaining   [/] 1388 remaining   [-] 1387 remaining   [\] 1386 remaining   [|] 1385 remaining   [/] 1384 remaining   [-] 1383 remaining   [\] 1382 remaining   [|] 1381 remaining   [/] 1380 remaining   [-] 1379 remaining   [\] 1378 remaining   [|] 1377 remaining   [/] 1376 remaining   [-] 1375 remaining   [\] 1374 remaining   [|] 1373 remaining   [/] 1372 remaining   [-] 1371 remaining   [\] 1370 remaining   [|] 1369 remaining   [/] 1368 remaining   [-] 1367 remaining   [\] 1366 remaining   [|] 1365 remaining   [/] 1364 remaining   [-] 1363 remaining   [\] 1362 remaining   [|] 1361 remaining   [/] 1360 remaining   [-] 1359 remaining   [\] 1358 remaining   [|] 1357 remaining   [/] 1356 remaining   [-] 1355 remaining   [\] 1354 remaining   [|] 1353 remaining   [/] 1352 remaining   [-] 1351 remaining   [\] 1350 remaining   [|] 1349 remaining   [/] 1348 remaining   [-] 1347 remaining   [\] 1346 remaining   [|] 1345 remaining   [/] 1344 remaining   [-] 1343 remaining   [\] 1342 remaining   [|] 1341 remaining   [/] 1340 remaining   [-] 1339 remaining   [\] 1338 remaining   [|] 1337 remaining   [/] 1336 remaining   [-] 1335 remaining   [\] 1334 remaining   [|] 1333 remaining   [/] 1332 remaining   [-] 1331 remaining   [\] 1330 remaining   [|] 1329 remaining   [/] 1328 remaining   [-] 1327 remaining   [\] 1326 remaining   [|] 1325 remaining   [/] 1324 remaining   [-] 1323 remaining   [\] 1322 remaining   [|] 1321 remaining   [/] 1320 remaining   [-] 1319 remaining   [\] 1318 remaining   [|] 1317 remaining   [/] 1316 remaining   [-] 1315 remaining   [\] 1314 remaining   [|] 1313 remaining   [/] 1312 remaining   [-] 1311 remaining   [\] 1310 remaining   [|] 1309 remaining   [/] 1308 remaining   [-] 1307 remaining   [\] 1306 remaining   [|] 1305 remaining   [/] 1304 remaining   [-] 1303 remaining   [\] 1302 remaining   [|] 1301 remaining   [/] 1300 remaining   [-] 1299 remaining   [\] 1298 remaining   [|] 1297 remaining   [/] 1296 remaining   [-] 1295 remaining   [\] 1294 remaining   [|] 1293 remaining   [/] 1292 remaining   [-] 1291 remaining   [\] 1290 remaining   [|] 1289 remaining   [/] 1288 remaining   [-] 1287 remaining   [\] 1286 remaining   [|] 1285 remaining   [/] 1284 remaining   [-] 1283 remaining   [\] 1282 remaining   [|] 1281 remaining   [/] 1280 remaining   [-] 1279 remaining   [\] 1278 remaining   [|] 1277 remaining   [/] 1276 remaining   [-] 1275 remaining   [\] 1274 remaining   [|] 1273 remaining   [/] 1272 remaining   [-] 1271 remaining   [\] 1270 remaining   [|] 1269 remaining   [/] 1268 remaining   [-] 1267 remaining   [\] 1266 remaining   [|] 1265 remaining   [/] 1264 remaining   [-] 1263 remaining   [\] 1262 remaining   [|] 1261 remaining   [/] 1260 remaining   [-] 1259 remaining   [\] 1258 remaining   [|] 1257 remaining   [/] 1256 remaining   [-] 1255 remaining   [\] 1254 remaining   [|] 1253 remaining   [/] 1252 remaining   [-] 1251 remaining   [\] 1250 remaining   [|] 1249 remaining   [/] 1248 remaining   [-] 1247 remaining   [\] 1246 remaining   [|] 1245 remaining   [/] 1244 remaining   [-] 1243 remaining   [\] 1242 remaining   [|] 1241 remaining   [/] 1240 remaining   [-] 1239 remaining   [\] 1238 remaining   [|] 1237 remaining   [/] 1236 remaining   [-] 1235 remaining   [\] 1234 remaining   [|] 1233 remaining   [/] 1232 remaining   [-] 1231 remaining   [\] 1230 remaining   [|] 1229 remaining   [/] 1228 remaining   [-] 1227 remaining   [\] 1226 remaining   [|] 1225 remaining   [/] 1224 remaining   [-] 1223 remaining   [\] 1222 remaining   [|] 1221 remaining   [/] 1220 remaining   [-] 1219 remaining   [\] 1218 remaining   [|] 1217 remaining   [/] 1216 remaining   [-] 1215 remaining   [\] 1214 remaining   [|] 1213 remaining   [/] 1212 remaining   [-] 1211 remaining   [\] 1210 remaining   [|] 1209 remaining   [/] 1208 remaining   [-] 1207 remaining   [\] 1206 remaining   [|] 1205 remaining   [/] 1204 remaining   [-] 1203 remaining   [\] 1202 remaining   [|] 1201 remaining   [/] 1200 remaining   [-] 1199 remaining   [\] 1198 remaining   [|] 1197 remaining   [/] 1196 remaining   [-] 1195 remaining   [\] 1194 remaining   [|] 1193 remaining   [/] 1192 remaining   [-] 1191 remaining   [\] 1190 remaining   [|] 1189 remaining   [/] 1188 remaining   [-] 1187 remaining   [\] 1186 remaining   [|] 1185 remaining   [/] 1184 remaining   [-] 1183 remaining   [\] 1182 remaining   [|] 1181 remaining   [/] 1180 remaining   [-] 1179 remaining   [\] 1178 remaining   [|] 1177 remaining   [/] 1176 remaining   [-] 1175 remaining   [\] 1174 remaining   [|] 1173 remaining   [/] 1172 remaining   [-] 1171 remaining   [\] 1170 remaining   [|] 1169 remaining   [/] 1168 remaining   [-] 1167 remaining   [\] 1166 remaining   [|] 1165 remaining   [/] 1164 remaining   [-] 1163 remaining   [\] 1162 remaining   [|] 1161 remaining   [/] 1160 remaining   [-] 1159 remaining   [\] 1158 remaining   [|] 1157 remaining   [/] 1156 remaining   [-] 1155 remaining   [\] 1154 remaining   [|] 1153 remaining   [/] 1152 remaining   [-] 1151 remaining   [\] 1150 remaining   [|] 1149 remaining   [/] 1148 remaining   [-] 1147 remaining   [\] 1146 remaining   [|] 1145 remaining   [/] 1144 remaining   [-] 1143 remaining   [\] 1142 remaining   [|] 1141 remaining   [/] 1140 remaining   [-] 1139 remaining   [\] 1138 remaining   [|] 1137 remaining   [/] 1136 remaining   [-] 1135 remaining   [\] 1134 remaining   [|] 1133 remaining   [/] 1132 remaining   [-] 1131 remaining   [\] 1130 remaining   [|] 1129 remaining   [/] 1128 remaining   [-] 1127 remaining   [\] 1126 remaining   [|] 1125 remaining   [/] 1124 remaining   [-] 1123 remaining   [\] 1122 remaining   [|] 1121 remaining   [/] 1120 remaining   [-] 1119 remaining   [\] 1118 remaining   [|] 1117 remaining   [/] 1116 remaining   [-] 1115 remaining   [\] 1114 remaining   [|] 1113 remaining   [/] 1112 remaining   [-] 1111 remaining   [\] 1110 remaining   [|] 1109 remaining   [/] 1108 remaining   [-] 1107 remaining   [\] 1106 remaining   [|] 1105 remaining   [/] 1104 remaining   [-] 1103 remaining   [\] 1102 remaining   [|] 1101 remaining   [/] 1100 remaining   [-] 1099 remaining   [\] 1098 remaining   [|] 1097 remaining   [/] 1096 remaining   [-] 1095 remaining   [\] 1094 remaining   [|] 1093 remaining   [/] 1092 remaining   [-] 1091 remaining   [\] 1090 remaining   [|] 1089 remaining   [/] 1088 remaining   [-] 1087 remaining   [\] 1086 remaining   [|] 1085 remaining   [/] 1084 remaining   [-] 1083 remaining   [\] 1082 remaining   [|] 1081 remaining   [/] 1080 remaining   [-] 1079 remaining   [\] 1078 remaining   [|] 1077 remaining   [/] 1076 remaining   [-] 1075 remaining   [\] 1074 remaining   [|] 1073 remaining   [/] 1072 remaining   [-] 1071 remaining   [\] 1070 remaining   [|] 1069 remaining   [/] 1068 remaining   [-] 1067 remaining   [\] 1066 remaining   [|] 1065 remaining   [/] 1064 remaining   [-] 1063 remaining   [\] 1062 remaining   [|] 1061 remaining   [/] 1060 remaining   [-] 1059 remaining   [\] 1058 remaining   [|] 1057 remaining   [/] 1056 remaining   [-] 1055 remaining   [\] 1054 remaining   [|] 1053 remaining   [/] 1052 remaining   [-] 1051 remaining   [\] 1050 remaining   [|] 1049 remaining   [/] 1048 remaining   [-] 1047 remaining   [\] 1046 remaining   [|] 1045 remaining   [/] 1044 remaining   [-] 1043 remaining   [\] 1042 remaining   [|] 1041 remaining   [/] 1040 remaining   [-] 1039 remaining   [\] 1038 remaining   [|] 1037 remaining   [/] 1036 remaining   [-] 1035 remaining   [\] 1034 remaining   [|] 1033 remaining   [/] 1032 remaining   [-] 1031 remaining   [\] 1030 remaining   [|] 1029 remaining   [/] 1028 remaining   [-] 1027 remaining   [\] 1026 remaining   [|] 1025 remaining   [/] 1024 remaining   [-] 1023 remaining   [\] 1022 remaining   [|] 1021 remaining   [/] 1020 remaining   [-] 1019 remaining   [\] 1018 remaining   [|] 1017 remaining   [/] 1016 remaining   [-] 1015 remaining   [\] 1014 remaining   [|] 1013 remaining   [/] 1012 remaining   [-] 1011 remaining   [\] 1010 remaining   [|] 1009 remaining   [/] 1008 remaining   [-] 1007 remaining   [\] 1006 remaining   [|] 1005 remaining   [/] 1004 remaining   [-] 1003 remaining   [\] 1002 remaining   [|] 1001 remaining   [/] 1000 remaining   [-] 999 remaining   [\] 998 remaining   [|] 997 remaining   [/] 996 remaining   [-] 995 remaining   [\] 994 remaining   [|] 993 remaining   [/] 992 remaining   [-] 991 remaining   [\] 990 remaining   [|] 989 remaining   [/] 988 remaining   [-] 987 remaining   [\] 986 remaining   [|] 985 remaining   [/] 984 remaining   [-] 983 remaining   [\] 982 remaining   [|] 981 remaining   [/] 980 remaining   [-] 979 remaining   [\] 978 remaining   [|] 977 remaining   [/] 976 remaining   [-] 975 remaining   [\] 974 remaining   [|] 973 remaining   [/] 972 remaining   [-] 971 remaining   [\] 970 remaining   [|] 969 remaining   [/] 968 remaining   [-] 967 remaining   [\] 966 remaining   [|] 965 remaining   [/] 964 remaining   [-] 963 remaining   [\] 962 remaining   [|] 961 remaining   [/] 960 remaining   [-] 959 remaining   [\] 958 remaining   [|] 957 remaining   [/] 956 remaining   [-] 955 remaining   [\] 954 remaining   [|] 953 remaining   [/] 952 remaining   [-] 951 remaining   [\] 950 remaining   [|] 949 remaining   [/] 948 remaining   [-] 947 remaining   [\] 946 remaining   [|] 945 remaining   [/] 944 remaining   [-] 943 remaining   [\] 942 remaining   [|] 941 remaining   [/] 940 remaining   [-] 939 remaining   [\] 938 remaining   [|] 937 remaining   [/] 936 remaining   [-] 935 remaining   [\] 934 remaining   [|] 933 remaining   [/] 932 remaining   [-] 931 remaining   [\] 930 remaining   [|] 929 remaining   [/] 928 remaining   [-] 927 remaining   [\] 926 remaining   [|] 925 remaining   [/] 924 remaining   [-] 923 remaining   [\] 922 remaining   [|] 921 remaining   [/] 920 remaining   [-] 919 remaining   [\] 918 remaining   [|] 917 remaining   [/] 916 remaining   [-] 915 remaining   [\] 914 remaining   [|] 913 remaining   [/] 912 remaining   [-] 911 remaining   [\] 910 remaining   [|] 909 remaining   [/] 908 remaining   [-] 907 remaining   [\] 906 remaining   [|] 905 remaining   [/] 904 remaining   [-] 903 remaining   [\] 902 remaining   [|] 901 remaining   [/] 900 remaining   [-] 899 remaining   [\] 898 remaining   [|] 897 remaining   [/] 896 remaining   [-] 895 remaining   [\] 894 remaining   [|] 893 remaining   [/] 892 remaining   [-] 891 remaining   [\] 890 remaining   [|] 889 remaining   [/] 888 remaining   [-] 887 remaining   [\] 886 remaining   [|] 885 remaining   [/] 884 remaining   [-] 883 remaining   [\] 882 remaining   [|] 881 remaining   [/] 880 remaining   [-] 879 remaining   [\] 878 remaining   [|] 877 remaining   [/] 876 remaining   [-] 875 remaining   [\] 874 remaining   [|] 873 remaining   [/] 872 remaining   [-] 871 remaining   [\] 870 remaining   [|] 869 remaining   [/] 868 remaining   [-] 867 remaining   [\] 866 remaining   [|] 865 remaining   [/] 864 remaining   [-] 863 remaining   [\] 862 remaining   [|] 861 remaining   [/] 860 remaining   [-] 859 remaining   [\] 858 remaining   [|] 857 remaining   [/] 856 remaining   [-] 855 remaining   [\] 854 remaining   [|] 853 remaining   [/] 852 remaining   [-] 851 remaining   [\] 850 remaining   [|] 849 remaining   [/] 848 remaining   [-] 847 remaining   [\] 846 remaining   [|] 845 remaining   [/] 844 remaining   [-] 843 remaining   [\] 842 remaining   [|] 841 remaining   [/] 840 remaining   [-] 839 remaining   [\] 838 remaining   [|] 837 remaining   [/] 836 remaining   [-] 835 remaining   [\] 834 remaining   [|] 833 remaining   [/] 832 remaining   [-] 831 remaining   [\] 830 remaining   [|] 829 remaining   [/] 828 remaining   [-] 827 remaining   [\] 826 remaining   [|] 825 remaining   [/] 824 remaining   [-] 823 remaining   [\] 822 remaining   [|] 821 remaining   [/] 820 remaining   [-] 819 remaining   [\] 818 remaining   [|] 817 remaining   [/] 816 remaining   [-] 815 remaining   [\] 814 remaining   [|] 813 remaining   [/] 812 remaining   [-] 811 remaining   [\] 810 remaining   [|] 809 remaining   [/] 808 remaining   [-] 807 remaining   [\] 806 remaining   [|] 805 remaining   [/] 804 remaining   [-] 803 remaining   [\] 802 remaining   [|] 801 remaining   [/] 800 remaining   [-] 799 remaining   [\] 798 remaining   [|] 797 remaining   [/] 796 remaining   [-] 795 remaining   [\] 794 remaining   [|] 793 remaining   [/] 792 remaining   [-] 791 remaining   [\] 790 remaining   [|] 789 remaining   [/] 788 remaining   [-] 787 remaining   [\] 786 remaining   [|] 785 remaining   [/] 784 remaining   [-] 783 remaining   [\] 782 remaining   [|] 781 remaining   [/] 780 remaining   [-] 779 remaining   [\] 778 remaining   [|] 777 remaining   [/] 776 remaining   [-] 775 remaining   [\] 774 remaining   [|] 773 remaining   [/] 772 remaining   [-] 771 remaining   [\] 770 remaining   [|] 769 remaining   [/] 768 remaining   [-] 767 remaining   [\] 766 remaining   [|] 765 remaining   [/] 764 remaining   [-] 763 remaining   [\] 762 remaining   [|] 761 remaining   [/] 760 remaining   [-] 759 remaining   [\] 758 remaining   [|] 757 remaining   [/] 756 remaining   [-] 755 remaining   [\] 754 remaining   [|] 753 remaining   [/] 752 remaining   [-] 751 remaining   [\] 750 remaining   [|] 749 remaining   [/] 748 remaining   [-] 747 remaining   [\] 746 remaining   [|] 745 remaining   [/] 744 remaining   [-] 743 remaining   [\] 742 remaining   [|] 741 remaining   [/] 740 remaining   [-] 739 remaining   [\] 738 remaining   [|] 737 remaining   [/] 736 remaining   [-] 735 remaining   [\] 734 remaining   [|] 733 remaining   [/] 732 remaining   [-] 731 remaining   [\] 730 remaining   [|] 729 remaining   [/] 728 remaining   [-] 727 remaining   [\] 726 remaining   [|] 725 remaining   [/] 724 remaining   [-] 723 remaining   [\] 722 remaining   [|] 721 remaining   [/] 720 remaining   [-] 719 remaining   [\] 718 remaining   [|] 717 remaining   [/] 716 remaining   [-] 715 remaining   [\] 714 remaining   [|] 713 remaining   [/] 712 remaining   [-] 711 remaining   [\] 710 remaining   [|] 709 remaining   [/] 708 remaining   [-] 707 remaining   [\] 706 remaining   [|] 705 remaining   [/] 704 remaining   [-] 703 remaining   [\] 702 remaining   [|] 701 remaining   [/] 700 remaining   [-] 699 remaining   [\] 698 remaining   [|] 697 remaining   [/] 696 remaining   [-] 695 remaining   [\] 694 remaining   [|] 693 remaining   [/] 692 remaining   [-] 691 remaining   [\] 690 remaining   [|] 689 remaining   [/] 688 remaining   [-] 687 remaining   [\] 686 remaining   [|] 685 remaining   [/] 684 remaining   [-] 683 remaining   [\] 682 remaining   [|] 681 remaining   [/] 680 remaining   [-] 679 remaining   [\] 678 remaining   [|] 677 remaining   [/] 676 remaining   [-] 675 remaining   [\] 674 remaining   [|] 673 remaining   [/] 672 remaining   [-] 671 remaining   [\] 670 remaining   [|] 669 remaining   [/] 668 remaining   [-] 667 remaining   [\] 666 remaining   [|] 665 remaining   [/] 664 remaining   [-] 663 remaining   [\] 662 remaining   [|] 661 remaining   [/] 660 remaining   [-] 659 remaining   [\] 658 remaining   [|] 657 remaining   [/] 656 remaining   [-] 655 remaining   [\] 654 remaining   [|] 653 remaining   [/] 652 remaining   [-] 651 remaining   [\] 650 remaining   [|] 649 remaining   [/] 648 remaining   [-] 647 remaining   [\] 646 remaining   [|] 645 remaining   [/] 644 remaining   [-] 643 remaining   [\] 642 remaining   [|] 641 remaining   [/] 640 remaining   [-] 639 remaining   [\] 638 remaining   [|] 637 remaining   [/] 636 remaining   [-] 635 remaining   [\] 634 remaining   [|] 633 remaining   [/] 632 remaining   [-] 631 remaining   [\] 630 remaining   [|] 629 remaining   [/] 628 remaining   [-] 627 remaining   [\] 626 remaining   [|] 625 remaining   [/] 624 remaining   [-] 623 remaining   [\] 622 remaining   [|] 621 remaining   [/] 620 remaining   [-] 619 remaining   [\] 618 remaining   [|] 617 remaining   [/] 616 remaining   [-] 615 remaining   [\] 614 remaining   [|] 613 remaining   [/] 612 remaining   [-] 611 remaining   [\] 610 remaining   [|] 609 remaining   [/] 608 remaining   [-] 607 remaining   [\] 606 remaining   [|] 605 remaining   [/] 604 remaining   [-] 603 remaining   [\] 602 remaining   [|] 601 remaining   [/] 600 remaining   [-] 599 remaining   [\] 598 remaining   [|] 597 remaining   [/] 596 remaining   [-] 595 remaining   [\] 594 remaining   [|] 593 remaining   [/] 592 remaining   [-] 591 remaining   [\] 590 remaining   [|] 589 remaining   [/] 588 remaining   [-] 587 remaining   [\] 586 remaining   [|] 585 remaining   [/] 584 remaining   [-] 583 remaining   [\] 582 remaining   [|] 581 remaining   [/] 580 remaining   [-] 579 remaining   [\] 578 remaining   [|] 577 remaining   [/] 576 remaining   [-] 575 remaining   [\] 574 remaining   [|] 573 remaining   [/] 572 remaining   [-] 571 remaining   [\] 570 remaining   [|] 569 remaining   [/] 568 remaining   [-] 567 remaining   [\] 566 remaining   [|] 565 remaining   [/] 564 remaining   [-] 563 remaining   [\] 562 remaining   [|] 561 remaining   [/] 560 remaining   [-] 559 remaining   [\] 558 remaining   [|] 557 remaining   [/] 556 remaining   [-] 555 remaining   [\] 554 remaining   [|] 553 remaining   [/] 552 remaining   [-] 551 remaining   [\] 550 remaining   [|] 549 remaining   [/] 548 remaining   [-] 547 remaining   [\] 546 remaining   [|] 545 remaining   [/] 544 remaining   [-] 543 remaining   [\] 542 remaining   [|] 541 remaining   [/] 540 remaining   [-] 539 remaining   [\] 538 remaining   [|] 537 remaining   [/] 536 remaining   [-] 535 remaining   [\] 534 remaining   [|] 533 remaining   [/] 532 remaining   [-] 531 remaining   [\] 530 remaining   [|] 529 remaining   [/] 528 remaining   [-] 527 remaining   [\] 526 remaining   [|] 525 remaining   [/] 524 remaining   [-] 523 remaining   [\] 522 remaining   [|] 521 remaining   [/] 520 remaining   [-] 519 remaining   [\] 518 remaining   [|] 517 remaining   [/] 516 remaining   [-] 515 remaining   [\] 514 remaining   [|] 513 remaining   [/] 512 remaining   [-] 511 remaining   [\] 510 remaining   [|] 509 remaining   [/] 508 remaining   [-] 507 remaining   [\] 506 remaining   [|] 505 remaining   [/] 504 remaining   [-] 503 remaining   [\] 502 remaining   [|] 501 remaining   [/] 500 remaining   [-] 499 remaining   [\] 498 remaining   [|] 497 remaining   [/] 496 remaining   [-] 495 remaining   [\] 494 remaining   [|] 493 remaining   [/] 492 remaining   [-] 491 remaining   [\] 490 remaining   [|] 489 remaining   [/] 488 remaining   [-] 487 remaining   [\] 486 remaining   [|] 485 remaining   [/] 484 remaining   [-] 483 remaining   [\] 482 remaining   [|] 481 remaining   [/] 480 remaining   [-] 479 remaining   [\] 478 remaining   [|] 477 remaining   [/] 476 remaining   [-] 475 remaining   [\] 474 remaining   [|] 473 remaining   [/] 472 remaining   [-] 471 remaining   [\] 470 remaining   [|] 469 remaining   [/] 468 remaining   [-] 467 remaining   [\] 466 remaining   [|] 465 remaining   [/] 464 remaining   [-] 463 remaining   [\] 462 remaining   [|] 461 remaining   [/] 460 remaining   [-] 459 remaining   [\] 458 remaining   [|] 457 remaining   [/] 456 remaining   [-] 455 remaining   [\] 454 remaining   [|] 453 remaining   [/] 452 remaining   [-] 451 remaining   [\] 450 remaining   [|] 449 remaining   [/] 448 remaining   [-] 447 remaining   [\] 446 remaining   [|] 445 remaining   [/] 444 remaining   [-] 443 remaining   [\] 442 remaining   [|] 441 remaining   [/] 440 remaining   [-] 439 remaining   [\] 438 remaining   [|] 437 remaining   [/] 436 remaining   [-] 435 remaining   [\] 434 remaining   [|] 433 remaining   [/] 432 remaining   [-] 431 remaining   [\] 430 remaining   [|] 429 remaining   [/] 428 remaining   [-] 427 remaining   [\] 426 remaining   [|] 425 remaining   [/] 424 remaining   [-] 423 remaining   [\] 422 remaining   [|] 421 remaining   [/] 420 remaining   [-] 419 remaining   [\] 418 remaining   [|] 417 remaining   [/] 416 remaining   [-] 415 remaining   [\] 414 remaining   [|] 413 remaining   [/] 412 remaining   [-] 411 remaining   [\] 410 remaining   [|] 409 remaining   [/] 408 remaining   [-] 407 remaining   [\] 406 remaining   [|] 405 remaining   [/] 404 remaining   [-] 403 remaining   [\] 402 remaining   [|] 401 remaining   [/] 400 remaining   [-] 399 remaining   [\] 398 remaining   [|] 397 remaining   [/] 396 remaining   [-] 395 remaining   [\] 394 remaining   [|] 393 remaining   [/] 392 remaining   [-] 391 remaining   [\] 390 remaining   [|] 389 remaining   [/] 388 remaining   [-] 387 remaining   [\] 386 remaining   [|] 385 remaining   [/] 384 remaining   [-] 383 remaining   [\] 382 remaining   [|] 381 remaining   [/] 380 remaining   [-] 379 remaining   [\] 378 remaining   [|] 377 remaining   [/] 376 remaining   [-] 375 remaining   [\] 374 remaining   [|] 373 remaining   [/] 372 remaining   [-] 371 remaining   [\] 370 remaining   [|] 369 remaining   [/] 368 remaining   [-] 367 remaining   [\] 366 remaining   [|] 365 remaining   [/] 364 remaining   [-] 363 remaining   [\] 362 remaining   [|] 361 remaining   [/] 360 remaining   [-] 359 remaining   [\] 358 remaining   [|] 357 remaining   [/] 356 remaining   [-] 355 remaining   [\] 354 remaining   [|] 353 remaining   [/] 352 remaining   [-] 351 remaining   [\] 350 remaining   [|] 349 remaining   [/] 348 remaining   [-] 347 remaining   [\] 346 remaining   [|] 345 remaining   [/] 344 remaining   [-] 343 remaining   [\] 342 remaining   [|] 341 remaining   [/] 340 remaining   [-] 339 remaining   [\] 338 remaining   [|] 337 remaining   [/] 336 remaining   [-] 335 remaining   [\] 334 remaining   [|] 333 remaining   [/] 332 remaining   [-] 331 remaining   [\] 330 remaining   [|] 329 remaining   [/] 328 remaining   [-] 327 remaining   [\] 326 remaining   [|] 325 remaining   [/] 324 remaining   [-] 323 remaining   [\] 322 remaining   [|] 321 remaining   [/] 320 remaining   [-] 319 remaining   [\] 318 remaining   [|] 317 remaining   [/] 316 remaining   [-] 315 remaining   [\] 314 remaining   [|] 313 remaining   [/] 312 remaining   [-] 311 remaining   [\] 310 remaining   [|] 309 remaining   [/] 308 remaining   [-] 307 remaining   [\] 306 remaining   [|] 305 remaining   [/] 304 remaining   [-] 303 remaining   [\] 302 remaining   [|] 301 remaining   [/] 300 remaining   [-] 299 remaining   [\] 298 remaining   [|] 297 remaining   [/] 296 remaining   [-] 295 remaining   [\] 294 remaining   [|] 293 remaining   [/] 292 remaining   [-] 291 remaining   [\] 290 remaining   [|] 289 remaining   [/] 288 remaining   [-] 287 remaining   [\] 286 remaining   [|] 285 remaining   [/] 284 remaining   [-] 283 remaining   [\] 282 remaining   [|] 281 remaining   [/] 280 remaining   [-] 279 remaining   [\] 278 remaining   [|] 277 remaining   [/] 276 remaining   [-] 275 remaining   [\] 274 remaining   [|] 273 remaining   [/] 272 remaining   [-] 271 remaining   [\] 270 remaining   [|] 269 remaining   [/] 268 remaining   [-] 267 remaining   [\] 266 remaining   [|] 265 remaining   [/] 264 remaining   [-] 263 remaining   [\] 262 remaining   [|] 261 remaining   [/] 260 remaining   [-] 259 remaining   [\] 258 remaining   [|] 257 remaining   [/] 256 remaining   [-] 255 remaining   [\] 254 remaining   [|] 253 remaining   [/] 252 remaining   [-] 251 remaining   [\] 250 remaining   [|] 249 remaining   [/] 248 remaining   [-] 247 remaining   [\] 246 remaining   [|] 245 remaining   [/] 244 remaining   [-] 243 remaining   [\] 242 remaining   [|] 241 remaining   [/] 240 remaining   [-] 239 remaining   [\] 238 remaining   [|] 237 remaining   [/] 236 remaining   [-] 235 remaining   [\] 234 remaining   [|] 233 remaining   [/] 232 remaining   [-] 231 remaining   [\] 230 remaining   [|] 229 remaining   [/] 228 remaining   [-] 227 remaining   [\] 226 remaining   [|] 225 remaining   [/] 224 remaining   [-] 223 remaining   [\] 222 remaining   [|] 221 remaining   [/] 220 remaining   [-] 219 remaining   [\] 218 remaining   [|] 217 remaining   [/] 216 remaining   [-] 215 remaining   [\] 214 remaining   [|] 213 remaining   [/] 212 remaining   [-] 211 remaining   [\] 210 remaining   [|] 209 remaining   [/] 208 remaining   [-] 207 remaining   [\] 206 remaining   [|] 205 remaining   [/] 204 remaining   [-] 203 remaining   [\] 202 remaining   [|] 201 remaining   [/] 200 remaining   [-] 199 remaining   [\] 198 remaining   [|] 197 remaining   [/] 196 remaining   [-] 195 remaining   [\] 194 remaining   [|] 193 remaining   [/] 192 remaining   [-] 191 remaining   [\] 190 remaining   [|] 189 remaining   [/] 188 remaining   [-] 187 remaining   [\] 186 remaining   [|] 185 remaining   [/] 184 remaining   [-] 183 remaining   [\] 182 remaining   [|] 181 remaining   [/] 180 remaining   [-] 179 remaining   [\] 178 remaining   [|] 177 remaining   [/] 176 remaining   [-] 175 remaining   [\] 174 remaining   [|] 173 remaining   [/] 172 remaining   [-] 171 remaining   [\] 170 remaining   [|] 169 remaining   [/] 168 remaining   [-] 167 remaining   [\] 166 remaining   [|] 165 remaining   [/] 164 remaining   [-] 163 remaining   [\] 162 remaining   [|] 161 remaining   [/] 160 remaining   [-] 159 remaining   [\] 158 remaining   [|] 157 remaining   [/] 156 remaining   [-] 155 remaining   [\] 154 remaining   [|] 153 remaining   [/] 152 remaining   [-] 151 remaining   [\] 150 remaining   [|] 149 remaining   [/] 148 remaining   [-] 147 remaining   [\] 146 remaining   [|] 145 remaining   [/] 144 remaining   [-] 143 remaining   [\] 142 remaining   [|] 141 remaining   [/] 140 remaining   [-] 139 remaining   [\] 138 remaining   [|] 137 remaining   [/] 136 remaining   [-] 135 remaining   [\] 134 remaining   [|] 133 remaining   [/] 132 remaining   [-] 131 remaining   [\] 130 remaining   [|] 129 remaining   [/] 128 remaining   [-] 127 remaining   [\] 126 remaining   [|] 125 remaining   [/] 124 remaining   [-] 123 remaining   [\] 122 remaining   [|] 121 remaining   [/] 120 remaining   [-] 119 remaining   [\] 118 remaining   [|] 117 remaining   [/] 116 remaining   [-] 115 remaining   [\] 114 remaining   [|] 113 remaining   [/] 112 remaining   [-] 111 remaining   [\] 110 remaining   [|] 109 remaining   [/] 108 remaining   [-] 107 remaining   [\] 106 remaining   [|] 105 remaining   [/] 104 remaining   [-] 103 remaining   [\] 102 remaining   [|] 101 remaining   [/] 100 remaining   [-] 99 remaining   [\] 98 remaining   [|] 97 remaining   [/] 96 remaining   [-] 95 remaining   [\] 94 remaining   [|] 93 remaining   [/] 92 remaining   [-] 91 remaining   [\] 90 remaining   [|] 89 remaining   [/] 88 remaining   [-] 87 remaining   [\] 86 remaining   [|] 85 remaining   [/] 84 remaining   [-] 83 remaining   [\] 82 remaining   [|] 81 remaining   [/] 80 remaining   [-] 79 remaining   [\] 78 remaining   [|] 77 remaining   [/] 76 remaining   [-] 75 remaining   [\] 74 remaining   [|] 73 remaining   [/] 72 remaining   [-] 71 remaining   [\] 70 remaining   [|] 69 remaining   [/] 68 remaining   [-] 67 remaining   [\] 66 remaining   [|] 65 remaining   [/] 64 remaining   [-] 63 remaining   [\] 62 remaining   [|] 61 remaining   [/] 60 remaining   [-] 59 remaining   [\] 58 remaining   [|] 57 remaining   [/] 56 remaining   [-] 55 remaining   [\] 54 remaining   [|] 53 remaining   [/] 52 remaining   [-] 51 remaining   [\] 50 remaining   [|] 49 remaining   [/] 48 remaining   [-] 47 remaining   [\] 46 remaining   [|] 45 remaining   [/] 44 remaining   [-] 43 remaining   [\] 42 remaining   [|] 41 remaining   [/] 40 remaining   [-] 39 remaining   [\] 38 remaining   [|] 37 remaining   [/] 36 remaining   [-] 35 remaining   [\] 34 remaining   [|] 33 remaining   [/] 32 remaining   [-] 31 remaining   [\] 30 remaining   [|] 29 remaining   [/] 28 remaining   [-] 27 remaining   [\] 26 remaining   [|] 25 remaining   [/] 24 remaining   [-] 23 remaining   [\] 22 remaining   [|] 21 remaining   [/] 20 remaining   [-] 19 remaining   [\] 18 remaining   [|] 17 remaining   [/] 16 remaining   [-] 15 remaining   [\] 14 remaining   [|] 13 remaining   [/] 12 remaining   [-] 11 remaining   [\] 10 remaining   [|] 9 remaining   [/] 8 remaining   [-] 7 remaining   [\] 6 remaining   [|] 5 remaining   [/] 4 remaining   [-] 3 remaining   [\] 2 remaining   [|] 1 remaining                                 ...polyscripter pass done
-...wrote 1753 .txt files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/help/Docfiles, /home/lukasz/work/HOL/worktrees/isabelle-tactics/help/generated-alias-docs
-...wrote 1753 .html files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/help/Docfiles/HTML
-Generating chapter-stems.mk in Description, Tutorial, Logic...
-Scanned 28 directories
-Scanned 23 directories
-Scanned 21 directories
-Building Help DB
-Reading signatures in directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
-and writing help database in file /home/lukasz/work/HOL/worktrees/isabelle-tactics/help/HOL.Help
-docdirs = help/Docfiles, help/generated-alias-docs
-
-Processed 49137 entries in total.
-Building database...
-Writing database to file /home/lukasz/work/HOL/worktrees/isabelle-tactics/help/HOL.Help
-
-Writing ASCII signature index in file index.txt
-
-Writing Latex signature index in file index.tex
-
-Creating HTML versions of signature files
-Directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/Manual/book/htmlsigs exists
-
-Writing HTML signature index in file /home/lukasz/work/HOL/worktrees/isabelle-tactics/Manual/book/htmlsigs/idIndex.html
-
-Writing HTML theory signature index in file /home/lukasz/work/HOL/worktrees/isabelle-tactics/Manual/book/htmlsigs/TheoryIndex.html
-
-Writing lander fragment to /home/lukasz/work/HOL/worktrees/isabelle-tactics/help/HOL.LanderFragment.html
-*** If you had a copy of the dot tool installed, I might try
-*** to build a theory graph at this point
-
-Hol built successfully.
