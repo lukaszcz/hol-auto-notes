@@ -585,6 +585,88 @@ revision `406b4efd67e1`; the resulting public contracts are frozen in
   shortfall set are selftest assertions, and generated `src/auto/PARITY.md`
   is the committed comparison record.  A family claims parity only with no
   `under-iteration` entries.
+- **D77:** *(2026-11-19, cleanups; redesigned 2026-11-22)* **The
+  `[iff_bottom_up]`/`[simp_bottom_up]` declarations are part of the
+  simpset.**  The first delivery (fallback A: the simplifier hands reducers
+  the traversal's context) edited src/simp, src/basicProof and other
+  trees on this branch; the owner rejected that (src/simp changes belong
+  on `simplifier` only), and every file outside src/auto now matches
+  `simplifier` except the approved list (takeWhile, markerLib, sequences,
+  quote filter, docs).  Redesign, src/auto only:
+  the declarations are one srw_ss fragment (`clasimp-bottom-up`, a
+  dproc closing over the declared rewrites).  A change replaces it --
+  `diminish_srw_ss` when the srw state holds it, then `augment_srw_ss` --
+  so no deletion event enters the history (`-*` did, and
+  `filter_rewrites` replayed it per transported rule: M5 +10 s).  Load
+  installs it once per theory through a `thy_finaliser`
+  (`thmTable.register_finalised`); clasimp values are memoised on the srw
+  history (`bounded_memo 4`).
+  Committed b9490cb7af (with merge f1ff30b890 of `simplifier`).
+  Timing vs the old HEAD d3ffc84400: M2 faster in every pair (-0.3 to
+  -0.5 s), M4/M5 parity, M1 +0.04 s.  M3 +0.3 to +1.1 s under default GC
+  (+0.45 % with a pinned heap): equal allocation and live heap, and the
+  branch's clasimpLib on the old src/simp is at base, so the gap is the
+  src/simp revert, not G0; owner (2026-11-22) accepted ignoring it as hard
+  to fix (it would need the context threading ported into the new
+  engine).  Evidence: `evidence/cleanups/g0b/` (`m3diag/`).
+  Per-declaration cost removed (owner, 2026-11-22, accepting the reducer
+  order change): a new declaration cost ~35 ms of clasimp core derivation
+  (aesop ~20 ms).  clasimp and aesop now derive from srw_ss without the
+  fragment (`simpExtLib.lift_simpset_without`, simplifier 857942043c,
+  merged b13d48c969), memoised on that history, and add the fragment's
+  lift as a layer of its own on top (`clasimpLib.layered_srw_derivation`),
+  so the bottom-up reducer now comes after the clasimp/aesop additions.
+  Probe (`evidence/cleanups/g0b/layer/buprobe.sml`, 40 cycles x3):
+  clasimp_ss after a declaration 30-46 ms -> <0.05 ms, aesop_ss 18-22 ms
+  -> <1 ms, auto steady state equal.  Timing vs b13d48c969 (alternating
+  pairs, `g0b/layer/raw_M*.txt`): M2 +0.03 s mean (median faster), M3
+  -0.17 s, M5 -1.55 s, M4 noise (9/20 slower, medians 1.795/1.81 s); M1
+  not rerun, src/simp unchanged.  New aesop selftest: a [simp_bottom_up]
+  declaration reaches aesop_ss and its retraction leaves it.
+  Committed 7856bd38cf; upto-auto and -F -t green.
+- **D78:** *(2026-11-19, cleanups)* **`[arith]` facts become part of the
+  simpset**: `clasimp_ss_of ctxt` and `aesop_ss_of ctxt` are derived from
+  `(srw_ss, [arith] table)` of the context.
+  G1 delivered, d060b3c506..6eb12c1e71 (b39a4d7d28..dd954eb2dd,
+  22b00a8ab8..0e05f1b492, 0a69b34265, 35a48bafca, 6eb12c1e71); -F -t
+  and upto-auto gate green at 6eb12c1e71.  Deviation: the first per-
+  (srw_ss, facts) derivation measured an M2 slowdown, so clasimp derives
+  a fact-independent core once per srw_ss plus a facts layer, memoised
+  with `memoUtil.bounded_memo 4` (`branch_decisions_2026-11-19.md`,
+  `branch_decisions_2026-11-20_m2.md`); timing: M2/M3/M5 no slowdown
+  (`evidence/cleanups/final_timing.md`).
+- **D79:** *(2026-11-19, cleanups)* **Add `SplitData.named_rules_of` and
+  `splitLib.named_split_thms_of`** in `src/simp`, so aesop reads `[split]`
+  rules from the context.  Approved edit outside src/auto.
+  G2 delivered, e89240ca84, d1fbb65b4d, 87147a7e1a; -F -t and upto-auto
+  gate green at 6eb12c1e71 (87147a7e1a touches only aesop's selftest,
+  green); timing: M1–M5 no slowdown (`evidence/cleanups/final_timing.md`).
+  2026-11-22: with src/simp back to `simplifier`, the extension engine's
+  splitter reads its context's `[split]` rules and resolves split and
+  case names (TypeBase) in the tactic's context: `simplifier`
+  cf44e80026, f83db49fc6, new engine only; devcompare: no old-engine
+  behaviour change, B/A 0.9986.
+- **D80:** *(2026-11-19, cleanups)* **Claset deltas look the theorem up at
+  decode/record time**, giving one delta type.
+  C2 delivered, 49597f0f44, d7ac35649a; -F -t and upto-auto gate green
+  at 6eb12c1e71; timing: M1–M5 no slowdown (`final_timing.md`).
+- **D81:** *(2026-11-19, cleanups)* **blastSearch gets context-only entry
+  points under the plain names.**
+  C4 delivered, 9e33c082cc, 0077f19285; -F -t and upto-auto gate green
+  at 6eb12c1e71; timing: M1–M5 no slowdown (`final_timing.md`).
+- **D82:** *(2026-11-19, cleanups)* **Shared `rules/traceUtil` with an
+  abstract tracer and level** (`traceUtil.create {group, max, emit}`).
+  C1 delivered, 539a87b0a2..78a0c60d6a; -F -t and upto-auto gate green
+  at 6eb12c1e71; trace names and output unchanged; timing: M1–M5 no
+  slowdown (`final_timing.md`).
+- **D83:** *(2026-11-19, cleanups)* **A refused Match step was to be reported
+  as data.**  Refusal-as-data would reach `aesopTree`, so fallback B is
+  taken: `rule_step`/`rule_step_budgeted` take the caller's trace level.
+  Evidence:
+  `.agent-files/evidence/cleanups/branch_decisions_2026-11-19.md`.
+  C3 delivered (fallback B), 06d8948f58, eb87a0b06f; aesop's refused
+  Match rules traced again at aesop.trace; -F -t and upto-auto gate green
+  at 6eb12c1e71; timing: M1–M5 no slowdown (`final_timing.md`).
 
 Overarching (owner clarification): judge every design by resulting tactic
 strength, not by resemblance to Isabelle's user syntax.

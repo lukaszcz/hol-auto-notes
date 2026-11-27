@@ -1,0 +1,169 @@
+<<HOL message: Created theory "clasetHookSelftest">>
+Saved theorem _______ "datatype_claset_hook_before_demand"
+Saved theorem _______ "claset_hook_before_demand_11"
+Saved theorem _______ "claset_hook_before_demand_distinct"
+Saved theorem _______ "claset_hook_before_demand_nchotomy"
+Saved theorem _______ "claset_hook_before_demand_Axiom"
+Saved theorem _______ "claset_hook_before_demand_induction"
+Saved theorem _______ "claset_hook_before_demand_case_cong"
+Saved theorem _______ "claset_hook_before_demand_case_eq"
+<<HOL message: Defined type: "claset_hook_before_demand">>
+seed classification requires fully qualified persistent rule names ...       OK
+every seed theorem is a claset rule or permitted schema ...                  OK
+seed claset contains the HOL.thy rules in canonical order ...                OK
+seed claset initialisation stays within its load-time budget ...             OK
+NORELSE is associative ...                                                   OK
+NAPPEND is associative ...                                                   OK
+NORELSE does not backtrack after later failure ...                           OK
+NAPPEND backtracks after later failure ...                                   OK
+NORELSE leaves a diverging second branch unforced ...                        OK
+NTHEN composed validations satisfy Tactical.VALID ...                        OK
+NREPEAT keeps only the first result at every iteration ...                   OK
+clasetNet match retrieves every brute-force random match ...                 OK
+clasetNet unify retrieves every brute-force random unifier ...               OK
+clasetNet retrieves an abstraction key and follows Cmb rators ...            OK
+clasetNet unification harvests abstraction and Cmb subnets ...               OK
+clasetNet offers an abstraction key to an eta-contracted query ...           OK
+clasetNet keeps non-pattern free variables rigid ...                         OK
+clasetNet vfilter deletes values from every subnet ...                       OK
+canonical_rule binds a rule's free parameters ...                            OK
+a free parameter matches a goal that names it otherwise ...                  OK
+canonical_rule curries top-level conjunction premises ...                    OK
+canonical_rule recursively curries nested conjunctions ...                   OK
+canonical_rule leaves premise-internal binders intact ...                    OK
+canonical_rule keeps a conclusion's binders ...                              OK
+atomise_conclusion takes a conclusion's binders as the rule's own ...        OK
+an atomised conclusion matches an atomic goal ...                            OK
+atomise_conclusion leaves the premises alone ...                             OK
+rule preprocessing freshens outer binders away from hypotheses ...           OK
+repeated canonicalization avoids kernel rebuilding for each kind ...         OK
+canonical_form records outer quantified variables as patvars ...             OK
+elimination canonicalization preserves a conjunctive major premise ...       OK
+elimination canonicalization still curries conjunctive side premises ...     OK
+rule_index rejects premise-free elimination rules ...                        OK
+forward rules index their last immediate premise ...                         OK
+forward canonicalization curries every non-major premise ...                 OK
+decls use decreasing indices and remove by declaration name ...              OK
+merge_decls replays Bires merge order by kind-class and reverse index ...    <<HOL warning: clasetRules.extend_decl: Rule already declared as a different safe introduction rule>>
+<<HOL warning: clasetRules.extend_decl: Rule already declared as a different safe introduction rule>>
+OK
+dest_decls appends Forward and Norm after classical rule groups ...          OK
+candidate_order prefers fewer subgoals, then recent declarations ...         OK
+claset delta codec emits and round-trips version-one deltas ...              OK
+claset delta codec emits and round-trips version-two deltas ...              OK
+claset ADD deltas load their theorem by name and check liveness ...          OK
+Forward and Norm ext_info retain only their canonical core forms ...         OK
+injD analogue is locally proved ...                                          OK
+dest declarations make and classically repair the injD analogue ...          OK
+swap and duplication rules agree with hand proofs for seed intros ...        OK
+swap declines negation-headed conclusions ...                                OK
+swap retains the classical form of negation introduction ...                 OK
+swap declines variable-headed conclusions ...                                OK
+DUP_ELIM_RULE retains the major premise in every side premise ...            OK
+REV_DUP_ELIM_RULE has the exact conjunction-elim output ...                  OK
+REV_DUP_ELIM_RULE has the exact disjunction-elim output ...                  OK
+REV_DUP_ELIM_RULE has the exact exists-elim output ...                       OK
+reverse elim duplication avoids capturing the major premise ...              OK
+reverse elim duplication stops above a premise's inner quantifier ...        OK
+reverse and ordinary elim duplication order hypotheses differently ...       OK
+reverse elim duplication handles no-op and failure edges ...                 OK
+the classical form leaves a parameterised minor premise alone ...            OK
+ext_info rejects premise-free eliminations and classifies safe rules ...     OK
+duplicate and cross-kind declarations warn as appropriate ...                <<HOL warning: clasetRules.extend_decl: Ignoring duplicate safe introduction rule>>
+<<HOL warning: clasetRules.extend_decl: Rule already declared as a different safe introduction rule>>
+OK
+rules_of preserves a conjunctive elimination major premise ...               OK
+clasetLib routes safe zero- and positive-subgoal rules ...                   OK
+clasetLib orders six matching rules by subgoals then recency ...             OK
+clasetLib routes swapped intros to elimination lookup ...                    OK
+Forward and Norm declarations leave all classical netpairs unchanged ...     <<HOL warning: clasetRules.extend_decl: Rule already declared as a different safe forward rule>>
+OK
+aesop index retrieves every indexed rule kind from its designated side ...   OK
+aesop index treats query metavariables as unification wildcards ...          OK
+aesop unsafe candidates use percent, weight, and recency order ...           OK
+aesop safe candidates retain their phase order ...                           OK
+claset norm declarations agree with filtering rules_of ...                   OK
+measured candidate FVL preserves a free variable beside its shadow ...       OK
+clasetLib match introduction candidates agree with brute filtering ...       OK
+clasetLib match elimination candidates agree with brute filtering ...        OK
+clasetLib unify introduction candidates agree with brute filtering ...       OK
+clasetLib unify elimination candidates agree with brute filtering ...        OK
+clasetLib add, remove, and merge preserve canonical rule order ...           <<HOL warning: clasetRules.extend_decl: Ignoring duplicate safe introduction rule>>
+<<HOL warning: clasetRules.extend_decl: Ignoring duplicate safe introduction rule>>
+OK
+aesop index follows add, remove, and merge maintenance ...                   OK
+clasetLib removes tagged rules from every netpair ...                        <<HOL warning: clasetRules.extend_decl: Rule already declared as a different safe introduction rule>>
+<<HOL warning: clasetRules.extend_decl: Rule already declared as a different safe elimination rule>>
+OK
+clasetLib wrappers update by name and preserve choice semantics ...          OK
+clasetLib config uses VAR_EQ_TAC and Isabelle term sizes ...                 OK
+normalise_rule_name "thm" ...                                                OK
+normalise_rule_name "bool.T" ...                                             OK
+normalise_rule_name "bool$T" ...                                             OK
+normalise_rule_name "a$b$c" ...                                              OK
+normalise_rule_name "a.b.c" ...                                              OK
+claset replays temporary updates in order at first demand ...                Saved theorem _______ "claset_state_pending"
+OK
+claset attributes register and update the global state ...                   Saved theorem _______ "claset_state_sintro_intro"
+Saved theorem _______ "claset_state_sintro_sintro"
+Saved theorem _______ "claset_state_sintro_elim"
+Saved theorem _______ "claset_state_sintro_selim"
+Saved theorem _______ "claset_state_sintro_dest"
+Saved theorem _______ "claset_state_sintro_sdest"
+Saved theorem _______ "claset_state_sintro_forward"
+Saved theorem _______ "claset_state_sintro_sforward"
+Saved theorem _______ "claset_state_sintro_norm"
+OK
+claset local attributes and temporary additions are not persisted ...        Proved triviality ___ "claset_state_intro"
+<<HOL warning: clasetRules.extend_decl: Rule already declared as a different safe introduction rule>>
+<<HOL warning: clasetRules.extend_decl: Rule already declared as a different safe elimination rule>>
+OK
+claset persistent API updates state correctly ...                            Saved theorem _______ "claset_state_export"
+<<HOL warning: clasetRules.extend_decl: Rule already declared as a different unsafe elimination rule>>
+OK
+claset unsafe attributes reject invalid priorities cleanly ...               OK
+claset safe attributes reject priorities ...                                 OK
+new claset attributes accept percentages and integer penalties ...           <<HOL warning: clasetRules.extend_decl: Rule already declared as a different unsafe introduction rule>>
+<<HOL warning: clasetRules.extend_decl: Rule already declared as a different unsafe introduction rule>>
+<<HOL warning: clasetRules.extend_decl: Rule already declared as a different unsafe introduction rule>>
+<<HOL warning: clasetRules.extend_decl: Rule already declared as a different unsafe introduction rule>>
+OK
+new claset attributes reject malformed arguments cleanly ...                 OK
+moved iff derivation agrees with legacy TypeBase injectivity dests ...       OK
+claset catches up TypeBase facts before its first demand ...                 OK
+TypeBase injectivity contributes named safe intro and dest rules ...         OK
+claset TypeBase contributions silently deduplicate reprocessing ...          OK
+persistent theory clasets exclude ambient same-name rules ...                OK
+claset TypeBase contributions keep cross-kind specifications ...             <<HOL warning: clasetRules.extend_decl: Rule already declared as a different safe introduction rule>>
+OK
+replacing a TypeBase contribution removes its stale rules ...                OK
+replacing a TypeBase provider preserves an ambient duplicate ...             OK
+replacing a TypeBase entry reconciles its derived claset rules ...           OK
+claset markers round-trip and add their temporary rules ...                  OK
+simpset markers round-trip without becoming claset rules ...                 OK
+aesop markers round-trip through the classical pass-through ...              OK
+/home/lukasz/dev/HOL/worktrees/isabelle-tactics/src/auto/rules/selftest.sml:2933: warning: A function value is being discarded. Found near INSERT_FACTS_TAC [marked]
+markers for other engines are refused as invocation facts ...                OK
+simp argument classifier preserves every bucket's input order ...            OK
+generic simp-marker recognition excludes every claset marker ...             OK
+Del removes a rule from the invocation claset only ...                       OK
+claset markers receive contiguous lowest-unused names ...                    OK
+claset marker allocation fills a name gap without dropping rules ...         OK
+a rejected duplicate marker does not consume its name ...                    <<HOL warning: clasetRules.extend_decl: Ignoring duplicate safe introduction rule>>
+OK
+deleting a marker makes its lowest name reusable ...                         OK
+claset marker processing passes other markers and plain theorems through ... OK
+claset marker processing preserves mixed leftovers in input order ...        OK
+inert generic simp markers do not change invocation facts ...                OK
+content-bearing simp wrappers become invocation facts ...                    OK
+inserted facts reach the assumptions in the order supplied ...               OK
+a fact is inserted at the types the goal determines for it ...               OK
+a fact the goal's type variables cover is inserted as written ...            OK
+a fact is inserted at a type the goal mentions elsewhere too ...             OK
+a fact tied to the goal by a shared variable keeps its types ...             OK
+a supplied implication is a rule for the invocation too ...                  OK
+a supplied implication is not assumed as well ...                            OK
+a supplied fact that is not an implication declares nothing ...              OK
+a supplied fact that is not an implication is still assumed ...              OK
+the search-work meter reports each run and keeps the enclosing one ...       OK
+the search-work meter restores the enclosing run after an exception ...      OK

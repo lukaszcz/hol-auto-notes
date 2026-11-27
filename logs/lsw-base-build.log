@@ -1,0 +1,1585 @@
+*** Reduced build sequence (tools/sequences/upto-auto); skipping help-doc build.
+Cleaning out /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+/home/lukasz/work/HOL/worktrees/lsw-base/sigobj cleaned
+[1mBuilding directory tools/check-builds [22 Nov, 11:10:58]
+[0mStarting work on checkbuilds
+checkbuilds                                                 (2s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory tools/Holmake/tests/recursiveclean [22 Nov, 11:11:00]
+[0mStarting work on recursiveclean-selftest.log
+recursiveclean-selftest.log                                 (0s)             OK
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/tools/Holmake/tests/recursiveclean built successfully.
+[1mBuilding directory tools/Holmake/tests/dashn_works [22 Nov, 11:11:00]
+[0mSelf-test directory /home/lukasz/work/HOL/worktrees/lsw-base/tools/Holmake/tests/dashn_works built successfully.
+[1mBuilding directory tools/set_mtime [22 Nov, 11:11:00]
+[0mStarting work on set_mtime.exe
+set_mtime.exe                                               (0s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory tools/mlyacc/mlyacclib [22 Nov, 11:11:01]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/portableML/poly [22 Nov, 11:11:01]
+[0mStarting work on SHA1_ML
+SHA1_ML                                                     (0s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/portableML [22 Nov, 11:11:01]
+[0mStarting work on HOLsexp.grm-sig
+Starting work on HOLsexp.lex
+HOLsexp.grm-sig                                             (0s)             OK
+Starting work on HOLsexp.grm-sig
+HOLsexp.lex                                                 (0s)             OK
+HOLsexp.grm-sig                                             (0s)             OK
+Starting work on portable-selftest.log
+portable-selftest.log                                       (0s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory tools/quote-filter [22 Nov, 11:11:03]
+[0mStarting work on quote-filter
+Starting work on selftest
+selftest                                                    (3s)             OK
+Starting work on quotefix-selftest.log
+quotefix-selftest.log                                       (0s)             OK
+quote-filter                                                (2s)             OK
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/tools/quote-filter built successfully.
+[1mBuilding directory src/portableML/monads [22 Nov, 11:11:07]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/portableML/rawtheory [22 Nov, 11:11:07]
+[0mStarting work on theorytool
+Starting work on dat-printer
+dat-printer                                                 (3s)             OK
+theorytool                                                  (3s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/portableML/json [22 Nov, 11:11:10]
+[0mStarting work on json-selftest.log
+json-selftest.log                                           (0s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/portableML/poly/concurrent [22 Nov, 11:11:10]
+[0mStarting work on parlist-selftest.log
+parlist-selftest.log                                        (0s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/portableML/testsrc [22 Nov, 11:11:13]
+[0mScanned 4 directories
+Starting work on h4pedant
+h4pedant                                    tools/h4pedant  (3s)             OK
+Finished tools/h4pedant                                                 (3.296s)
+Starting work on all
+all                                 src/portableML/testsrc  (2s)             OK
+Finished src/portableML/testsrc                                         (3.102s)
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/src/portableML/testsrc built successfully.
+[1mBuilding directory src/prekernel [22 Nov, 11:11:19]
+[0mStarting work on prekernel-selftest.log
+prekernel-selftest.log                                      (0s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/0 [22 Nov, 11:11:20]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/thm [22 Nov, 11:11:20]
+[0mStarting work on Thm-sig
+Starting work on Thm
+Thm-sig                                                     (0s)             OK
+Thm                                                         (0s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/tracing [22 Nov, 11:11:20]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/tracing/no [22 Nov, 11:11:20]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/postkernel [22 Nov, 11:11:20]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/postkernel/prooftrace [22 Nov, 11:11:20]
+[0mStarting work on pft-regression.log
+Starting work on merge-selftest.log
+merge-selftest.log                                          (1s)             OK
+pft-regression.log                                          (1s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/parse [22 Nov, 11:11:23]
+[0mStarting work on base_lexer
+base_lexer                                                  (0s)             OK
+Starting work on parse-selftest.log
+parse-selftest.log                                          (4s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory tools/Holmake/tests/badincludes [22 Nov, 11:11:29]
+[0mStarting work on badincludes-selftest.log
+badincludes-selftest.log                                    (4s)             OK
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/tools/Holmake/tests/badincludes built successfully.
+[1mBuilding directory src/opentheory [22 Nov, 11:11:34]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/bool [22 Nov, 11:11:34]
+[0mBuilding 1 theory file
+Starting work on boolTheory
+boolTheory                                                  (5s)   [1/1]     OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/1 [22 Nov, 11:11:40]
+[0mStarting work on selftest.log
+selftest.log                                                (7s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/proofman [22 Nov, 11:11:48]
+[0mStarting work on /home/lukasz/work/HOL/worktrees/lsw-base/bin/hol.state0
+Starting work on /home/lukasz/work/HOL/worktrees/lsw-base/bin/hol.state.min
+hol.state.min                                          bin  (2s)             OK
+hol.state0                                             bin  (8s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/proofman/tests [22 Nov, 11:11:56]
+[0mScanned 2 directories
+Building 3 theory files
+Starting work on cmp.exe
+Starting work on gh179aTheory
+Starting work on gh725Theory
+Starting work on minstate-selftest.log
+cmp.exe                                          tools/cmp  (0s)             OK
+Finished tools/cmp                                                      (0.149s)
+gh179aTheory                            src/proofman/tests  (0s)   [1/3]     OK
+gh725Theory                             src/proofman/tests  (0s)   [2/3]     OK
+Starting work on gh179bTheory
+Starting work on gh725
+gh725                                   src/proofman/tests  (0s)             OK
+Starting work on proofman-selftest.log
+minstate-selftest.log                   src/proofman/tests  (0s)             OK
+gh179bTheory                            src/proofman/tests  (0s)   [3/3]     OK
+proofman-selftest.log                   src/proofman/tests  (0s)             OK
+Finished src/proofman/tests [#theories: 3]                              (1.018s)
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/src/proofman/tests built successfully.
+[1mBuilding directory src/proofman/interactive_tests [22 Nov, 11:11:57]
+[0mStarting work on interactive-selftest.log
+interactive-selftest.log                                    (4s)             OK
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/src/proofman/interactive_tests built successfully.
+[1mBuilding directory tools/Holmake/tests/preexec [22 Nov, 11:12:02]
+[0mExecuting /home/lukasz/work/HOL/worktrees/lsw-base/tools/Holmake/tests/preexec/.hol_preexec:
+  HOLORIG=/home/lukasz/work/HOL/worktrees/lsw-base/tools/Holmake/tests/preexec /bin/rm -f sibling/sibling-tgt
+Executing /home/lukasz/work/HOL/worktrees/lsw-base/tools/Holmake/tests/preexec/sibling/.hol_preexec:
+  HOLORIG=/home/lukasz/work/HOL/worktrees/lsw-base/tools/Holmake/tests/preexec echo test > sibling-tgt
+Scanned 2 directories
+Starting work on test1
+test1                                                       (0s)             OK
+Starting work on test2
+test2                                                       (0s)             OK
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/tools/Holmake/tests/preexec built successfully.
+[1mBuilding directory tools/Holmake/tests/parallel_tests [22 Nov, 11:12:02]
+[0mScanned 112 directories
+Building 26 theory files
+Starting work on objroot-selftest.log
+Finished $(HOLDIR)/tools/Holmake/tests/testsupport                      (0.000s)
+Starting work on cachefetch-selftest.log
+Starting work on target_times-selftest.log
+Starting work on selftest.log
+cachefetch-selftest.log     $(HOLDIR)/.../tests/cachefetch  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/cachefetch                       (1.500s)
+Starting work on rebuild_cachekey-selftest.log
+selftest.log       $(HOLDIR)/tools/Holmake/tests/coproduct  (2s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/coproduct                        (3.162s)
+Starting work on selftest.log
+target_times-selftest.log $(HOLDIR)/.../tests/target_times  (4s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/target_times                     (4.969s)
+Starting work on dirlock-selftest.log
+objroot-selftest.log $(HOLDIR)/tools/Holmake/tests/objroot  (2s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/objroot                          (3.851s)
+Starting work on retry-oos-selftest.log
+dirlock-selftest.log $(HOLDIR)/tools/Holmake/tests/dirlock  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/dirlock                          (0.938s)
+Starting work on scan_order_staleness-selftest.log
+retry-oos-selftest.log       $(HOLDIR)/.../tests/retry_oos  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/retry_oos                        (0.364s)
+Starting work on local-parallelism-limit-selftest.log
+selftest.log      $(HOLDIR)/.../cachekey_transitive_parent  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/cachekey_transitive_parent       (1.174s)
+Starting work on h4pedant_config-selftest.log
+h4pedant_config-selftest.log $(HOLDIR)/.../h4pedant_config  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/h4pedant_config                  (0.261s)
+Starting work on projfile_synthetic-selftest.log
+projfile_synthetic-selftest.log     .../projfile_synthetic  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/projfile_synthetic               (0.449s)
+Starting work on dircolumn-selftest.log
+dircolumn-selftest.log       $(HOLDIR)/.../tests/dircolumn  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/dircolumn                        (0.357s)
+Starting work on dumpheap-selftest.log
+local-parallelism-limit-selftest.log ..._parallelism_limit  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/local_parallelism_limit          (0.354s)
+Starting work on missing_output.log
+dumpheap-selftest.log $(HOLDIR)/.../Holmake/tests/dumpheap  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/dumpheap                         (0.868s)
+Starting work on errorbudget-selftest.log
+missing_output.log      $(HOLDIR)/.../tests/missing_output  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/missing_output                   (0.136s)
+Starting work on hmclinevars-selftest.log
+errorbudget-selftest.log   $(HOLDIR)/.../tests/errorbudget  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/errorbudget                      (0.442s)
+Starting work on issue1903-selftest.log
+hmclinevars-selftest.log     $(HOLDIR)/.../tests/clinevars  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/clinevars                        (0.269s)
+Starting work on cachekey-selftest.log
+cachekey-selftest.log $(HOLDIR)/.../Holmake/tests/cachekey  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/cachekey                         (0.446s)
+Starting work on projfile_holmake_false-selftest.log
+rebuild_cachekey-selftest.log   .../tests/rebuild_cachekey  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/rebuild_cachekey                 (0.643s)
+Starting work on projfile_basic-selftest.log
+projfile_holmake_false-selftest.log ...jfile_holmake_false  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/projfile_holmake_false           (0.201s)
+Starting work on projfile_undeclared_parent-selftest.log
+projfile_basic-selftest.log   $(HOLDIR)/.../projfile_basic  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/projfile_basic                   (0.211s)
+Starting work on patrule_e2e-selftest.log
+projfile_undeclared_parent-selftest.log ...declared_parent  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/projfile_undeclared_parent       (0.248s)
+Starting work on heap-size-selftest.log
+patrule_e2e-selftest.log   $(HOLDIR)/.../tests/patrule_e2e  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/patrule_e2e                      (0.218s)
+Starting work on projfile_holpath_override-selftest.log
+projfile_holpath_override-selftest.log ...holpath_override  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/projfile_holpath_override        (0.199s)
+Starting work on phonytgtTheory
+phonytgtTheory     $(HOLDIR)/tools/Holmake/tests/phony_tgt  (0s)  [1/26]     OK
+Starting work on emptyscript-selftest.log
+issue1903-selftest.log       $(HOLDIR)/.../tests/issue1903  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/issue1903                        (0.500s)
+Starting work on projfile_cross_dir_deps-selftest.log
+emptyscript-selftest.log  $(HOLDIR)/.../tests/empty_script  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/empty_script                     (0.453s)
+Starting work on pollspin-selftest.log
+projfile_cross_dir_deps-selftest.log ...ile_cross_dir_deps  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/projfile_cross_dir_deps          (0.400s)
+Starting work on baseTheory
+heap-size-selftest.log       $(HOLDIR)/.../tests/heap-size  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/heap-size                        (0.323s)
+baseTheory  $(HOLDIR)/.../Holmake/tests/indepchildren/base  (0s)  [2/26]     OK
+Starting work on projfile_nested-selftest.log
+Starting work on goodlog
+goodlog         $(HOLDIR)/tools/Holmake/tests/time-logging  (0s)             OK
+Starting work on cheatspotting-selftest.log
+projfile_nested-selftest.log $(HOLDIR)/.../projfile_nested  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/projfile_nested                  (0.421s)
+Starting work on gh569_info.log
+gh569_info.log    $(HOLDIR)/tools/Holmake/tests/gh569_info  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/gh569_info                       (0.068s)
+Starting work on dir2Theory
+Finished $(HOLDIR)/tools/Holmake/tests/indepchildren/intermediate       (0.000s)
+cheatspotting-selftest.log     $(HOLDIR)/.../cheatspotting  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/cheatspotting                    (0.262s)
+Starting work on progresslines-selftest.log
+dir2Theory  $(HOLDIR)/.../Holmake/tests/indepchildren/dir2  (0s)  [3/26]     OK
+Starting work on projfile_name_clash-selftest.log
+progresslines-selftest.log     $(HOLDIR)/.../progresslines  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/progresslines                    (0.168s)
+Starting work on lastmaker_propagation-selftest.log
+projfile_name_clash-selftest.log   .../projfile_name_clash  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/projfile_name_clash              (0.161s)
+Starting work on longcmdlock-selftest.log
+lastmaker_propagation-selftest.log ...astmaker_propagation  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/lastmaker_propagation            (0.253s)
+Starting work on gh1353.log
+longcmdlock-selftest.log   $(HOLDIR)/.../tests/longcmdlock  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/longcmdlock                      (0.137s)
+Starting work on placeholder_regroup-selftest.log
+pollspin-selftest.log $(HOLDIR)/.../Holmake/tests/pollspin  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/pollspin                         (0.280s)
+Starting work on nullary_tgtTheory
+gh1353.log            $(HOLDIR)/tools/Holmake/tests/gh1353  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/gh1353                           (0.134s)
+Starting work on projfile_open_resolution-selftest.log
+nullary_tgtTheory  $(HOLDIR)/.../Holmake/tests/nullary_tgt  (0s)  [4/26]     OK
+Starting work on ultimateTheory
+Finished $(HOLDIR)/tools/Holmake/tests/indepchildren/dir2 [#theories: 1] (0.160s)
+placeholder_regroup-selftest.log   .../placeholder_regroup  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/placeholder_regroup              (0.336s)
+Starting work on holpathdb-selftest.log
+scan_order_staleness-selftest.log .../scan_order_staleness  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/scan_order_staleness             (1.059s)
+projfile_open_resolution-selftest.log ...e_open_resolution  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/projfile_open_resolution         (0.162s)
+Starting work on dirs-selftest.log
+Starting work on theorytarget-selftest.log
+ultimateTheory $(HOLDIR)/tools/Holmake/tests/indepchildren  (0s)  [5/26]     OK
+Starting work on depchain2-selftest.log
+dirs-selftest.log       $(HOLDIR)/tools/Holmake/tests/dirs  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/dirs                             (0.103s)
+Starting work on gh1993.log
+holpathdb-selftest.log                     $(proj2)/proj2A  (0s)             OK
+Finished $(proj2)/proj2A                                                (0.449s)
+depchain2-selftest.log    $(HOLDIR)/.../depchain_heap/dir2  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/depchain_heap/dir2               (0.130s)
+Starting work on dashC_works-selftest.log
+Starting work on json-strings.log
+theorytarget-selftest.log $(HOLDIR)/.../tests/theorytarget  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/theorytarget                     (0.239s)
+Starting work on gh604-selftest.log
+dashC_works-selftest.log   $(HOLDIR)/.../tests/dashC_works  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/dashC_works                      (0.108s)
+Starting work on projfile_module-selftest.log
+json-strings.log  $(HOLDIR)/.../Holmake/tests/json-strings  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/json-strings                     (0.190s)
+Starting work on gh1979-selftest.log
+gh1993.log            $(HOLDIR)/tools/Holmake/tests/gh1993  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/gh1993                           (0.174s)
+Starting work on fooTheory
+projfile_module-selftest.log $(HOLDIR)/.../projfile_module  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/projfile_module                  (0.163s)
+Starting work on buildheap-exe-linkfail.log
+Finished $(HOLDIR)/tools/Holmake/tests/brokenstrings                    (0.000s)
+gh604-selftest.log     $(HOLDIR)/tools/Holmake/tests/gh604  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/gh604                            (0.569s)
+Starting work on cache_reflink-selftest.log
+fooTheory          $(HOLDIR)/tools/Holmake/tests/altquote1  (0s)  [6/26]     OK
+Starting work on atmacro
+Finished $(HOLDIR)/tools/Holmake/tests/altquote1 [#theories: 1]         (0.117s)
+gh1979-selftest.log   $(HOLDIR)/tools/Holmake/tests/gh1979  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/gh1979                           (0.398s)
+buildheap-exe-linkfail.log      .../buildheap_exe_linkfail  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/buildheap_exe_linkfail           (0.150s)
+Starting work on atmacro1
+Starting work on atmacro2
+atmacro $(HOLDIR)/tools/Holmake/tests/commandmacros/subdir  (0s)             OK
+atmacro1       $(HOLDIR)/tools/Holmake/tests/commandmacros  (0s)             OK
+Starting work on test
+Starting work on test1
+atmacro2       $(HOLDIR)/tools/Holmake/tests/commandmacros  (0s)             OK
+Starting work on test2
+test    $(HOLDIR)/tools/Holmake/tests/commandmacros/subdir  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/commandmacros/subdir             (0.006s)
+Starting work on condifeq-selftest.log
+test1          $(HOLDIR)/tools/Holmake/tests/commandmacros  (0s)             OK
+test2          $(HOLDIR)/tools/Holmake/tests/commandmacros  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/commandmacros                    (0.012s)
+Starting work on marker
+Starting work on labels.tsv
+cache_reflink-selftest.log     $(HOLDIR)/.../cache_reflink  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/cache_reflink                    (0.106s)
+marker    $(HOLDIR)/.../tests/cross_dir_expansion/producer  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/cross_dir_expansion/producer     (0.001s)
+Starting work on out.txt
+Starting work on dashC_lastmaker-selftest.log
+labels.tsv     $(HOLDIR)/.../tests/cross_dir_rule/tutorial  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/cross_dir_rule/tutorial          (0.003s)
+out.txt   $(HOLDIR)/.../tests/cross_dir_expansion/consumer  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/cross_dir_expansion/consumer     (0.002s)
+Starting work on check.log
+Starting work on out.txt
+check.log  $(HOLDIR)/.../Holmake/tests/cross_dir_expansion  (0s)             OK
+out.txt     $(HOLDIR)/.../tests/cross_dir_rule/description  (0s)             OK
+Starting work on check.log
+Starting work on out.txt
+condifeq-selftest.log $(HOLDIR)/.../Holmake/tests/condifeq  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/condifeq                         (0.104s)
+Starting work on baseTheory
+check.log  $(HOLDIR)/.../Holmake/tests/cross_dir_expansion  (0s)             OK
+out.txt     $(HOLDIR)/.../tests/cross_dir_rule/description  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/cross_dir_rule/description       (0.003s)
+Starting work on check.log
+Starting work on thy1Theory
+check.log  $(HOLDIR)/.../Holmake/tests/cross_dir_expansion  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/cross_dir_expansion              (0.008s)
+Starting work on thy1Theory
+dashC_lastmaker-selftest.log $(HOLDIR)/.../dashC_lastmaker  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/dashC_lastmaker                  (0.137s)
+Starting work on depchainloop-selftest.log
+baseTheory $(HOLDIR)/.../Holmake/tests/depchain1/dir2/dir1  (0s)  [7/26]     OK
+Starting work on nextTheory
+Finished $(HOLDIR)/tools/Holmake/tests/depchain1/dir2/dir1 [#theories: 1] (0.117s)
+Finished $(HOLDIR)/tools/Holmake/tests/depchain1/dir2                   (0.000s)
+thy1Theory         $(HOLDIR)/tools/Holmake/tests/depchain2  (0s)  [8/26]     OK
+depchainloop-selftest.log $(HOLDIR)/.../tests/depchainloop  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/depchainloop                     (0.045s)
+Starting work on thy2Theory
+Finished $(HOLDIR)/tools/Holmake/tests/depchain2 [#theories: 1]         (0.116s)
+Starting work on ATheory
+thy1Theory     $(HOLDIR)/tools/Holmake/tests/depchain_heap  (0s)  [9/26]     OK
+Starting work on doublecrnl-selftest.log
+Finished $(HOLDIR)/tools/Holmake/tests/depchain_heap [#theories: 1]     (0.115s)
+nextTheory    $(HOLDIR)/tools/Holmake/tests/depchain1/dir3  (0s) [10/26]     OK
+Starting work on lastTheory
+thy2Theory $(HOLDIR)/.../Holmake/tests/depchain2/dir1/dir2  (0s) [11/26]     OK
+ATheory      $(HOLDIR)/tools/Holmake/tests/deps_of_depthys  (0s) [12/26]     OK
+Starting work on thy3Theory
+Finished $(HOLDIR)/tools/Holmake/tests/depchain2/dir1/dir2 [#theories: 1] (0.119s)
+Starting work on BTheory
+doublecrnl-selftest.log     $(HOLDIR)/.../tests/doublecrnl  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/doublecrnl                       (0.106s)
+lastTheory    $(HOLDIR)/tools/Holmake/tests/depchain1/dir3  (0s) [13/26]     OK
+Starting work on test1
+Finished $(HOLDIR)/tools/Holmake/tests/depchain1/dir3 [#theories: 2]    (0.240s)
+Starting work on test2
+test1       $(HOLDIR)/tools/Holmake/tests/dupcommands/sub1  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/dupcommands/sub1                 (0.003s)
+Starting work on gh1371.log
+test2       $(HOLDIR)/tools/Holmake/tests/dupcommands/sub2  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/dupcommands/sub2                 (0.003s)
+Starting work on final_test
+gh1371.log            $(HOLDIR)/tools/Holmake/tests/gh1371  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/gh1371                           (0.013s)
+final_test       $(HOLDIR)/tools/Holmake/tests/dupcommands  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/dupcommands                      (0.005s)
+Starting work on gh1993-lib.log
+Starting work on gh569_error.log
+thy3Theory    $(HOLDIR)/tools/Holmake/tests/depchain2/dir1  (0s) [14/26]     OK
+BTheory      $(HOLDIR)/tools/Holmake/tests/deps_of_depthys  (0s) [15/26]     OK
+Starting work on gh679-selftest.log
+Finished $(HOLDIR)/tools/Holmake/tests/depchain2/dir1 [#theories: 1]    (0.121s)
+Finished $(HOLDIR)/tools/Holmake/tests/deps_of_depthys [#theories: 2]   (0.261s)
+Starting work on test
+gh569_error.log  $(HOLDIR)/tools/Holmake/tests/gh569_error  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/gh569_error                      (0.011s)
+Starting work on baseTheory
+test                  $(HOLDIR)/tools/Holmake/tests/holdep  (0s)             OK
+Starting work on test
+gh1993-lib.log    $(HOLDIR)/tools/Holmake/tests/gh1993-lib  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/gh1993-lib                       (0.103s)
+Starting work on all
+test                  $(HOLDIR)/tools/Holmake/tests/holdep  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/holdep                           (0.010s)
+Starting work on proj1ATheory
+gh679-selftest.log     $(HOLDIR)/tools/Holmake/tests/gh679  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/gh679                            (0.117s)
+baseTheory      $(HOLDIR)/tools/Holmake/tests/hollogs/base  (0s) [16/26]     OK
+all                                        $(proj1)/subdir  (0s)             OK
+Finished $(proj1)/subdir                                                (0.002s)
+Starting work on childTheory
+Finished $(HOLDIR)/tools/Holmake/tests/hollogs/base [#theories: 1]      (0.117s)
+Starting work on fakeheap
+Starting work on foo
+fakeheap                                 $(proj2)/heaptest  (0s)             OK
+Starting work on all
+Ignoring error executing: cat qux > foo
+foo         $(HOLDIR)/tools/Holmake/tests/ignore_errors/j1  (0s)             OK
+Starting work on foo
+all                                      $(proj2)/heaptest  (0s)             OK
+foo         $(HOLDIR)/tools/Holmake/tests/ignore_errors/j1  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/ignore_errors/j1                 (0.005s)
+Starting work on all
+Starting work on foo
+Ignoring error executing: cat qux > foo
+foo         $(HOLDIR)/tools/Holmake/tests/ignore_errors/j4  (0s)             OK
+Starting work on foo
+all                                      $(proj2)/heaptest  (0s)             OK
+Finished $(proj2)/heaptest                                              (0.027s)
+Starting work on gen_call_count_test
+proj1ATheory                                      $(proj1)  (0s) [17/26]     OK
+childTheory          $(HOLDIR)/tools/Holmake/tests/hollogs  (0s) [18/26]     OK
+foo         $(HOLDIR)/tools/Holmake/tests/ignore_errors/j4  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/ignore_errors/j4                 (0.005s)
+gen_call_count_test $(HOLDIR)/.../tests/indepchildren/base  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/indepchildren/base [#theories: 1] (0.128s)
+Starting work on check
+Starting work on proj1BTheory
+Starting work on dir1Theory
+Starting work on test_callcount
+check                $(HOLDIR)/tools/Holmake/tests/hollogs  (0s)             OK
+Starting work on check
+test_callcount $(HOLDIR)/tools/Holmake/tests/indepchildren  (0s)             OK
+Starting work on baseTheory
+Finished $(HOLDIR)/tools/Holmake/tests/indepchildren [#theories: 1]     (0.145s)
+check                $(HOLDIR)/tools/Holmake/tests/hollogs  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/hollogs [#theories: 1]           (0.127s)
+Starting work on pathsquash-selftest.log
+Finished $(HOLDIR)/tools/Holmake/tests/nullary_tgt [#theories: 1]       (0.190s)
+proj1BTheory                                      $(proj1)  (0s) [19/26]     OK
+Starting work on heap
+Finished $(proj1) [#theories: 2]                                        (0.240s)
+baseTheory    $(HOLDIR)/tools/Holmake/tests/noprereqs/dir1  (0s) [20/26]     OK
+Starting work on derivedTheory
+Finished $(HOLDIR)/tools/Holmake/tests/noprereqs/dir1 [#theories: 1]    (0.119s)
+Finished $(HOLDIR)/tools/Holmake/tests/noprereqs/dir2                   (0.000s)
+dir1Theory  $(HOLDIR)/.../Holmake/tests/indepchildren/dir1  (0s) [21/26]     OK
+Starting work on patrule_match-selftest.log
+Finished $(HOLDIR)/tools/Holmake/tests/indepchildren/dir1 [#theories: 1] (0.162s)
+pathsquash-selftest.log     $(HOLDIR)/.../tests/pathsquash  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/pathsquash                       (0.106s)
+Starting work on patrule_parse-selftest.log
+heap                                              $(proj2)  (0s)             OK
+Starting work on proj2ATheory
+derivedTheory $(HOLDIR)/tools/Holmake/tests/noprereqs/dir3  (0s) [22/26]     OK
+patrule_match-selftest.log     $(HOLDIR)/.../patrule_match  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/patrule_match                    (0.105s)
+patrule_parse-selftest.log     $(HOLDIR)/.../patrule_parse  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/patrule_parse                    (0.106s)
+Starting work on test
+Starting work on finalTheory
+Finished $(HOLDIR)/tools/Holmake/tests/noprereqs/dir3 [#theories: 1]    (0.123s)
+Starting work on projclean_loop-selftest.log
+Finished $(HOLDIR)/tools/Holmake/tests/phony_tgt [#theories: 1]         (0.300s)
+test                                              $(proj2)  (0s)             OK
+Starting work on test
+test                                              $(proj2)  (0s)             OK
+Starting work on qfreadTheory
+proj2ATheory                                      $(proj2)  (0s) [23/26]     OK
+finalTheory   $(HOLDIR)/tools/Holmake/tests/noprereqs/dir4  (0s) [24/26]     OK
+projclean_loop-selftest.log   $(HOLDIR)/.../projclean_loop  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/projclean_loop                   (0.105s)
+Starting work on proj2BTheory
+Starting work on all
+Finished $(HOLDIR)/tools/Holmake/tests/noprereqs/dir4 [#theories: 1]    (0.122s)
+Starting work on badlog
+all             $(HOLDIR)/tools/Holmake/tests/quote-filter  (0s)             OK
+Starting work on all
+all             $(HOLDIR)/tools/Holmake/tests/quote-filter  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/quote-filter                     (0.010s)
+Starting work on use-fnf-selftest.log
+qfreadTheory       $(HOLDIR)/.../tests/qfreadTheoremsyntax  (0s) [25/26]     OK
+Starting work on all
+Finished $(HOLDIR)/tools/Holmake/tests/qfreadTheoremsyntax [#theories: 1] (0.116s)
+proj2BTheory                                      $(proj2)  (0s) [26/26]     OK
+all             $(HOLDIR)/tools/Holmake/tests/varextension  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/varextension                     (0.002s)
+Starting work on test1
+Finished $(proj2) [#theories: 2]                                        (0.654s)
+Starting work on test2
+test1               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
+Starting work on test3
+test2               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
+Starting work on test4
+test3               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
+test4               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
+Starting work on test5
+Starting work on test6
+use-fnf-selftest.log $(HOLDIR)/tools/Holmake/tests/use-fnf  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/use-fnf                          (0.352s)
+Starting work on test7
+test5               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
+test6               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
+Starting work on test8
+test7               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
+badlog          $(HOLDIR)/tools/Holmake/tests/time-logging  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/time-logging                     (0.348s)
+test8               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/wildcard                         (0.013s)
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/tools/Holmake/tests/parallel_tests built successfully.
+[1mBuilding directory tools/Holmake/tests/repl [22 Nov, 11:12:24]
+[0mHolmake: HOL state-file already set; ignoring earlier spec
+Scanned 2 directories
+Starting work on test1.out
+Starting work on test2.out
+Starting work on test3.out
+Starting work on test4.out
+test3.out                                                   (0s)             OK
+Starting work on test3.out
+test1.out                                                   (0s)             OK
+test2.out                                                   (0s)             OK
+test4.out                                                   (0s)             OK
+Starting work on test1.out
+Starting work on test2.out
+Starting work on test4.out
+test3.out                                                   (0s)             OK
+test1.out                                                   (0s)             OK
+Starting work on test5.out
+Starting work on test6.out
+test4.out                                                   (0s)             OK
+Starting work on test7.out
+test2.out                                                   (0s)             OK
+Starting work on test8.out
+test7.out                                                   (0s)             OK
+test8.out                                                   (0s)             OK
+Starting work on test7.out
+Starting work on test8.out
+test5.out                                                   (0s)             OK
+test6.out                                                   (0s)             OK
+test7.out                                                   (0s)             OK
+test8.out                                                   (0s)             OK
+Starting work on test5.out
+Starting work on test6.out
+Starting work on test7.out
+Starting work on test8.out
+test7.out                                                   (0s)             OK
+test5.out                                                   (0s)             OK
+test6.out                                                   (0s)             OK
+test8.out                                                   (0s)             OK
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/tools/Holmake/tests/repl built successfully.
+[1mBuilding directory src/1/theory_tests [22 Nov, 11:12:25]
+[0mHolmake: HOL state-file already set; ignoring earlier spec
+Building 52 theory files
+Starting work on SGAUnicodeMergeA1Theory
+Starting work on SGAUnicodeMergeA2Theory
+Starting work on addDBTheory
+Starting work on addMLdep1Theory
+SGAUnicodeMergeA2Theory                                     (0s)  [1/52]     OK
+addDBTheory                                                 (0s)  [2/52]     OK
+Starting work on gh294aTheory
+Starting work on gh294bTheory
+SGAUnicodeMergeA1Theory                                     (0s)  [3/52]     OK
+addMLdep1Theory                                             (0s)  [4/52]     OK
+Starting work on SGAUnicodeMergeBTheory
+Starting work on addMLdep2Theory
+gh294aTheory                                                (0s)  [5/52]     OK
+Starting work on gh225aTheory
+gh294bTheory                                                (0s)  [6/52]     OK
+Starting work on gh168aTheory
+addMLdep2Theory                                             (0s)  [7/52]     OK
+Starting work on gh168bTheory
+SGAUnicodeMergeBTheory                                      (0s)  [8/52]     OK
+Starting work on gh168cTheory
+gh225aTheory                                                (0s)  [9/52]     OK
+gh168aTheory                                                (0s) [10/52]     OK
+Starting work on gh168dTheory
+Starting work on gh168eTheory
+gh168bTheory                                                (0s) [11/52]     OK
+Starting work on gh225bTheory
+gh168cTheory                                                (0s) [12/52]     OK
+Starting work on gh294cTheory
+gh225bTheory                                                (0s) [13/52]     OK
+Starting work on gh403aTheory
+gh294cTheory                                                (0s) [14/52]     OK
+Starting work on github115aTheory
+gh168dTheory                                                (0s) [15/52]     OK
+gh168eTheory                                                (0s) [16/52]     OK
+gh403aTheory                                                (0s) [17/52]     OK
+Starting work on gh403bTheory
+Starting work on github130aTheory
+Starting work on github234aTheory
+gh403bTheory                                                (0s) [18/52]     OK
+Starting work on lazyAncATheory
+github115aTheory                                            (0s) [19/52]     OK
+Starting work on github115bTheory
+github234aTheory                                            (0s) [20/52]     OK
+Starting work on github234bTheory
+github130aTheory                                            (0s) [21/52]     OK
+Starting work on github130bTheory
+lazyAncATheory                                              (0s) [22/52]     OK
+Starting work on lazyAncB1Theory
+github115bTheory                                            (0s) [23/52]     OK
+github234bTheory                                            (0s) [24/52]     OK
+Starting work on lazyAncB2Theory
+Starting work on lazySetsDashTheory
+lazyAncB1Theory                                             (0s) [25/52]     OK
+Starting work on mergeGrammarsA1Theory
+github130bTheory                                            (0s) [26/52]     OK
+lazyAncB2Theory                                             (0s) [27/52]     OK
+lazySetsDashTheory                                          (0s) [28/52]     OK
+Starting work on lazyAncCTheory
+Starting work on lazyAncOTheory
+Starting work on lazySetsCTTheory
+lazyAncCTheory                                              (0s) [29/52]     OK
+lazyAncOTheory                                              (0s) [30/52]     OK
+lazySetsCTTheory                                            (0s) [31/52]     OK
+Starting work on lazyAncDTheory
+Starting work on lazySetsDashCTheory
+Starting work on lazySetsSelfTheory
+mergeGrammarsA1Theory                                       (0s) [32/52]     OK
+Starting work on mergeGrammarsA2Theory
+lazySetsDashCTheory                                         (0s) [33/52]     OK
+lazySetsSelfTheory                                          (0s) [34/52]     OK
+Starting work on lazySetsDashZTheory
+Starting work on overrideATheory
+lazyAncDTheory                                              (0s) [35/52]     OK
+Starting work on lazySetsRTheory
+mergeGrammarsA2Theory                                       (0s) [36/52]     OK
+lazySetsDashZTheory                                         (0s) [37/52]     OK
+Starting work on mergeGrammarsBTheory
+Starting work on parseUnicodeLambdaTheory
+overrideATheory                                             (0s) [38/52]     OK
+lazySetsRTheory                                             (0s) [39/52]     OK
+Starting work on lazySetsR2Theory
+Starting work on overrideBTheory
+lazySetsR2Theory                                            (0s) [40/52]     OK
+Starting work on lazySetsZTheory
+mergeGrammarsBTheory                                        (0s) [41/52]     OK
+parseUnicodeLambdaTheory                                    (0s) [42/52]     OK
+overrideBTheory                                             (0s) [43/52]     OK
+Starting work on mergeGrammarsCTheory
+Starting work on overrideCTheory
+Starting work on pinnedTyDefTheory
+lazySetsZTheory                                             (0s) [44/52]     OK
+Starting work on readthm1Theory
+mergeGrammarsCTheory                                        (0s) [45/52]     OK
+overrideCTheory                                             (0s) [46/52]     OK
+pinnedTyDefTheory                                           (0s) [47/52]     OK
+Starting work on stored_grammars_unicodeTheory
+Starting work on vartypeAbbrev1Theory
+readthm1Theory                                              (0s) [48/52]     OK
+Starting work on readthm2Theory
+stored_grammars_unicodeTheory                               (0s) [49/52]     OK
+vartypeAbbrev1Theory                                        (0s) [50/52]     OK
+Starting work on vartypeAbbrev2Theory
+readthm2Theory                                              (0s) [51/52]     OK
+vartypeAbbrev2Theory                                        (0s) [52/52]     OK
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/src/1/theory_tests built successfully.
+[1mBuilding directory src/compute/src [22 Nov, 11:12:27]
+[0mStarting work on compute-selftest.log
+compute-selftest.log                                        (0s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/HolSat/sat_solvers/minisat [22 Nov, 11:12:28]
+[0mBuilding minisat (release)
+Compiling: File.C
+In file included from File.C:1:
+File.h: In member function ‘void File::flush()’:
+File.h:124:14: warning: ignoring return value of ‘ssize_t write(int, const void*, size_t)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  124 |         write(fd, buf, pos);
+      |         ~~~~~^~~~~~~~~~~~~~
+File.h: In member function ‘int File::putCharQ(int)’:
+File.h:101:18: warning: ignoring return value of ‘ssize_t write(int, const void*, size_t)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  101 |             write(fd, buf, File_BufSize),
+      |             ~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+Compiling: Main.C
+In file included from SolverTypes.h:25,
+                 from Solver.h:23,
+                 from Main.C:20:
+Global.h: In function ‘int memReadStat(int)’:
+Global.h:127:15: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  127 |         fscanf(in, "%d", &value);
+      |         ~~~~~~^~~~~~~~~~~~~~~~~~
+Compiling: Proof.C
+In file included from Proof.h:24,
+                 from Proof.C:20:
+File.h: In member function ‘void File::flush()’:
+File.h:124:14: warning: ignoring return value of ‘ssize_t write(int, const void*, size_t)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  124 |         write(fd, buf, pos);
+      |         ~~~~~^~~~~~~~~~~~~~
+File.h: In member function ‘int File::putCharQ(int)’:
+File.h:101:18: warning: ignoring return value of ‘ssize_t write(int, const void*, size_t)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  101 |             write(fd, buf, File_BufSize),
+      |             ~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+Compiling: Solver.C
+Linking minisat
+/usr/bin/ld: Proof.o: in function `Proof::Proof()':
+Proof.C:(.text+0x730): warning: the use of `tempnam' is dangerous, better use `mkstemp'
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/HolSat/sat_solvers/zc2hs [22 Nov, 11:12:29]
+[0mln -fs ../minisat/Proof.o
+ln -fs ../minisat/File.o
+ln -fs ../minisat/File.h
+ln -fs ../minisat/Proof.h
+ln -fs ../minisat/Global.h
+ln -fs ../minisat/Sort.h
+ln -fs ../minisat/SolverTypes.h
+In file included from zc2hs.cpp:12:
+Global.h: In function ‘int memReadStat(int)’:
+Global.h:127:15: warning: ignoring return value of ‘int fscanf(FILE*, const char*, ...)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  127 |         fscanf(in, "%d", &value);
+      |         ~~~~~~^~~~~~~~~~~~~~~~~~
+/usr/bin/ld: Proof.o: in function `Proof::Proof()':
+Proof.C:(.text+0x730): warning: the use of `tempnam' is dangerous, better use `mkstemp'
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/HolSat [22 Nov, 11:12:31]
+[0mBuilding 1 theory file
+Starting work on satTheory
+satTheory                                                   (0s)   [1/1]     OK
+Starting work on holsat-selftest.log
+holsat-selftest.log                                         (0s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/taut [22 Nov, 11:12:32]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory tools/Holmake/tests/incs_vs_sigobj/dir2 [22 Nov, 11:12:32]
+[0mScanned 2 directories
+Building 1 theory file
+Starting work on fooTheory
+Finished tools/Holmake/tests/incs_vs_sigobj/dir1                        (0.000s)
+fooTheory          tools/Holmake/tests/incs_vs_sigobj/dir2  (0s)   [1/1]     OK
+Finished tools/Holmake/tests/incs_vs_sigobj/dir2 [#theories: 1]         (0.052s)
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/tools/Holmake/tests/incs_vs_sigobj/dir2 built successfully.
+[1mBuilding directory src/marker [22 Nov, 11:12:32]
+[0mBuilding 1 theory file
+Starting work on markerTheory
+markerTheory                                                (0s)   [1/1]     OK
+Starting work on marker-selftest.log
+marker-selftest.log                                         (0s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/q [22 Nov, 11:12:33]
+[0mHOLMOSMLC -o selftest.exe selftest.uo
+{ { { { ./selftest.exe 2>&1 ; echo $? >&3; } | tee q-selftest.log >&4; } 3>&1; } |  { read xs; if [ $xs != "0" ] ; then /bin/rm -f q-selftest.log ; fi ; exit $xs; } } 4>&1
+<<HOL message: Created theory "scratch">>
+Testing Q.EXISTS ...  ...                                                    (0.000s)      [32m[1mOK[0m
+Testing Q.REFINE_EXISTS_TAC ...                                              [32m[1mOK[0m
+Q.LIST_REFINE_EXISTS_TAC: ∃n m. n + m = zero ...                             (0.000s)      [32m[1mOK[0m
+Q.LIST_REFINE_EXISTS_TAC: ∃n m. n + m = SUC zero ...                         (0.000s)      [32m[1mOK[0m
+Q.LIST_REFINE_EXISTS_TAC: ∃n m. n + m = zero ...                             (0.000s)      [32m[1mOK[0m
+Q.LIST_REFINE_EXISTS_TAC: ∃a b. f a b ...                                    (0.000s)      [32m[1mOK[0m
+Q.LIST_REFINE_EXISTS_TAC: ∃n m c. n + m = c ...                              (0.000s)      [32m[1mOK[0m
+Q.LIST_REFINE_EXISTS_TAC: ∃c c. P c ...                                      (0.000s)      [32m[1mOK[0m
+Q.LIST_REFINE_EXISTS_TAC: ∃n m l. n + m + l = zero ...                       (0.000s)      [32m[1mOK[0m
+Q.LIST_REFINE_EXISTS_TAC: ∃a b c d. a + b = c + d ...                        (0.000s)      [32m[1mOK[0m
+Q.LIST_REFINE_EXISTS_TAC: ∃a b c d e. f a b = g c d e ...                    (0.000s)      [32m[1mOK[0m
+Q.LIST_REFINE_EXISTS_TAC: ∃x x' y x. P x x' y ...                            (0.000s)      [32m[1mOK[0m
+Q.MATCH_RENAME_TAC 1 ...                                                     [32m[1mOK[0m
+Q.MATCH_RENAME_TAC 2 ...                                                     [32m[1mOK[0m
+Q.MATCH_RENAME_TAC 3 ...                                                     [32m[1mOK[0m
+Q.MATCH_ABBREV_TAC 1 ...                                                     [32m[1mOK[0m
+Q.MATCH_ABBREV_TAC 2 ...                                                     [32m[1mOK[0m
+Q.MATCH_GOALSUB_RENAME_TAC 1 ...                                             (0.000s)      [32m[1mOK[0m
+Q.MATCH_GOALSUB_ABBREV_TAC 1 ...                                             [32m[1mOK[0m
+Q.MATCH_GOALSUB_RENAME_TAC 2 ...                                             [32m[1mOK[0m
+Q.MATCH_GOALSUB_RENAME_TAC 3 ...                                             [32m[1mOK[0m
+Q.MATCH_ASMSUB_RENAME_TAC 1 ...                                              [32m[1mOK[0m
+Q.MATCH_ASMSUB_ABBREV_TAC 1 ...                                              [32m[1mOK[0m
+Q.PAT_ABBREV_TAC (gh252) ...                                                 [32m[1mOK[0m
+Q.PAT_ABBREV_TAC (gh262) 1 ...                                               [32m[1mOK[0m
+Q.PAT_ABBREV_TAC (gh262) 2 ...                                               [32m[1mOK[0m
+Q.PAT_ABBREV_TAC (gh262) 3 ...                                               [32m[1mOK[0m
+Q.PAT_ABBREV_TAC (gh262) 4 ...                                               [32m[1mOK[0m
+Q.PAT_ABBREV_TAC (gh262) 5 ...                                               [32m[1mOK[0m
+Q.PAT_ABBREV_TAC (gh262) 6 ...                                               [32m[1mOK[0m
+Q.SPEC_THEN 1 ...                                                            [32m[1mOK[0m
+Q.SPEC_THEN 2 ...                                                            [32m[1mOK[0m
+Q.SPEC_THEN 3 ...                                                            [32m[1mOK[0m
+Q.SPECL_THEN 1 ...                                                           [32m[1mOK[0m
+Q.SPECL_THEN 2 ...                                                           [32m[1mOK[0m
+Q.SPECL_THEN 3 ...                                                           [32m[1mOK[0m
+Q.SPECL_THEN 4 ...                                                           [32m[1mOK[0m
+Q.GENL variable order ...                                                    [32m[1mOK[0m
+Q.MATCH_RENAME_TAC on overloads ...                                          <<HOL warning: Context.snapshot: ambient context read while a proof was running (in scratch)>>
+(0.000s)      [32m[1mOK[0m
+Q.RENAME1 on overloads ...                                                   (0.000s)      [32m[1mOK[0m
+Q.kRENAME_TAC(1) ...                                                         (0.000s)      [32m[1mOK[0m
+Q.kRENAME_TAC(2) ...                                                         (0.000s)      [32m[1mOK[0m
+PAT_ABBREV_TAC respects Parse.hide ...                                       (0.000s)      [32m[1mOK[0m
+PAT_ABBREV_TAC handles underscores ...                                       (0.000s)      [32m[1mOK[0m
+(Interactive) PAT_ASSUM quiet about tyvar guesses(1) ...                     [32m[1mOK[0m
+(Interactive) PAT_ASSUM quiet about tyvar guesses(2) ...                     [32m[1mOK[0m
+(Interactive) PAT_ASSUM quiet about tyvar guesses(3) ...                     [32m[1mOK[0m
+(Interactive) RENAME_TAC quiet about tyvar guesses(1) ...                    [32m[1mOK[0m
+(Interactive) RENAME_TAC quiet about tyvar guesses(2) ...                    [32m[1mOK[0m
+(Interactive) RENAME_TAC quiet about tyvar guesses(3) ...                    [32m[1mOK[0m
+(Interactive) RENAME_TAC quiet about tyvar guesses(4) ...                    [32m[1mOK[0m
+Q.RENAME_TAC (* a|sg *) correctly fails on sub-term ...                      (0.000s)      [32m[1mOK[0m
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/combin [22 Nov, 11:12:34]
+[0mBuilding 1 theory file
+Starting work on combinTheory
+combinTheory                                                (1s)   [1/1]     OK
+Starting work on combin-selftest.log
+combin-selftest.log                                         (0s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/lite [22 Nov, 11:12:36]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/refute [22 Nov, 11:12:36]
+[0mBuilding 1 theory file
+Starting work on canonContextTheory
+canonContextTheory                                          (1s)   [1/1]     OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/simp/src/poly [22 Nov, 11:12:37]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/simp/src [22 Nov, 11:12:38]
+[0mBuilding 1 theory file
+Starting work on boolSimpsContextTheory
+Starting work on cond-rewr-ext
+Starting work on congruence-ext
+Starting work on exclusion-contracts
+Starting work on replay-order
+Starting work on split-lifecycle
+Starting work on split-persistence
+Starting work on split-registration
+Starting work on traversal-contracts
+Starting work on traverse-ext
+Starting work on type-boundaries
+replay-order                                                (0s)             OK
+Starting work on replay-order
+replay-order                                                (0s)             OK
+cond-rewr-ext                                               (0s)             OK
+boolSimpsContextTheory                                      (0s)   [1/1]     OK
+Starting work on simp-selftest.log
+Starting work on api-audit
+Starting work on fresh-load-selftest.exe
+Starting work on native-extension
+Starting work on simp-ext
+Starting work on standard-recipes
+exclusion-contracts                                         (0s)             OK
+split-registration                                          (0s)             OK
+traversal-contracts                                         (0s)             OK
+fresh-load-selftest.exe                                     (0s)             OK
+Starting work on exclusion-contracts
+Starting work on fresh-load-regressions
+Starting work on split-registration
+Starting work on traversal-contracts
+fresh-load-regressions                                      (0s)             OK
+Starting work on fresh-load-regressions
+traverse-ext                                                (1s)             OK
+type-boundaries                                             (1s)             OK
+congruence-ext                                              (2s)             OK
+traversal-contracts                                         (2s)             OK
+simp-selftest.log                                           (2s)             OK
+exclusion-contracts                                         (2s)             OK
+split-registration                                          (2s)             OK
+standard-recipes                                            (3s)             OK
+native-extension                                           (12s)             OK
+fresh-load-regressions                                     (12s)             OK
+split-persistence                                          (14s)             OK
+simp-ext                                                   (15s)             OK
+api-audit                                                  (21s)             OK
+split-lifecycle                                            (54s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/metis [22 Nov, 11:13:44]
+[0mBuilding 4 theory files
+Starting work on normalFormsTheory
+Starting work on folMappingContextTheory
+normalFormsTheory                                           (0s)   [1/4]     OK
+Starting work on normalFormsContextTheory
+Starting work on folToolsContextTheory
+folMappingContextTheory                                     (1s)   [2/4]     OK
+folToolsContextTheory                                       (0s)   [3/4]     OK
+normalFormsContextTheory                                    (2s)   [4/4]     OK
+Starting work on metis-selftest.log
+metis-selftest.log                                          (3s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/meson/src [22 Nov, 11:13:53]
+[0mBuilding 2 theory files
+Starting work on Canon_Port_ContextTheory
+Starting work on mesonLibContextTheory
+mesonLibContextTheory                                       (1s)   [1/2]     OK
+Canon_Port_ContextTheory                                    (1s)   [2/2]     OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/IndDef [22 Nov, 11:13:54]
+[0mBuilding 1 theory file
+Starting work on InductiveDefinitionContextTheory
+InductiveDefinitionContextTheory                            (0s)   [1/1]     OK
+Starting work on inddef-selftest.log
+inddef-selftest.log                                         (1s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/basicProof [22 Nov, 11:13:57]
+[0mStarting work on selftest.log
+selftest.log                                                (2s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/basicProof/theory_tests [22 Nov, 11:14:00]
+[0mBuilding 22 theory files
+Starting work on dashAncestryTheory
+Starting work on staleSimpTheory
+Starting work on dimDelCommute2Theory
+Starting work on suspTestTheory
+Starting work on dimDelCommute1Theory
+Starting work on suspFastTheory
+Starting work on exclSimpsTheory
+Starting work on suspCycleTheory
+Starting work on suspCrossThmTheory
+Starting work on suspCrossATheory
+Starting work on suspNoneTheory
+Starting work on suspReuseTheory
+Starting work on suspSibATheory
+Starting work on suspNestedTheory
+Starting work on suspRerunTheory
+suspCrossATheory                                            (0s)  [1/22]     OK
+Starting work on suspCrossBTheory
+suspSibATheory                                              (0s)  [2/22]     OK
+suspRerunTheory                                             (0s)  [3/22]     OK
+Starting work on suspSibBTheory
+Starting work on suspSibCTheory
+suspNestedTheory                                            (0s)  [4/22]     OK
+suspNoneTheory                                              (0s)  [5/22]     OK
+suspCrossThmTheory                                          (0s)  [6/22]     OK
+suspCycleTheory                                             (0s)  [7/22]     OK
+suspReuseTheory                                             (0s)  [8/22]     OK
+suspSibCTheory                                              (0s)  [9/22]     OK
+suspCrossBTheory                                            (0s) [10/22]     OK
+suspSibBTheory                                              (0s) [11/22]     OK
+Starting work on suspSibDTheory
+suspSibDTheory                                              (0s) [12/22]     OK
+Starting work on suspCompactTheory
+suspCompactTheory                                           (0s) [13/22]     OK
+staleSimpTheory                                             (2s) [14/22]     OK
+Starting work on staleSimp2Theory
+exclSimpsTheory                                             (2s) [15/22]     OK
+dashAncestryTheory                                          (2s) [16/22]     OK
+dimDelCommute2Theory                                        (2s) [17/22]     OK
+suspTestTheory                                              (2s) [18/22]     OK
+Starting work on dashAncestry2Theory
+suspFastTheory                                              (2s) [19/22]F-CHEAT
+dimDelCommute1Theory                                        (2s) [20/22]     OK
+staleSimp2Theory                                            (2s) [21/22]     OK
+dashAncestry2Theory                                         (2s) [22/22]     OK
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/src/basicProof/theory_tests built successfully.
+[1mBuilding directory tools/Holmake/tests/dumpheap_resume [22 Nov, 11:14:07]
+[0mStarting work on dumpheap-resume-selftest.log
+dumpheap-resume-selftest.log                                (3s)             OK
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/tools/Holmake/tests/dumpheap_resume built successfully.
+[1mBuilding directory src/relation [22 Nov, 11:14:11]
+[0mBuilding 2 theory files
+Starting work on relationTheory
+relationTheory                                              (6s)   [1/2]     OK
+Starting work on bisimulationTheory
+Starting work on relation-selftest.log
+relation-selftest.log                                       (0s)             OK
+bisimulationTheory                                          (5s)   [2/2]     OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/quotient/src [22 Nov, 11:14:26]
+[0mBuilding 1 theory file
+Starting work on quotientTheory
+quotientTheory                                              (5s)   [1/1]     OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/coretypes [22 Nov, 11:14:32]
+[0mBuilding 6 theory files
+Starting work on pairTheory
+Starting work on oneTheory
+oneTheory                                                   (2s)   [1/6]     OK
+pairTheory                                                  (5s)   [2/6]     OK
+Starting work on sumTheory
+Starting work on pairToolsContextTheory
+pairToolsContextTheory                                      (0s)   [3/6]     OK
+Starting work on posetTheory
+sumTheory                                                   (3s)   [4/6]     OK
+Starting work on optionTheory
+posetTheory                                                 (5s)   [5/6]     OK
+optionTheory                                                (4s)   [6/6]     OK
+Starting work on selftest.log
+selftest.log                                                (5s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/tfl/src [22 Nov, 11:14:55]
+[0mStarting work on tflselftest.log
+tflselftest.log                                             (5s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/num/theories [22 Nov, 11:15:02]
+[0mBuilding 8 theory files
+Starting work on numTheory
+numTheory                                                   (0s)   [1/8]     OK
+Starting work on prim_recTheory
+prim_recTheory                                              (3s)   [2/8]     OK
+Starting work on arithmeticTheory
+arithmeticTheory                                            (7s)   [3/8]     OK
+Starting work on numeralTheory
+Starting work on WhileTheory
+Starting work on NumConvContextTheory
+NumConvContextTheory                                        (1s)   [4/8]     OK
+numeralTheory                                               (5s)   [5/8]     OK
+WhileTheory                                                 (5s)   [6/8]     OK
+Starting work on cvTheory
+Starting work on basicSizeTheory
+basicSizeTheory                                             (3s)   [7/8]     OK
+cvTheory                                                    (5s)   [8/8]     OK
+Starting work on num-selftest.log
+num-selftest.log                                            (1s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/num/theories/cv_compute [22 Nov, 11:15:29]
+[0mStarting work on selftest.log
+selftest.log                                                (3s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/num/reduce/conv [22 Nov, 11:15:34]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/num/reduce/src [22 Nov, 11:15:34]
+[0mBuilding 3 theory files
+Starting work on reduceTheory
+Starting work on BoolconvContextTheory
+Starting work on normalizerTheory
+BoolconvContextTheory                                       (0s)   [1/3]     OK
+reduceTheory                                                (1s)   [2/3]     OK
+Starting work on reduce-selftest.log
+normalizerTheory                                            (2s)   [3/3]     OK
+reduce-selftest.log                                         (6s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/num/arith/src [22 Nov, 11:15:43]
+[0mBuilding 1 theory file
+Starting work on SubAndCondContextTheory
+SubAndCondContextTheory                                     (0s)   [1/1]     OK
+Starting work on arith-selftest.log
+arith-selftest.log                                          (7s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/num/arith/timeout_test [22 Nov, 11:15:52]
+[0mScanned 2 directories
+Starting work on arith-timeout-selftest.log
+arith-timeout-selftest.log                                 (12s)             OK
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/src/num/arith/timeout_test built successfully.
+[1mBuilding directory src/num [22 Nov, 11:16:07]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/num/theories/cv_compute/soundness_check [22 Nov, 11:16:07]
+[0mBuilding 2 theory files
+Starting work on gh2029contextTheory
+Starting work on cv_compute_unsoundTheory
+cv_compute_unsoundTheory                                    (1s)   [1/2]     OK
+gh2029contextTheory                                         (7s)   [2/2]     OK
+Starting work on soundness_check-selftest.log
+soundness_check-selftest.log                                (7s)             OK
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/src/num/theories/cv_compute/soundness_check built successfully.
+[1mBuilding directory src/num/termination [22 Nov, 11:16:24]
+[0mStarting work on numheap
+numheap                                                     (8s)             OK
+Starting work on numterm-selftest.log
+numterm-selftest.log                                        (0s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/num/extra_theories [22 Nov, 11:16:33]
+[0mBuilding 7 theory files
+Starting work on logrootTheory
+Starting work on dividesTheory
+Starting work on numpairTheory
+Starting work on expModTheory
+expModTheory                                                (0s)   [1/7]     OK
+numpairTheory                                               (0s)   [2/7]     OK
+dividesTheory                                               (1s)   [3/7]     OK
+Starting work on gcdTheory
+logrootTheory                                               (2s)   [4/7]     OK
+Starting work on bitTheory
+Starting work on num-extra-theories-selftest.log
+num-extra-theories-selftest.log                             (0s)             OK
+gcdTheory                                                   (1s)   [5/7]     OK
+bitTheory                                                   (1s)   [6/7]     OK
+Starting work on numeral_bitTheory
+numeral_bitTheory                                           (0s)   [7/7]     OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/unwind [22 Nov, 11:16:39]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/pred_set/src [22 Nov, 11:16:39]
+[0mBuilding 11 theory files
+Starting work on pred_setTheory
+Starting work on hurdUtilsContextTheory
+hurdUtilsContextTheory                                      (0s)  [1/11]     OK
+pred_setTheory                                             (12s)  [2/11]     OK
+Starting work on set_relationTheory
+Starting work on permutesTheory
+Starting work on pred_set-selftest.log
+Starting work on gcdsetTheory
+Starting work on fixedPointTheory
+fixedPointTheory                                            (1s)  [3/11]     OK
+gcdsetTheory                                                (1s)  [4/11]     OK
+pred_set-selftest.log                                       (2s)             OK
+set_relationTheory                                          (6s)  [5/11]     OK
+Starting work on wellorderTheory
+permutesTheory                                              (6s)  [6/11]     OK
+Starting work on iterateTheory
+iterateTheory                                               (4s)  [7/11]     OK
+wellorderTheory                                             (6s)  [8/11]     OK
+Starting work on cardinalityCoreTheory
+cardinalityCoreTheory                                       (9s)  [9/11]     OK
+Starting work on ordinalBasicTheory
+Starting work on cardinalTheory
+cardinalTheory                                              (1s) [10/11]     OK
+ordinalBasicTheory                                          (5s) [11/11]     OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/datatype/record [22 Nov, 11:17:24]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/datatype [22 Nov, 11:17:24]
+[0mBuilding 5 theory files
+Starting work on bnfInitialTheory
+Starting work on bnfPrelimsTheory
+Starting work on EnumTypeContextTheory
+EnumTypeContextTheory                                       (0s)   [1/5]     OK
+bnfPrelimsTheory                                            (1s)   [2/5]     OK
+bnfInitialTheory                                            (3s)   [3/5]     OK
+Starting work on bnfFixBNFTheory
+bnfFixBNFTheory                                             (2s)   [4/5]     OK
+Starting work on bnfMutualTheory
+bnfMutualTheory                                             (2s)   [5/5]     OK
+Starting work on datatype-selftest.log
+datatype-selftest.log                                       (8s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/datatype/theory_tests [22 Nov, 11:17:45]
+[0mBuilding 18 theory files
+Starting work on recordEnumSimpsATheory
+Starting work on foo260Theory
+Starting work on loadDatatypeATheory
+Starting work on gh224aTheory
+Starting work on fooTheory
+Starting work on with_basic_sizesTheory
+Starting work on monofldATheory
+Starting work on inheritCase1Theory
+Starting work on bnfDeriveTheory
+Starting work on loadBNFPrelimsTheory
+Starting work on ndatatype_ind0Theory
+ndatatype_ind0Theory                                        (0s)  [1/18]     OK
+loadBNFPrelimsTheory                                        (1s)  [2/18]     OK
+bnfDeriveTheory                                             (1s)  [3/18]     OK
+fooTheory                                                   (2s)  [4/18]     OK
+Starting work on barTheory
+foo260Theory                                                (2s)  [5/18]     OK
+Starting work on bar260Theory
+loadDatatypeATheory                                         (3s)  [6/18]     OK
+Starting work on loadDatatypeBTheory
+recordEnumSimpsATheory                                      (2s)  [7/18]     OK
+Starting work on recordEnumSimpsBTheory
+with_basic_sizesTheory                                      (3s)  [8/18]     OK
+monofldATheory                                              (2s)  [9/18]     OK
+Starting work on monofldBTheory
+inheritCase1Theory                                          (2s) [10/18]     OK
+Starting work on inheritCase2Theory
+gh224aTheory                                                (2s) [11/18]     OK
+barTheory                                                   (1s) [12/18]     OK
+Starting work on gh224bTheory
+loadDatatypeBTheory                                         (1s) [13/18]     OK
+bar260Theory                                                (2s) [14/18]     OK
+monofldBTheory                                              (1s) [15/18]     OK
+inheritCase2Theory                                          (1s) [16/18]     OK
+gh224bTheory                                                (1s) [17/18]     OK
+recordEnumSimpsBTheory                                      (2s) [18/18]     OK
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/src/datatype/theory_tests built successfully.
+[1mBuilding directory src/monad [22 Nov, 11:17:58]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/list/src [22 Nov, 11:17:58]
+[0mBuilding 7 theory files
+Starting work on listTheory
+listTheory                                                  (9s)   [1/7]     OK
+Starting work on rich_listTheory
+Starting work on listRangeTheory
+Starting work on listCardinalityTheory
+listCardinalityTheory                                       (2s)   [2/7]     OK
+listRangeTheory                                             (3s)   [3/7]     OK
+rich_listTheory                                             (7s)   [4/7]     OK
+Starting work on numposrepTheory
+Starting work on indexedListsTheory
+Starting work on nlistTheory
+indexedListsTheory                                          (2s)   [5/7]     OK
+numposrepTheory                                             (3s)   [6/7]     OK
+Starting work on list-selftest.log
+nlistTheory                                                 (2s)   [7/7]     OK
+list-selftest.log                                           (2s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/simp/tests/native-extension [22 Nov, 11:18:25]
+[0mScanned 2 directories
+Starting work on datatypes-check
+datatypes-check                                            (10s)             OK
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/src/simp/tests/native-extension built successfully.
+[1mBuilding directory src/quantHeuristics [22 Nov, 11:18:38]
+[0mBuilding 2 theory files
+Starting work on ConseqConvTheory
+ConseqConvTheory                                            (0s)   [1/2]     OK
+Starting work on quantHeuristicsTheory
+quantHeuristicsTheory                                       (3s)   [2/2]     OK
+Starting work on selftest.log
+selftest.log                                                (2s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/pattern_matches [22 Nov, 11:18:47]
+[0mBuilding 1 theory file
+Starting work on patternMatchesTheory
+patternMatchesTheory                                        (3s)   [1/1]     OK
+Starting work on pattern-selftest.log
+pattern-selftest.log                                       (20s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/pattern_matches/interactive_tests [22 Nov, 11:19:14]
+[0mStarting work on test
+test                                                       (11s)             OK
+Starting work on test
+test                                                        (0s)             OK
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/src/pattern_matches/interactive_tests built successfully.
+[1mBuilding directory src/HolSat/vector_def_CNF [22 Nov, 11:19:25]
+[0mBuilding 1 theory file
+Starting work on defCNFTheory
+defCNFTheory                                                (2s)   [1/1]     OK
+Starting work on vectorcnf-selftest.log
+vectorcnf-selftest.log                                      (2s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/boss/ml_evaluation [22 Nov, 11:19:31]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/opentheory/reader [22 Nov, 11:19:31]
+[0mBuilding 1 theory file
+Starting work on OpenTheoryReaderContextTheory
+OpenTheoryReaderContextTheory                               (4s)   [1/1]     OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/boss [22 Nov, 11:19:36]
+[0mBuilding 1 theory file
+Starting work on holTheory
+holTheory                                                   (6s)   [1/1]     OK
+Starting work on /home/lukasz/work/HOL/worktrees/lsw-base/bin/hol.state
+Starting work on boss-selftest.log
+hol.state                                              bin  (8s)             OK
+boss-selftest.log                                           (6s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory tools/Holmake/tests/theory_modules [22 Nov, 11:19:51]
+[0mStarting work on theory-modules-selftest.log
+theory-modules-selftest.log                                 (2s)             OK
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/tools/Holmake/tests/theory_modules built successfully.
+[1mBuilding directory src/statementdossier [22 Nov, 11:19:53]
+[0mScanned 2 directories
+Starting work on statement-dossier
+Finished tools/Holmake/toml                                             (0.000s)
+Starting work on statementdossier-selftest.log
+Starting work on statementdossier-config-selftest.log
+statementdossier-config-selftest.log  src/statementdossier  (0s)             OK
+statementdossier-selftest.log         src/statementdossier  (1s)             OK
+statement-dossier                     src/statementdossier  (2s)             OK
+Starting work on statementdossier-tool-selftest.log
+statementdossier-tool-selftest.log    src/statementdossier  (0s)             OK
+Finished src/statementdossier                                           (5.532s)
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/AI [22 Nov, 11:19:56]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/AI/sml_inspection [22 Nov, 11:19:56]
+[0mStarting work on ai-sml-selftest.log
+ai-sml-selftest.log                                         (2s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/AI/proof_search [22 Nov, 11:19:58]
+[0mStarting work on ai-proof-search-selftest.log
+ai-proof-search-selftest.log                                (0s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/AI/machine_learning [22 Nov, 11:20:00]
+[0mStarting work on ai-ml-selftest.log
+ai-ml-selftest.log                                          (3s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/tactictoe/src [22 Nov, 11:20:03]
+[0mStarting work on tactictoe-selftest.log
+tactictoe-selftest.log                                      (1s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/holyhammer [22 Nov, 11:20:05]
+[0mStarting work on selftest.log
+selftest.log                                                (1s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/auto/rules [22 Nov, 11:20:07]
+[0mBuilding 2 theory files
+Starting work on clasetMarkerTheory
+clasetMarkerTheory                                          (0s)   [1/2]     OK
+Starting work on clasetSeedTheory
+clasetSeedTheory                                           (12s)   [2/2]     OK
+Starting work on ntactical-selftest.log
+ntactical-selftest.log                                     (11s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/auto/classical [22 Nov, 11:20:36]
+[0mScanned 4 directories
+Starting work on classical-selftest.log
+classical-selftest.log                                     (24s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/auto/blast [22 Nov, 11:21:02]
+[0mScanned 5 directories
+Starting work on blast-selftest.log
+blast-selftest.log                                         (27s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/auto/linarith [22 Nov, 11:21:33]
+[0mScanned 5 directories
+Building 2 theory files
+Starting work on orderRulesTheory
+Starting work on linarithSeedTheory
+orderRulesTheory                            src/auto/order (12s)   [1/2]     OK
+linarithSeedTheory                       src/auto/linarith (12s)   [2/2]     OK
+Starting work on linarith-selftest.log
+Finished src/auto/order [#theories: 1]                                 (14.059s)
+linarith-selftest.log                    src/auto/linarith (10s)             OK
+Finished src/auto/linarith [#theories: 1]                              (25.655s)
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/auto/order [22 Nov, 11:21:59]
+[0mScanned 4 directories
+Starting work on order-selftest.log
+order-selftest.log                                          (4s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/auto/clasimp [22 Nov, 11:22:04]
+[0mScanned 8 directories
+Starting work on clasimp-selftest.log
+clasimp-selftest.log                                       (23s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/auto/aesop [22 Nov, 11:22:31]
+[0mScanned 9 directories
+Starting work on aesop-selftest.log
+aesop-selftest.log                                         (31s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/auto/linarith/instances [22 Nov, 11:23:06]
+[0mScanned 23 directories
+Building 19 theory files
+Starting work on bagTheory
+Starting work on hratTheory
+Finished src/res_quan/src                                               (0.000s)
+Finished src/hol88                                                      (0.000s)
+Starting work on integerTheory
+Starting work on schneiderUtilsContextTheory
+schneiderUtilsContextTheory                   src/rational  (0s)  [1/19]     OK
+hratTheory                                        src/real  (1s)  [2/19]     OK
+Starting work on hrealTheory
+hrealTheory                                       src/real  (1s)  [3/19]     OK
+Starting work on realaxTheory
+bagTheory                                          src/bag  (4s)  [4/19]     OK
+Starting work on primeFactorTheory
+integerTheory                                  src/integer  (5s)  [5/19]     OK
+Starting work on int_arithTheory
+Starting work on intReduceTheory
+realaxTheory                                      src/real  (2s)  [6/19]     OK
+Starting work on real_arithTheory
+primeFactorTheory                                  src/bag  (0s)  [7/19]     OK
+Finished src/bag [#theories: 2]                                         (6.107s)
+intReduceTheory                                src/integer  (0s)  [8/19]     OK
+int_arithTheory                                src/integer  (1s)  [9/19]     OK
+Starting work on cooperTheory
+cooperTheory                                   src/integer  (0s) [10/19]     OK
+Starting work on OmegaTheory
+real_arithTheory                                  src/real  (4s) [11/19]     OK
+Starting work on realTheory
+OmegaTheory                                    src/integer  (2s) [12/19]     OK
+Starting work on intExtensionTheory
+Finished src/integer [#theories: 5]                                    (11.142s)
+intExtensionTheory                            src/rational  (2s) [13/19]     OK
+Starting work on fracTheory
+fracTheory                                    src/rational  (3s) [14/19]     OK
+Starting work on ratTheory
+realTheory                                        src/real  (7s) [15/19]     OK
+Starting work on intrealTheory
+Starting work on RealFieldContextTheory
+RealFieldContextTheory                            src/real  (2s) [16/19]     OK
+intrealTheory                                     src/real  (5s) [17/19]     OK
+Finished src/real [#theories: 7]                                       (27.083s)
+ratTheory                                     src/rational  (6s) [18/19]     OK
+Starting work on linarithInstTheory
+Finished src/rational [#theories: 4]                                   (14.935s)
+linarithInstTheory             src/auto/linarith/instances  (1s) [19/19]     OK
+Starting work on linarith-instances-selftest.log
+linarith-instances-selftest.log src/.../linarith/instances  (7s)             OK
+Finished src/auto/linarith/instances [#theories: 1]                    (10.236s)
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/auto/seeds [22 Nov, 11:23:45]
+[0mScanned 30 directories
+Building 20 theory files
+Starting work on sortingTheory
+Starting work on ternaryComparisonsTheory
+Starting work on arithmeticAutoSeedTheory
+Starting work on integerAutoSeedTheory
+Starting work on listAutoSeedTheory
+Starting work on optionAutoSeedTheory
+Starting work on pairAutoSeedTheory
+Starting work on pred_setAutoSeedTheory
+Starting work on realAutoSeedTheory
+Starting work on relationAutoSeedTheory
+Starting work on rich_listAutoSeedTheory
+Starting work on set_relationAutoSeedTheory
+Starting work on sumAutoSeedTheory
+ternaryComparisonsTheory                          src/sort  (0s)  [1/20]     OK
+Starting work on stringTheory
+sumAutoSeedTheory                           src/auto/seeds  (0s)  [2/20]     OK
+relationAutoSeedTheory                      src/auto/seeds  (0s)  [3/20]     OK
+set_relationAutoSeedTheory                  src/auto/seeds  (0s)  [4/20]     OK
+stringTheory                                    src/string  (1s)  [5/20]     OK
+Starting work on stringAutoSeedTheory
+Finished src/string [#theories: 1]                                      (1.332s)
+sortingTheory                                     src/sort  (3s)  [6/20]     OK
+Starting work on finite_mapTheory
+Finished src/sort [#theories: 2]                                        (3.962s)
+Starting work on sortingAutoSeedTheory
+arithmeticAutoSeedTheory                    src/auto/seeds  (3s)  [7/20]     OK
+optionAutoSeedTheory                        src/auto/seeds  (3s)  [8/20]     OK
+pairAutoSeedTheory                          src/auto/seeds  (3s)  [9/20]     OK
+listAutoSeedTheory                          src/auto/seeds  (3s) [10/20]     OK
+pred_setAutoSeedTheory                      src/auto/seeds  (3s) [11/20]     OK
+rich_listAutoSeedTheory                     src/auto/seeds  (3s) [12/20]     OK
+stringAutoSeedTheory                        src/auto/seeds  (3s) [13/20]     OK
+integerAutoSeedTheory                       src/auto/seeds  (5s) [14/20]     OK
+sortingAutoSeedTheory                       src/auto/seeds  (3s) [15/20]     OK
+realAutoSeedTheory                          src/auto/seeds  (6s) [16/20]     OK
+finite_mapTheory                           src/finite_maps  (5s) [17/20]     OK
+Starting work on alistTheory
+alistTheory                                src/finite_maps  (1s) [18/20]     OK
+Starting work on finite_mapAutoSeedTheory
+Finished src/finite_maps [#theories: 2]                                 (7.399s)
+finite_mapAutoSeedTheory                    src/auto/seeds  (3s) [19/20]     OK
+Starting work on autoSeedTheory
+autoSeedTheory                              src/auto/seeds  (4s) [20/20]     OK
+Starting work on seeds-selftest.log
+seeds-selftest.log                          src/auto/seeds (22s)             OK
+Finished src/auto/seeds [#theories: 15]                                (79.666s)
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/auto/benchmarks [22 Nov, 11:24:30]
+[0mScanned 31 directories
+Building 6 theory files
+Starting work on numberTheory
+Starting work on transferTheory
+transferTheory                                src/transfer  (0s)   [1/6]     OK
+Finished src/transfer [#theories: 1]                                    (0.867s)
+numberTheory                              src/algebra/base  (7s)   [2/6]     OK
+Starting work on combinatoricsTheory
+combinatoricsTheory                       src/algebra/base  (9s)   [3/6]     OK
+Starting work on primeTheory
+primeTheory                               src/algebra/base  (9s)   [4/6]     OK
+Starting work on monoidTheory
+Finished src/algebra/base [#theories: 3]                               (29.391s)
+monoidTheory                      src/algebra/construction  (9s)   [5/6]     OK
+Starting work on parityTranslationTheory
+Finished src/algebra/construction [#theories: 1]                        (9.782s)
+parityTranslationTheory                src/auto/benchmarks (68s)   [6/6]     OK
+Starting work on benchmarks-selftest.log
+benchmarks-selftest.log                src/auto/benchmarks(104s)             OK
+Finished src/auto/benchmarks [#theories: 1]                           (182.290s)
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/auto/examples [22 Nov, 11:28:13]
+[0mScanned 28 directories
+Building 6 theory files
+Starting work on clasetExamplesTheory
+Starting work on blastExamplesTheory
+Starting work on clasimpExamplesTheory
+Starting work on classicalExamplesTheory
+Starting work on linarithExamplesTheory
+classicalExamplesTheory                                     (1s)   [1/6]     OK
+blastExamplesTheory                                         (3s)   [2/6]     OK
+clasimpExamplesTheory                                       (3s)   [3/6]     OK
+clasetExamplesTheory                                        (4s)   [4/6]     OK
+Starting work on aesopExamplesTheory
+linarithExamplesTheory                                      (6s)   [5/6]     OK
+aesopExamplesTheory                                         (4s)   [6/6]     OK
+Uploading files to /home/lukasz/work/HOL/worktrees/lsw-base/sigobj
+[1mBuilding directory src/auto/rules/theory_tests [22 Nov, 11:28:23]
+[0mScanned 2 directories
+Building 13 theory files
+Starting work on batchAddBaseTheory
+Starting work on declATheory
+Starting work on diamondRootTheory
+Starting work on reloadBaseTheory
+Starting work on specReloadBaseTheory
+Starting work on tyinfoDelBaseTheory
+batchAddBaseTheory                                          (0s)  [1/13]     OK
+Starting work on batchAddChildTheory
+declATheory                                                 (0s)  [2/13]     OK
+reloadBaseTheory                                            (0s)  [3/13]     OK
+Starting work on declBTheory
+Starting work on reload-check
+Starting work on state-replay-check
+diamondRootTheory                                           (0s)  [4/13]     OK
+specReloadBaseTheory                                        (0s)  [5/13]     OK
+tyinfoDelBaseTheory                                         (0s)  [6/13]     OK
+Starting work on diamondAddTheory
+Starting work on diamondRemoveTheory
+Starting work on specReloadChildTheory
+Starting work on tyinfoDelChildTheory
+reload-check                                                (0s)             OK
+state-replay-check                                          (0s)             OK
+batchAddChildTheory                                         (0s)  [7/13]     OK
+declBTheory                                                 (0s)  [8/13]     OK
+diamondAddTheory                                            (0s)  [9/13]     OK
+specReloadChildTheory                                       (0s) [10/13]     OK
+diamondRemoveTheory                                         (0s) [11/13]     OK
+tyinfoDelChildTheory                                        (0s) [12/13]     OK
+Starting work on diamondChildTheory
+diamondChildTheory                                          (0s) [13/13]     OK
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/src/auto/rules/theory_tests built successfully.
+[1mBuilding directory src/auto/linarith/theory_tests [22 Nov, 11:28:26]
+[0mScanned 6 directories
+Building 6 theory files
+Starting work on linarithDiamondRootTheory
+Starting work on linarithRoundTripBaseTheory
+linarithDiamondRootTheory                                  (12s)   [1/6]     OK
+linarithRoundTripBaseTheory                                (12s)   [2/6]     OK
+Starting work on linarithDiamondAddTheory
+Starting work on linarithDiamondRemoveTheory
+Starting work on linarithRoundTripChildTheory
+linarithRoundTripChildTheory                               (12s)   [3/6]     OK
+linarithDiamondAddTheory                                   (12s)   [4/6]     OK
+linarithDiamondRemoveTheory                                (12s)   [5/6]     OK
+Starting work on linarithDiamondChildTheory
+linarithDiamondChildTheory                                 (12s)   [6/6]     OK
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/src/auto/linarith/theory_tests built successfully.
+[1mBuilding directory src/auto/clasimp/theory_tests [22 Nov, 11:29:11]
+[0mScanned 9 directories
+Building 16 theory files
+Starting work on iffBatchTheory
+Starting work on iffBottomUpTheory
+Starting work on iffDiamondRootTheory
+Starting work on iffRoundTripBaseTheory
+Starting work on iffWithinRemoveTheory
+Starting work on splitAttrTheory
+Starting work on splitIntegrationTheory
+Starting work on transportPersistentBaseTheory
+splitAttrTheory                                             (7s)  [1/16]     OK
+splitIntegrationTheory                                      (9s)  [2/16]     OK
+iffBatchTheory                                             (14s)  [3/16]     OK
+Starting work on iffBatchChildTheory
+iffDiamondRootTheory                                       (14s)  [4/16]     OK
+Starting work on iffDiamondAddTheory
+Starting work on iffDiamondRemoveTheory
+transportPersistentBaseTheory                              (14s)  [5/16]     OK
+Starting work on transportPersistentChildTheory
+iffBottomUpTheory                                          (15s)  [6/16]     OK
+Starting work on iffBottomUpChildTheory
+iffRoundTripBaseTheory                                     (15s)  [7/16]     OK
+iffWithinRemoveTheory                                      (15s)  [8/16]     OK
+Starting work on iffRoundTripChildTheory
+Starting work on iffWithinRemoveChildTheory
+iffDiamondRemoveTheory                                     (14s)  [9/16]     OK
+iffBatchChildTheory                                        (14s) [10/16]     OK
+transportPersistentChildTheory                             (14s) [11/16]     OK
+iffDiamondAddTheory                                        (14s) [12/16]     OK
+Starting work on iffDiamondChildTheory
+iffRoundTripChildTheory                                    (14s) [13/16]     OK
+iffWithinRemoveChildTheory                                 (14s) [14/16]     OK
+iffBottomUpChildTheory                                     (15s) [15/16]     OK
+iffDiamondChildTheory                                      (14s) [16/16]     OK
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/src/auto/clasimp/theory_tests built successfully.
+[1mBuilding directory src/auto/aesop/theory_tests [22 Nov, 11:30:03]
+[0mScanned 10 directories
+Building 2 theory files
+Starting work on aesopSimpRoundTripBaseTheory
+aesopSimpRoundTripBaseTheory                               (14s)   [1/2]     OK
+Starting work on aesopSimpRoundTripChildTheory
+aesopSimpRoundTripChildTheory                              (14s)   [2/2]     OK
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/src/auto/aesop/theory_tests built successfully.
+[1mBuilding directory src/auto/seeds/theory_tests [22 Nov, 11:30:37]
+[0mScanned 31 directories
+Building 5 theory files
+Starting work on seedChildTheory
+Starting work on seedDiamondLeftTheory
+Starting work on seedDiamondRightTheory
+Starting work on seedUmbrellaChildTheory
+seedDiamondLeftTheory                                       (0s)   [1/5]     OK
+seedDiamondRightTheory                                      (0s)   [2/5]     OK
+Starting work on seedDiamondChildTheory
+seedUmbrellaChildTheory                                     (1s)   [3/5]     OK
+seedChildTheory                                             (3s)   [4/5]     OK
+seedDiamondChildTheory                                      (3s)   [5/5]     OK
+Self-test directory /home/lukasz/work/HOL/worktrees/lsw-base/src/auto/seeds/theory_tests built successfully.
+Skipping help documentation build (--no-helpdocs).
+
+Hol built successfully.
+base exit=0

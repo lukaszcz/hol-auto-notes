@@ -1,0 +1,3 @@
+INCLUDES = /home/lukasz/dev/HOL/worktrees/isabelle-tactics/src/auto/clasimp /home/lukasz/dev/HOL/worktrees/isabelle-tactics/src/auto/aesop
+selftest.exe: selftest.uo
+	$(HOLMOSMLC) -o $@ $<

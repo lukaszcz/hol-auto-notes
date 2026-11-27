@@ -1,0 +1,159 @@
+<<HOL message: Created theory "clasimpHookSelftest">>
+Saved theorem _______ "datatype_clasimp_hook_after_load"
+Saved theorem _______ "clasimp_hook_after_load_11"
+Saved theorem _______ "clasimp_hook_after_load_nchotomy"
+Saved theorem _______ "clasimp_hook_after_load_Axiom"
+Saved theorem _______ "clasimp_hook_after_load_induction"
+Saved theorem _______ "clasimp_hook_after_load_case_cong"
+Saved theorem _______ "clasimp_hook_after_load_case_eq"
+<<HOL message: Defined type: "clasimp_hook_after_load">>
+safe solver accepts an alpha-matching assumption ...                         OK
+safe solver proves an alpha-reflexive equality ...                           OK
+safe solver proves truth ...                                                 OK
+safe solver closes from a false assumption ...                               OK
+safe solver does not instantiate an existential witness ...                  OK
+clasimpset fixes conditional-rewrite depth at forty ...                      OK
+clasimpset carries the splitter ...                                          OK
+clasimpset cache recomputes around a simpset update ...                      OK
+a conditional recursion unfolds once, not forever ...                        OK
+weakening reports a simpset with no conditional congruence ...               OK
+asm_full_simp uses later assumptions mutually ...                            OK
+asm_full_simp closes a three-assumption mutual chain ...                     OK
+asm_full_simp simplifies an antecedent with the ones after it ...            OK
+the ambient simplifier alone leaves that goal standing ...                   OK
+asm_full_simp simplifies a bounded body with its bound in context ...        OK
+without the congruence fragment that equivalence stands ...                  OK
+the bound of a bounded existential is still rewritten ...                    OK
+iff decision tree: iff-unconditional ...                                     OK
+iff decision tree: iff-conditional ...                                       OK
+iff decision tree: neg-unconditional ...                                     OK
+iff decision tree: neg-conditional ...                                       OK
+iff decision tree: plain-unconditional ...                                   OK
+iff decision tree: plain-conditional ...                                     OK
+iff settype and attribute are registered without collision ...               OK
+Theorem [iff] immediately updates and remove_iff retracts both stores ...    Saved theorem _______ "clasimp_iff_attribute_test"
+OK
+a rejected remove_iff leaves a colliding claset rule installed ...           OK
+remove_iff rejects an unresolvable name before recording a delta ...         OK
+a derived iff rule duplicating an installed one is kept, unannounced ...     OK
+Theorem [iff_bottom_up] immediately updates and remove_iff_bottom_up retr ...Saved theorem _______ "clasimp_bottom_up_attribute_test"
+OK
+an [iff_bottom_up] rewrite waits for a rule about the subject ...            Saved theorem _______ "clasimp_bottom_up_masked"
+Saved theorem _______ "clasimp_bottom_up_as_iff"
+OK
+an [iff_bottom_up] rewrite reduces a subject no rule addresses ...           Saved theorem _______ "clasimp_bottom_up_bare"
+OK
+a rewrite installed for one invocation waits the same way ...                OK
+a rewrite installed for one invocation reduces a bare subject ...            OK
+a [simp_bottom_up] rewrite waits for a rule about the subject ...            Saved theorem _______ "clasimp_simp_bottom_up_masked"
+Saved theorem _______ "clasimp_simp_bottom_up_bare"
+OK
+Theorem [simp_bottom_up] declares no claset rule and remove_simp_bottom_u ...Saved theorem _______ "clasimp_simp_bottom_up_attribute_test"
+OK
+a bottom-up rewrite is matched as a higher-order pattern ...                 OK
+constructor intro arrives through the post-load TypeBase hook ...            OK
+constructor intro arrives through the TypeBase catch-up sweep ...            OK
+constructor intros do not duplicate Phase 0 injectivity seeds ...            OK
+classical search cannot prove constructor equality without the intro ...     OK
+classical search proves constructor equality with the new intro ...          OK
+the base claset proves constructor equality with its safe intro ...          OK
+argument processor routes every claset theorem marker ...                    OK
+argument processor consumes Del in the claset partition ...                  OK
+Simp marker adds its theorem to the invocation simpset ...                   OK
+a simp argument no rewrite of which can fire reaches the search ...          OK
+the goal that argument closes is not closed without it ...                   OK
+a condition variable the left-hand side leaves open is read off an assump ...OK
+the goal those arguments close is not closed without them ...                OK
+a witness the simpset has miniscoped out of reach is still read off an as ...Saved theorem _______ "clasimp_pull_supplied"
+OK
+the goal that argument closes is not closed without it ...                   Saved theorem _______ "clasimp_pull_bare"
+OK
+a supplied implication shortens the search it is given to ...                OK
+argument processor preserves every generic simp control ...                  OK
+Once reaches the simp argument list without being unwrapped ...              OK
+plain theorems are inserted before the clasimp script ...                    OK
+a supplied implication reaches the script as a rule instead ...              OK
+Iff marker is temporary and solves through a clasimp tactic ...              OK
+argument processor honors Abbr before partitioning ...                       OK
+add_simp_wrapper reaches the FAST unsafe rung ...                            OK
+add_simp_wrapper reaches the bounded depth rung ...                          OK
+add_safe_simp_wrapper reaches the SAFE rung ...                              OK
+add_safe_simp_wrapper reaches the CLARIFY rung ...                           OK
+add_simp_wrapper passes controls to its embedded simp step ...               <<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: clasimpSelftest.wrapper_control>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: clasimpSelftest.wrapper_control>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: clasimpSelftest.wrapper_spare>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: clasimpSelftest.wrapper_spare>>
+OK
+re-adding a simp wrapper overwrites its named slot ...                       OK
+safe simp wrapper preserves rigid engine metavariables ...                   OK
+FASTFORCE_TAC solves logical and set/list/option batteries ...               OK
+SLOWSIMP_TAC solves logical and set/list/option batteries ...                OK
+BESTSIMP_TAC solves logical and set/list/option batteries ...                OK
+FORCE_TAC restores a beta-normalized target ...                              OK
+AUTO_TAC restores an eta-normalized target ...                               OK
+the clasimpset matches a rule across an eta step ...                         OK
+the clasimpset matches a rule across a numeral and SUC ...                   OK
+AUTO and FORCE normalize nested function equality once ...                   OK
+CS_FASTFORCE_TAC uses the supplied claset and simpset ...                    OK
+CS_SLOWSIMP_TAC uses the supplied claset and simpset ...                     OK
+CS_BESTSIMP_TAC uses the supplied claset and simpset ...                     OK
+FASTFORCE_TAC fails instead of returning an open residue ...                 OK
+SLOWSIMP_TAC fails instead of returning an open residue ...                  OK
+BESTSIMP_TAC fails instead of returning an open residue ...                  OK
+CS_FASTFORCE_TAC fails instead of returning an open residue ...              OK
+CS_SLOWSIMP_TAC fails instead of returning an open residue ...               OK
+CS_BESTSIMP_TAC fails instead of returning an open residue ...               OK
+CLARSIMP_TAC returns an exact non-closing residue ...                        OK
+CS_CLARSIMP_TAC uses the supplied claset and simpset ...                     OK
+CLARSIMP_TAC accepts simplification-only progress ...                        OK
+CLARSIMP_TAC solves set/list/option simplification goals ...                 OK
+CLARSIMP_TAC fails exactly when its script changes nothing ...               OK
+CS_CLARSIMP_TAC fails exactly when its script changes nothing ...            OK
+CLARSIMP_TAC still splits a conditional assumption ...                       OK
+AUTO_TAC solves translated auto regressions and HOL4 goals ...               OK
+AUTO_TAC commutes an assumption at the redex its condition pins ...          OK
+AUTO_TAC leaves a commuting assumption alone with nothing to pin it ...      OK
+AUTO_TAC discharges a linear-arithmetic rewrite condition ...                OK
+AUTO_TAC reads [arith] facts dynamically and leaves the set clean ...        OK
+the simpset decides an arithmetic atom rewriting leaves standing ...         OK
+the simpset gives two spellings of a sum one normal form ...                 OK
+CS_AUTO_TAC uses the supplied claset and simpset ...                         OK
+AUTO_DEPTH_TAC accepts explicit blast and depth bounds ...                   OK
+AUTO_TAC returns an exact non-closing residue ...                            OK
+AUTO_TAC fails exactly when its script changes nothing ...                   OK
+CS_AUTO_TAC fails exactly when its script changes nothing ...                OK
+AUTO_TAC residues are idempotent without blast instantiations ...            OK
+AUTO_TAC splits if where srw_ss simplification does not ...                  OK
+AUTO_TAC splits datatype cases where srw_ss does not ...                     OK
+FORCE_TAC solves translated force regressions and HOL4 goals ...             OK
+CS_FORCE_TAC uses the supplied claset and simpset ...                        OK
+FORCE_TAC and CS_FORCE_TAC fail unless they close the goal ...               OK
+FORCE synthesizes a complement witness ...                                   OK
+FORCE synthesizes a option case witness ...                                  OK
+FORCE closes a partial-map goal its tableau leg does not return on ...       OK
+staged AUTO and FORCE bypass irrelevant satisfiable branches ...             OK
+AUTO_TAC arguments are temporary and leave no state behind ...               OK
+safe simplification does not undo the cascade's negation step ...            OK
+AUTO_TAC chains a step in an order the goal supplies ...                     OK
+a conditional rewrite's order premise is discharged ...                      OK
+a fact reaches the goal its own spelling misses ...                          OK
+naming an abstraction lets a fact instantiate a function variable ...        OK
+the lifting step refuses a goal with no argument abstraction ...             OK
+the layer does not renest an append the way HOL4 does ...                    OK
+an equation with nothing to cancel is left as it stands ...                  OK
+two equations are still matched up by their last element ...                 OK
+what cancelling leaves is spelled the way the source states it ...           OK
+an equivalence between two permutations of one statement closes ...          OK
+an equivalence that is not a permutation is left alone ...                   OK
+a negated existential premise reads as an implication ...                    OK
+a side condition is discharged from a negated existential ...                OK
+a context equation refines a term the ambient rule would collapse ...        OK
+a supplied rewrite refines a subterm the ambient rule would swallow ...      OK
+a context equation that reproduces itself does not rewrite forever ...       OK
+an equation between functions meets the applied law that settles it ...      OK
+the equation is found under the quantifiers the goal carries ...             OK
+an equation between sets meets the rules stated on membership ...            OK
+the search tactics reach the membership reading as well ...                  OK
+an equation between predicates keeps the reading its context has ...         OK
+a supplied rewrite decides the reading of an equation ...                    OK
+a predicate short of an argument is read applied, not as a set ...           OK

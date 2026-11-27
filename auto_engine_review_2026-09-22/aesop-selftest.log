@@ -1,0 +1,129 @@
+<<HOL message: Initialising SRW simpset ... done>>
+aesop_simp settype and attribute are registered without collision ...        OK
+aesop trace is registered at levels one through three ...                    OK
+aesop simpset fixes conditional-rewrite depth at forty ...                   OK
+aesop simpset uses the clasimp safe solver stack ...                         OK
+aesop simpset cache derives from srw_ss updates ...                          OK
+<<HOL message: Created theory "aesopSelftest">>
+aesop_simp additions mark the derived simpset cache stale ...                OK
+aesop simpset leaves conditional splitting to safe rules ...                 OK
+aesop closers are safe and ordered assumption before contradiction ...       OK
+aesop claset assembly defaults unsafe rules to fifty percent ...             OK
+aesop unsafe order merges tactic rules by declared percentage ...            OK
+aesop safe-order scaffold locks closers safe0 and safep slots ...            OK
+aesop assembly uses plain elim and make-elim dest without variants ...       OK
+aesop apply builder makes one engine step with its supplied phase ...        OK
+aesop constructors builder is multi-step and unsafe by default ...           OK
+aesop simp builder is the built-in penalty-zero rendered rule ...            OK
+aesop forward is all-immediate and retains matched assumptions ...           OK
+aesop forward preserves a conjunctive first premise ...                      OK
+aesop forward keeps a non-immediate suffix in the new hypothesis ...         OK
+aesop forward records a replayable non-consuming transition ...              OK
+aesop forward duplicate check instantiates before alpha comparison ...       OK
+aesop claset assembly puts forward declarations in their phases ...          OK
+aesop cases consumes its major assumption and honours patterns ...           OK
+aesop TypeBase cases builder constructs a changing rendered rule ...         OK
+aesop tactic builder rejects no-op results and applies indexes ...           OK
+aesop tactic registry retains rules and applies its index ...                OK
+aesop scoped registration unwinds on return and on exception ...             OK
+aesop split builders change conclusions and assumptions ...                  OK
+aesop split builders occupy conclusion before assumption slots ...           OK
+aesop norm orders penalties and restarts after every success ...             OK
+aesop norm runs a negative user rule before penalty-zero simp ...            OK
+aesop norm built-ins have their documented penalty-zero order ...            OK
+aesop norm declarations are Match-mode apply rules with penalties ...        OK
+aesop norm introduces assumptions and universals before simp ...             OK
+aesop norm hypothesis substitution eliminates variables ...                  OK
+aesop norm simp uses assumptions unless NoAsms disables them ...             OK
+aesop norm dynamically rejects applications with two subgoals ...            OK
+aesop norm dynamically rejects multiple application alternatives ...         OK
+aesop norm dynamically rejects metavariable-binding applications ...         OK
+aesop norm iteration bound is clean and installs no partial chain ...        OK
+aesop tree priorities multiply in the log domain ...                         OK
+aesop tree queue uses FIFO order for equal priorities ...                    OK
+aesop tree queue pops higher log priorities first ...                        OK
+aesop tree proved states wait for every independent cluster ...              OK
+aesop tree proved states cascade from clusters to the root ...               OK
+aesop tree rapps stick when any child cluster sticks ...                     OK
+aesop tree stuck states cascade and make descendants irrelevant ...          OK
+aesop goals stick only after every search phase is exhausted ...             OK
+aesop tree clusters close transitive metavariable overlap ...                OK
+aesop proof lazily removes every kind of irrelevant queued node ...          OK
+aesop coupled clusters ignore a member that assigns nothing ...              OK
+aesop coupled clusters close through the copy of every sibling ...           OK
+aesop copy-derived goals require their proved support path ...               OK
+aesop copy-support selection backtracks across obligations ...               OK
+aesop clusters stick only after every coupled goal sticks ...                OK
+aesop goal dependencies follow term and type binding residues ...            OK
+aesop rapps cache created records and parent-to-child assignments ...        OK
+aesop copying instantiates coupled siblings without their subtrees ...       OK
+aesop copying identifies a metavariable respelt by a type binding ...        OK
+aesop copying follows transitive G1-G2-G3 coupling ...                       OK
+aesop copying suppresses duplicate copies of one original ...                OK
+aesop dropped metas copy related goals without synthesis subgoals ...        OK
+aesop safe search uses Match mode and commits the first rule ...             OK
+aesop safe search dynamically rejects multi-rule alternatives ...            OK
+aesop safe search postpones assumption close that assigns a meta ...         OK
+aesop installed safe result drops earlier postponed results ...              OK
+aesop safe search prevents repeated forward hypotheses ...                   OK
+aesop safe search installs every forward conclusion in one branch ...        OK
+aesop safe saturation returns the exact normalised frontier ...              OK
+aesop search defaults bound rapps and depth ...                              OK
+aesop unsafe multi-rules install every alternative as sibling rapps ...      OK
+aesop re-offers postponed safe results as ninety-percent rapps ...           OK
+aesop proves a transitivity chain through both witness choices ...           OK
+aesop extracts copied transitivity branches positionally ...                 OK
+aesop replays each norm chain before its winning rapp ...                    OK
+aesop replays recorded rendered-tactic actions exactly ...                   OK
+aesop grounds a dropped witness to ARB and verifies it kernel-side ...       OK
+aesop treats conflicting winning stores as a hard replay error ...           OK
+aesop replay diagnostics never reinterpret an interrupt ...                  OK
+aesop max_rapps stops cleanly on the failure path ...                        OK
+aesop skips over-budget unsafe rules and keeps searching ...                 OK
+aesop max_rapps prevents committed safe applications ...                     OK
+aesop max_depth exhausts only the offending branch and fails cleanly ...     OK
+aesop failure completes and reports the exhaustive safe goals ...            OK
+aesop failure defers its safe-goal report until applied ...                  OK
+aesop trace levels report outcomes expansions and full nodes ...             OK
+aesopLib exposes the search defaults and TypeBase cases builder ...          OK
+AESOP_TAC has close-or-fail semantics ...                                    OK
+AESOP_TAC closes a goal whose assumption the caller posed contracted ...     OK
+AESOP_SAFE_TAC counts fact insertion as progress and retains facts ...       OK
+AESOP_SAFE_TAC fails when insertion and safe search change nothing ...       OK
+AESOP_SAFE_TAC consumes claset markers and returns exact residues ...        OK
+AESOP_SAFE_TAC consumes Norm markers through the norm builder ...            OK
+AESOP_TAC consumes unsafe Forward markers ...                                OK
+AESOP_SAFE_TAC consumes SForward markers ...                                 OK
+AESOP_TAC installs Simp arguments in the invocation simpset ...              OK
+AESOP_TAC installs Iff arguments as rules and rewrites ...                   OK
+AESOP_SAFE_TAC forwards generic simplifier controls ...                      OK
+CS_AESOP_TAC uses its explicit claset and simpset ...                        OK
+CS_AESOP_SAFE_TAC saturates its explicit safe context ...                    OK
+AESOP_TAC proves a goal whose coupling metavariable is respelt ...           OK
+aesop invocation arguments do not leak into the global claset ...            OK
+AESOP_TAC listTheory strength smoke: append ...                              OK
+AESOP_TAC listTheory strength smoke: length ...                              OK
+AESOP_TAC listTheory strength smoke: reverse ...                             OK
+AESOP_TAC listTheory strength smoke: membership ...                          OK
+AESOP_TAC Pelletier 1 propositional smoke ...                                OK
+AESOP_TAC Pelletier 2 propositional smoke ...                                OK
+AESOP_TAC Pelletier 4 propositional smoke ...                                OK
+AESOP_TAC Pelletier 5 propositional smoke ...                                OK
+AESOP_TAC Pelletier 8 propositional smoke ...                                OK
+AESOP_TAC Pelletier 30 proves no cluster it cannot extract ...               OK
+AESOP_TAC Pelletier 31 proves no cluster it cannot extract ...               OK
+AESOP_TAC Pelletier 30 grounds assigned wrapper markers in replay ...        OK
+AESOP_TAC Pelletier 31 reports no proof instead of an engine bug ...         OK
+AESOP_SAFE_TAC returns the exact implication-conjunction frontier ...        OK
+AESOP_SAFE_TAC returns the exact safe disjunction frontier ...               OK
+augment_aesop wires session-only tactics into public search ...              OK
+the aesop simpset matches a rule across an eta step ...                      OK
+AESOP_TAC discharges a linear-arithmetic rewrite condition ...               OK
+AESOP_TAC reads [arith] facts dynamically and leaves the set clean ...       OK
+aesop simpset does not inherit unsafe solvers from srw_ss ...                OK
+AESOP_TAC reads the aesop simpset where it is applied ...                    OK
+AESOP_SAFE_TAC reads the claset where it is applied ...                      OK
+augment_aesop_rule installs a built cases rule into public search ...        OK
+augment_aesop_rule refuses rules the tactic registry cannot hold ...         OK
+aesop search charges the shared work meter ...                               OK
+aesop selftest registrations leave the session registry empty ...            OK

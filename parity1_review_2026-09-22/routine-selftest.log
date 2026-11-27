@@ -1,0 +1,250 @@
+/home/lukasz/dev/HOL/worktrees/isabelle-tactics/examples/algebra/ring/ringLib.sml:291: warning: (^) has infix status but was not preceded by op.
+/home/lukasz/dev/HOL/worktrees/isabelle-tactics/examples/algebra/ring/ringLib.sml:411: warning: (^) has infix status but was not preceded by op.
+/home/lukasz/dev/HOL/worktrees/isabelle-tactics/examples/algebra/ring/ringLib.sml:149: warning: Pattern is not exhaustive.
+Found near
+  val
+     ([pth_eq, pth_asm, ...], pth_mul) =
+        splitlist CONJ_PAIR (MATCH_MP RING_MONOMORPHIC_IMAGE_RULE_THM hth)
+     and
+     htm = rand (concl hth)
+a runaway computation is cut off at its budget ...                           OK
+benchmark harness records a mapped-tactic success ...                        OK
+the time reported for a goal is not the time spent preparing it ...          OK
+benchmark harness enforces a zero time budget ...                            OK
+benchmark harness accepts exact solved and shortfall sets ...                <<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: pred_setAutoSeed$UNIV_NOT_EMPTY_AUTO.__clasimp_iff_elim>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: pred_setAutoSeed$NOT_IN_EMPTY_AUTO.__clasimp_iff_elim>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: arithmeticAutoSeed$LESS_REFL_AUTO.__clasimp_iff_elim>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: arithmeticAutoSeed$NOT_LESS_0_AUTO.__clasimp_iff_elim>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_min_bool_distinct_sym_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_min_bool_distinct_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_cv_cv_distinct_sym_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_cv_cv_distinct_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_list_list_distinct_sym_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_list_list_distinct_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_num_num_distinct_sym_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_num_num_distinct_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_option_option_distinct_sym_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_option_option_distinct_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_ternaryComparisons_ordering_distinct_sym_2>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_ternaryComparisons_ordering_distinct_2>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_ternaryComparisons_ordering_distinct_sym_1>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_ternaryComparisons_ordering_distinct_1>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_ternaryComparisons_ordering_distinct_sym_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_ternaryComparisons_ordering_distinct_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_sum_sum_distinct_sym_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_sum_sum_distinct_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: finite_mapAutoSeed$OPTION_DOMAIN_NEQ_NONE_CONJ_AUTO.__clasimp_iff_intro>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: finite_mapAutoSeed$OPTION_DOMAIN_NEQ_NONE_CONJ_AUTO.__clasimp_iff_dest>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: pred_setAutoSeed$UNIV_NOT_EMPTY_AUTO.__clasimp_iff_elim>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: pred_setAutoSeed$NOT_IN_EMPTY_AUTO.__clasimp_iff_elim>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: arithmeticAutoSeed$LESS_REFL_AUTO.__clasimp_iff_elim>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: arithmeticAutoSeed$NOT_LESS_0_AUTO.__clasimp_iff_elim>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_min_bool_distinct_sym_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_min_bool_distinct_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_cv_cv_distinct_sym_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_cv_cv_distinct_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_list_list_distinct_sym_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_list_list_distinct_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_num_num_distinct_sym_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_num_num_distinct_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_option_option_distinct_sym_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_option_option_distinct_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_ternaryComparisons_ordering_distinct_sym_2>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_ternaryComparisons_ordering_distinct_2>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_ternaryComparisons_ordering_distinct_sym_1>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_ternaryComparisons_ordering_distinct_1>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_ternaryComparisons_ordering_distinct_sym_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_ternaryComparisons_ordering_distinct_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_sum_sum_distinct_sym_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: __claset_tyinfo_sum_sum_distinct_0>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: finite_mapAutoSeed$OPTION_DOMAIN_NEQ_NONE_CONJ_AUTO.__clasimp_iff_intro>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: finite_mapAutoSeed$OPTION_DOMAIN_NEQ_NONE_CONJ_AUTO.__clasimp_iff_dest>>
+OK
+an unrestricted corpus run keeps every goal of the family ...                OK
+a shortfalls-only run keeps the goals with a record and no others ...        OK
+a named-goal restriction selects within its own family ...                   OK
+a named-goal restriction leaves another family whole ...                     OK
+benchmark accounting rejects a newly solved registered shortfall ...         OK
+benchmark accounting rejects an unregistered failure ...                     OK
+benchmark accounting accepts a goal-free translation gap ...                 OK
+benchmark accounting rejects a goal-free non-translation gap ...             OK
+benchmark accounting rejects aconv corpus duplicates ...                     OK
+self-analogue exclusion removes every aconv claset copy ...                  OK
+level-2 battery outcomes are recorded but not gated ...                      OK
+an empty exclusion list cannot admit the measured theorem ...                OK
+a definition label cannot admit the measured theorem ...                     OK
+a goal-as-truth wrapper cannot admit the measured theorem ...                OK
+a supplied rule is offered across the ambient correspondence ...             OK
+the crossed rule is what closes a goal on the far side ...                   OK
+raw validation rejects a direct measured theorem with diagnostics ...        OK
+raw validation rejects a truth-wrapped measured theorem ...                  OK
+raw validation rejects an implication with the measured conclusion ...       OK
+raw validation rejects a theorem falsely labelled as a definition ...        OK
+raw validation descends through Then recipes ...                             OK
+raw validation descends through AllGoals recipes ...                         OK
+preparation rejects rather than deleting a forbidden raw argument ...        OK
+recipe-local schemas still close non-analogue instances ...                  OK
+recipe-local fact closes a goal that bare safe leaves ...                    OK
+recipe-local safe introduction closes a goal when omitted does not ...       OK
+classical recipe phases ignore simpset-only arguments ...                    OK
+recipe compilation does not mutate the persistent tactic context ...         OK
+Then continues only the first residual goal ...                              OK
+AllGoals continues every residual goal ...                                   OK
+every remaining recipe constructor has a stable diagnostic ...               OK
+every translated definition has a mined introduction ...                     OK
+the ambient set is a proper part of the definitions ...                       [ambient 56 of 106] OK
+the ambient set reaches a simp method and stops at the line ...              OK
+the ambient set carries a function's equations ...                           OK
+a declared result is read through the ambient aliases ...                    OK
+the ambient set takes an index through a zip ...                             OK
+the ambient set reads a value out of the right-hand map ...                  OK
+the ambient claset takes a map sum apart under a witness ...                 OK
+the ambient context stops at the goal's place in the theory order ...        OK
+a rule out of scope where the goal sits does not reach it ...                OK
+an ambient [iff] reaches a method that reads no simpset ...                  OK
+a set operation the goal does not state survives the blast pre-pass ...      OK
+the tableau alone leaves the blast gate goal open ...                        OK
+the simpset alone closes the blast gate goal ...                             OK
+a blast recipe does not simplify for a rule it was handed ...                OK
+a blast recipe still simplifies for an unfolding ...                         OK
+a supplied rule goes through the blast pre-pass with the goal ...            OK
+a hypothesis the search substitutes survives the blast pre-pass ...          OK
+A1 catches a supplied theorem that is the goal with a flipped iff ...        OK
+A1 catches a supplied theorem that is the goal reordered ...                 OK
+A1 leaves a supplied theorem that states something else alone ...            OK
+A1 catches a supplied theorem that is a goal carrying premises ...           OK
+A1 leaves a theorem whose premise the goal does not carry alone ...          OK
+A1 catches a conjunct of a supplied theorem that is the goal ...             OK
+A1 leaves a conjunctive theorem no conjunct of which is the goal ...         OK
+A1 catches a theorem that quantifies again after its premise ...             OK
+A1 leaves such a theorem alone where the conclusion is not the goal ...      OK
+A1 reads past the two spellings of a predecessor ...                         OK
+A1 leaves a predecessor statement that is not the goal alone ...             OK
+A1 catches a goal-as-truth wrapper through the cheap pre-filter ...          OK
+A1 catches a supplied theorem behind a dischargeable hypothesis ...          OK
+A1 does not call an unrelated supplied theorem recognition ...               OK
+A1 does not credit a theorem for a goal the ambient route closes ...         OK
+A1 catches an ambient rule that is the goal under its wrapper ...            OK
+A1 leaves an ambient rule about the same constant alone ...                  OK
+A1 does not read a wrapper definition as stating the goal ...                OK
+A1 does not read a type-bijection characterisation as an unfolding ...       OK
+the ambient sweep collects the definitions the goal's wrapper needs ...      OK
+A1 reports an ambient rule that states the goal ...                          OK
+A2 rejects a translation lemma the Isabelle method never names ...           OK
+A2 accepts a translation lemma named modulo a documented suffix ...          OK
+A2 accepts a registered definition of a constant of the goal ...             OK
+A2 ignores arguments that are not translation lemmas ...                     OK
+A3 classifies Isabelle methods by their head ...                             OK
+A3 reports a search-method goal closed with no search work ...               OK
+A3 accepts a search-method goal that the engine actually searched ...        OK
+A3 leaves goals whose method is not a search method alone ...                OK
+A4 reports a translation lemma used by one goal that never names it ...      OK
+A4 leaves a translation lemma shared by two goals alone ...                  OK
+A5 reports every goal-shaped display alias ...                               OK
+A5 leaves an Isabelle attribute rendering alone ...                          OK
+A5 reports a display name mapped to a different theorem ...                  OK
+A6 signatures ignore bound variable names ...                                OK
+A6 signatures separate different statements ...                              OK
+the parser reads a bare method ...                                           OK
+the parser reads simp add: and its one-token spelling alike ...              OK
+the parser separates safe and unsafe rule modifiers ...                      OK
+the parser keeps deletions and additions apart ...                           OK
+simp flip: reads its names right to left ...                                 OK
+the parser attaches an attribute to the name it qualifies ...                OK
+the parser keeps a quoted term inside its attribute ...                      OK
+the parser reads using premises ...                                          OK
+a citation resolved against the assumptions is supplied at their instance ...OK
+a citation no assumption of the goal matches is an error ...                 OK
+the parser reads unfolding names ...                                         OK
+the parser reads a terminal method after the first ...                       OK
+the parser reads the + repetition combinator ...                             OK
++ survives the render round trip ...                                         OK
+a repeated method becomes a repeated recipe ...                              OK
+the parser reads an unkeyed fact list ...                                    OK
+the parser reads an indexed fact name ...                                    OK
+the parser drops an Isabelle comment ...                                     OK
+add: is a simpset entry for every method that spells it ...                  OK
+an uncovered method string is an error, not a bare tactic ...                OK
+rendering a parsed method is idempotent ...                                  OK
+every Isabelle method string in the corpus parses ...                        OK
+the name table covers every name the corpus cites ...                        OK
+only the documented citations resolve as engine-native ...                   OK
+a declared result that states a corpus goal is withheld there ...            OK
+no corpus goal identifier appears in the name table ...                      OK
+the name table carries no entry the corpus does not cite ...                 OK
+the name table answers each citation once ...                                OK
+every deferred citation is one the name table answers ...                    OK
+a deferred citation reaches its goal deferred ...                            OK
+the decomposition citation resolves to the equivalence ...                   OK
+a library result reaches the translated walk ...                             OK
+the symmetry citation resolves to the implication ...                        OK
+the source's stopped walk reads its head as the library's ...                OK
+an instantiating citation resolves to the instance it names ...              OK
+the dispatcher covers every method head the corpus uses ...                  OK
+a non-arithmetic method ignores the goal it is shown ...                     OK
+algebra picks its instances from the goal's carrier ...                      OK
+algebra offers the ring normaliser before the ideal procedure ...            OK
+an integer algebra method derives an Otherwise chain ...                     OK
+the second alternative closes what the first declines ...                    2 basis elements and 0 critical pairs
+1 basis elements and 0 critical pairs
+Translating certificate to HOL inferences
+OK
+an uncovered Isabelle method is an error, not a default tactic ...           OK
+every translated goal runs the recipe its source method denotes ...          OK
+a translated goal cannot be given a named tactic ...                         OK
+only the HOL4 regression goals lack an Isabelle method ...                   OK
+every recipe split rule is one the splitter applies ...                      OK
+no benchmark recipe supplies its measured theorem ...                        OK
+every corpus rule argument is installable in its declared role ...           OK
+absolute recurrence uses the deterministic pruned split tree ...             OK
+interleaved sign splitting rejects a satisfiable sign system ...             OK
+a rewrite the method named decides the reading of an equation ...            OK
+the pair rule is withheld from a goal with no pair in it ...                 OK
+mapped BLAST distributes BIGINTER over pointwise intersection ...            OK
+predicate abstraction handles a non-numeric datatype ...                     OK
+predicate abstraction instantiates a closure set comprehension ...           OK
+lfp witness rejects an antitone complement transformer ...                   OK
+predicate abstraction rejects an unsupported open pattern ...                OK
+predicate abstraction rejects a scope-escaping candidate ...                 OK
+predicate abstraction fairly tries competing set assumptions ...             OK
+source sorted_wrt is stronger than adjacent SORTED without transitivity ...  OK
+source fold is not HOL4 FOLDR ...                                            OK
+the extract definition walks a list by the ambient equations ...             OK
+a nonempty dropWhile stops at a value its predicate rejects ...              OK
+rotation modulo normalization applies to an unrelated periodic function ...  OK
+period-zero implication normalization is operation-generic ...               OK
+period-zero implication normalization reaches a fixed parameter ...          OK
+recovered dependency schemas generalize beyond corpus statements ...         OK
+literal constructors are faithful to the subtype representation ...          OK
+literal implode and explode round-trip in both directions ...                OK
+local ball congruence simplifies under bounded membership ...                OK
+local bex congruence simplifies under bounded membership ...                 OK
+local image congruence simplifies under domain membership ...                OK
+integer ring normalization alone leaves the witness goal ...                 OK
+integral-domain identities specialize to HOL4 integers ...                   OK
+explicit ring normalization rejects a missing domain assumption ...          OK
+explicit ring normalization rejects missing carrier membership ...           OK
+ring replay rejects a deliberately corrupted cofactor ...                    OK
+exhaustive pinned-source accounting is exact ...                             OK
+every shortfall record names a cause, a date and a reason ...                OK
+classical mined-corpus representative slice is exact ...                     OK
+set mined-corpus representative slice is exact ...                           OK
+list/map mined-corpus representative slice is exact ...                      <<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: pairAutoSeed$UNCURRY_AUTO_IFF.__clasimp_iff_intro>>
+<<HOL warning: simpLib.process_tags: Ignoring Excl that matched nothing: pairAutoSeed$UNCURRY_AUTO_IFF.__clasimp_iff_intro>>
+OK
+linear-arithmetic representative slice is exact ...                          OK
+Presburger representative slice is exact ...                                 OK
+algebra representative slice and accepted gaps are exact ...                 3 basis elements and 1 critical pairs
+4 basis elements and 2 critical pairs
+5 basis elements and 4 critical pairs
+6 basis elements and 0 critical pairs
+Translating certificate to HOL inferences
+3 basis elements and 1 critical pairs
+4 basis elements and 1 critical pairs
+4 basis elements and 0 critical pairs
+1 basis elements and 0 critical pairs
+Translating certificate to HOL inferences
+OK
+A6 goal-term hashes match their pins ...                                     OK
+the report comparison reads past the date and the costs ...                  OK
+skipping the generated parity report comparison: this run measures part of the corpus

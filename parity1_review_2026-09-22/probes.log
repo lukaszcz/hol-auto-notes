@@ -1,0 +1,17 @@
+/home/lukasz/dev/HOL/worktrees/isabelle-tactics/examples/algebra/ring/ringLib.sml:291: warning: (^) has infix status but was not preceded by op.
+/home/lukasz/dev/HOL/worktrees/isabelle-tactics/examples/algebra/ring/ringLib.sml:411: warning: (^) has infix status but was not preceded by op.
+/home/lukasz/dev/HOL/worktrees/isabelle-tactics/examples/algebra/ring/ringLib.sml:149: warning: Pattern is not exhaustive.
+Found near
+  val
+     ([pth_eq, pth_asm, ...], pth_mul) =
+        splitlist CONJ_PAIR (MATCH_MP RING_MONOMORPHIC_IMAGE_RULE_THM hth)
+     and
+     htm = rand (concl hth)
+semantic recognition is still permitted by the measurement filter ...        OK
+syntactic A1 incorrectly identifies a false implication as a theorem ...     OK
+the required semicolon composition is rejected ...                           OK
+image witness instantiation resolves to the unchanged theorem ...            OK
+a new symmetric attribute on a known lemma is unresolved ...                 OK
+bottom-up traversal is selected by the exact citation name ...               OK
+a successful METIS proof reports no search work ...                          OK
+the ordinary measurement accepts and solves the recognized recipe ...        OK

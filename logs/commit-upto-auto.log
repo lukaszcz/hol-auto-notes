@@ -1,0 +1,453 @@
+*** Using kernel spec --stdknl from earlier build command;
+    use one of --expk, --stdknl, --otknl, --trknl to override
+*** Reduced build sequence (tools/sequences/upto-auto); skipping help-doc build.
+Cleaning out /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+/home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj cleaned
+[1mBuilding directory tools/check-builds [22 Nov, 10:29:23]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory tools/Holmake/tests/recursiveclean [22 Nov, 10:29:23]
+[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/recursiveclean built successfully.
+[1mBuilding directory tools/Holmake/tests/dashn_works [22 Nov, 10:29:23]
+[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/dashn_works built successfully.
+[1mBuilding directory tools/set_mtime [22 Nov, 10:29:23]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory tools/mlyacc/mlyacclib [22 Nov, 10:29:23]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/portableML/poly [22 Nov, 10:29:23]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/portableML [22 Nov, 10:29:23]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory tools/quote-filter [22 Nov, 10:29:23]
+[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/quote-filter built successfully.
+[1mBuilding directory src/portableML/monads [22 Nov, 10:29:23]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/portableML/rawtheory [22 Nov, 10:29:23]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/portableML/json [22 Nov, 10:29:23]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/portableML/poly/concurrent [22 Nov, 10:29:23]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/portableML/testsrc [22 Nov, 10:29:23]
+[0mScanned 4 directories
+Starting work on all
+all                                                         (2s)             OK
+Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/portableML/testsrc built successfully.
+[1mBuilding directory src/prekernel [22 Nov, 10:29:28]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/0 [22 Nov, 10:29:28]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/thm [22 Nov, 10:29:28]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/tracing [22 Nov, 10:29:28]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/tracing/no [22 Nov, 10:29:28]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/postkernel [22 Nov, 10:29:28]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/postkernel/prooftrace [22 Nov, 10:29:28]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/parse [22 Nov, 10:29:29]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory tools/Holmake/tests/badincludes [22 Nov, 10:29:29]
+[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/badincludes built successfully.
+[1mBuilding directory src/opentheory [22 Nov, 10:29:29]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/bool [22 Nov, 10:29:29]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/1 [22 Nov, 10:29:29]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/proofman [22 Nov, 10:29:29]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/proofman/tests [22 Nov, 10:29:29]
+[0mScanned 2 directories
+Starting work on gh725
+gh725                                                       (0s)             OK
+Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/proofman/tests built successfully.
+[1mBuilding directory src/proofman/interactive_tests [22 Nov, 10:29:29]
+[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/proofman/interactive_tests built successfully.
+[1mBuilding directory tools/Holmake/tests/preexec [22 Nov, 10:29:29]
+[0mExecuting /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/preexec/.hol_preexec:
+  HOLORIG=/home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/preexec /bin/rm -f sibling/sibling-tgt
+Executing /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/preexec/sibling/.hol_preexec:
+  HOLORIG=/home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/preexec echo test > sibling-tgt
+Scanned 2 directories
+Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/preexec built successfully.
+[1mBuilding directory tools/Holmake/tests/parallel_tests [22 Nov, 10:29:29]
+[0mScanned 112 directories
+Starting work on all
+Starting work on test
+all                                      $(proj2)/heaptest  (0s)             OK
+test                  $(HOLDIR)/tools/Holmake/tests/holdep  (0s)             OK
+Starting work on all
+Starting work on all
+all                                      $(proj2)/heaptest  (0s)             OK
+Finished $(proj2)/heaptest                                              (0.023s)
+Starting work on check
+all             $(HOLDIR)/tools/Holmake/tests/quote-filter  (0s)             OK
+Starting work on test
+check                $(HOLDIR)/tools/Holmake/tests/hollogs  (0s)             OK
+Starting work on all
+test                  $(HOLDIR)/tools/Holmake/tests/holdep  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/holdep                           (0.009s)
+Starting work on check
+all             $(HOLDIR)/tools/Holmake/tests/quote-filter  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/quote-filter                     (0.008s)
+Starting work on test
+check                $(HOLDIR)/tools/Holmake/tests/hollogs  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/hollogs                          (0.007s)
+Starting work on test1
+test    $(HOLDIR)/tools/Holmake/tests/commandmacros/subdir  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/commandmacros/subdir             (0.004s)
+Starting work on test2
+test1          $(HOLDIR)/tools/Holmake/tests/commandmacros  (0s)             OK
+Starting work on test1
+test1       $(HOLDIR)/tools/Holmake/tests/dupcommands/sub1  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/dupcommands/sub1                 (0.002s)
+Starting work on test2
+test2          $(HOLDIR)/tools/Holmake/tests/commandmacros  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/commandmacros                    (0.007s)
+Starting work on gen_call_count_test
+test2       $(HOLDIR)/tools/Holmake/tests/dupcommands/sub2  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/dupcommands/sub2                 (0.002s)
+Starting work on final_test
+gen_call_count_test $(HOLDIR)/.../tests/indepchildren/base  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/indepchildren/base               (0.002s)
+Starting work on all
+final_test       $(HOLDIR)/tools/Holmake/tests/dupcommands  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/dupcommands                      (0.001s)
+Starting work on test_callcount
+test_callcount $(HOLDIR)/tools/Holmake/tests/indepchildren  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/indepchildren                    (0.001s)
+Starting work on all
+all                                        $(proj1)/subdir  (0s)             OK
+Finished $(proj1)/subdir                                                (0.001s)
+Starting work on test1
+all             $(HOLDIR)/tools/Holmake/tests/varextension  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/varextension                     (0.001s)
+Starting work on test2
+test1               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
+Starting work on test3
+test2               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
+Starting work on test4
+test3               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
+Starting work on test5
+test4               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
+Starting work on test6
+test5               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
+Starting work on test7
+test6               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
+Starting work on test8
+test7               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
+test8               $(HOLDIR)/tools/Holmake/tests/wildcard  (0s)             OK
+Finished $(HOLDIR)/tools/Holmake/tests/wildcard                         (0.008s)
+Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/parallel_tests built successfully.
+[1mBuilding directory tools/Holmake/tests/repl [22 Nov, 10:29:30]
+[0mHolmake: HOL state-file already set; ignoring earlier spec
+Scanned 2 directories
+Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/repl built successfully.
+[1mBuilding directory src/1/theory_tests [22 Nov, 10:29:30]
+[0mHolmake: HOL state-file already set; ignoring earlier spec
+Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/1/theory_tests built successfully.
+[1mBuilding directory src/compute/src [22 Nov, 10:29:30]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/HolSat/sat_solvers/minisat [22 Nov, 10:29:30]
+[0mBuilding minisat (release)
+Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/HolSat/sat_solvers/zc2hs [22 Nov, 10:29:30]
+[0mmake: Nothing to be done for 'all'.
+Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/HolSat [22 Nov, 10:29:30]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/taut [22 Nov, 10:29:30]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory tools/Holmake/tests/incs_vs_sigobj/dir2 [22 Nov, 10:29:30]
+[0mScanned 2 directories
+Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/incs_vs_sigobj/dir2 built successfully.
+[1mBuilding directory src/marker [22 Nov, 10:29:30]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/q [22 Nov, 10:29:30]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/combin [22 Nov, 10:29:30]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/lite [22 Nov, 10:29:30]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/refute [22 Nov, 10:29:30]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/simp/src/poly [22 Nov, 10:29:30]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/simp/src [22 Nov, 10:29:30]
+[0mStarting work on split-lifecycle
+Starting work on fresh-load-regressions
+fresh-load-regressions                                      (0s)             OK
+Starting work on api-audit
+api-audit                                                  (20s)             OK
+Starting work on simp-ext
+simp-ext                                                   (14s)             OK
+Starting work on split-persistence
+split-persistence                                          (13s)             OK
+Starting work on native-extension
+split-lifecycle                                            (52s)             OK
+Starting work on fresh-load-regressions
+native-extension                                           (12s)             OK
+Starting work on split-registration
+split-registration                                          (0s)             OK
+Starting work on exclusion-contracts
+exclusion-contracts                                         (0s)             OK
+Starting work on traversal-contracts
+traversal-contracts                                         (0s)             OK
+Starting work on standard-recipes
+standard-recipes                                            (2s)             OK
+Starting work on split-registration
+fresh-load-regressions                                     (12s)             OK
+Starting work on exclusion-contracts
+split-registration                                          (2s)             OK
+Starting work on congruence-ext
+exclusion-contracts                                         (2s)             OK
+Starting work on traversal-contracts
+congruence-ext                                              (2s)             OK
+Starting work on type-boundaries
+traversal-contracts                                         (1s)             OK
+Starting work on traverse-ext
+type-boundaries                                             (1s)             OK
+Starting work on replay-order
+traverse-ext                                                (0s)             OK
+Starting work on cond-rewr-ext
+replay-order                                                (0s)             OK
+Starting work on replay-order
+replay-order                                                (0s)             OK
+cond-rewr-ext                                               (0s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/metis [22 Nov, 10:30:55]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/meson/src [22 Nov, 10:30:55]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/IndDef [22 Nov, 10:30:55]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/basicProof [22 Nov, 10:30:55]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/basicProof/theory_tests [22 Nov, 10:30:55]
+[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/basicProof/theory_tests built successfully.
+[1mBuilding directory tools/Holmake/tests/dumpheap_resume [22 Nov, 10:30:55]
+[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/dumpheap_resume built successfully.
+[1mBuilding directory src/relation [22 Nov, 10:30:55]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/quotient/src [22 Nov, 10:30:56]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/coretypes [22 Nov, 10:30:56]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/tfl/src [22 Nov, 10:30:56]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/num/theories [22 Nov, 10:30:56]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/num/theories/cv_compute [22 Nov, 10:30:56]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/num/reduce/conv [22 Nov, 10:30:56]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/num/reduce/src [22 Nov, 10:30:56]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/num/arith/src [22 Nov, 10:30:56]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/num/arith/timeout_test [22 Nov, 10:30:56]
+[0mScanned 2 directories
+Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/num/arith/timeout_test built successfully.
+[1mBuilding directory src/num [22 Nov, 10:30:56]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/num/theories/cv_compute/soundness_check [22 Nov, 10:30:56]
+[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/num/theories/cv_compute/soundness_check built successfully.
+[1mBuilding directory src/num/termination [22 Nov, 10:30:56]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/num/extra_theories [22 Nov, 10:30:57]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/unwind [22 Nov, 10:30:57]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/pred_set/src [22 Nov, 10:30:57]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/datatype/record [22 Nov, 10:30:57]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/datatype [22 Nov, 10:30:57]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/datatype/theory_tests [22 Nov, 10:30:57]
+[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/datatype/theory_tests built successfully.
+[1mBuilding directory src/monad [22 Nov, 10:30:57]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/list/src [22 Nov, 10:30:57]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/simp/tests/native-extension [22 Nov, 10:30:58]
+[0mScanned 2 directories
+Starting work on datatypes-check
+datatypes-check                                             (9s)             OK
+Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/simp/tests/native-extension built successfully.
+[1mBuilding directory src/quantHeuristics [22 Nov, 10:31:09]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/pattern_matches [22 Nov, 10:31:09]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/pattern_matches/interactive_tests [22 Nov, 10:31:09]
+[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/pattern_matches/interactive_tests built successfully.
+[1mBuilding directory src/HolSat/vector_def_CNF [22 Nov, 10:31:09]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/boss/ml_evaluation [22 Nov, 10:31:10]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/opentheory/reader [22 Nov, 10:31:10]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/boss [22 Nov, 10:31:10]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory tools/Holmake/tests/theory_modules [22 Nov, 10:31:10]
+[0mSelf-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/tools/Holmake/tests/theory_modules built successfully.
+[1mBuilding directory src/statementdossier [22 Nov, 10:31:10]
+[0mScanned 2 directories
+Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/AI [22 Nov, 10:31:10]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/AI/sml_inspection [22 Nov, 10:31:10]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/AI/proof_search [22 Nov, 10:31:10]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/AI/machine_learning [22 Nov, 10:31:10]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/tactictoe/src [22 Nov, 10:31:10]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/holyhammer [22 Nov, 10:31:10]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/auto/rules [22 Nov, 10:31:10]
+[0mUploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/auto/classical [22 Nov, 10:31:10]
+[0mScanned 4 directories
+Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/auto/blast [22 Nov, 10:31:11]
+[0mScanned 5 directories
+Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/auto/linarith [22 Nov, 10:31:11]
+[0mScanned 5 directories
+Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/auto/order [22 Nov, 10:31:11]
+[0mScanned 4 directories
+Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/auto/clasimp [22 Nov, 10:31:11]
+[0mScanned 8 directories
+Starting work on clasimp-selftest.log
+clasimp-selftest.log                                       (22s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/auto/aesop [22 Nov, 10:31:38]
+[0mScanned 9 directories
+Starting work on aesop-selftest.log
+aesop-selftest.log                                         (30s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/auto/linarith/instances [22 Nov, 10:32:12]
+[0mScanned 23 directories
+Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/auto/seeds [22 Nov, 10:32:15]
+[0mScanned 30 directories
+Building 12 theory files
+Starting work on realAutoSeedTheory
+Starting work on integerAutoSeedTheory
+integerAutoSeedTheory                                       (5s)  [1/12]     OK
+Starting work on finite_mapAutoSeedTheory
+realAutoSeedTheory                                          (6s)  [2/12]     OK
+Starting work on listAutoSeedTheory
+finite_mapAutoSeedTheory                                    (3s)  [3/12]     OK
+Starting work on pred_setAutoSeedTheory
+listAutoSeedTheory                                          (3s)  [4/12]     OK
+Starting work on arithmeticAutoSeedTheory
+pred_setAutoSeedTheory                                      (3s)  [5/12]     OK
+Starting work on sortingAutoSeedTheory
+arithmeticAutoSeedTheory                                    (3s)  [6/12]     OK
+Starting work on rich_listAutoSeedTheory
+sortingAutoSeedTheory                                       (3s)  [7/12]     OK
+Starting work on pairAutoSeedTheory
+rich_listAutoSeedTheory                                     (3s)  [8/12]     OK
+Starting work on stringAutoSeedTheory
+pairAutoSeedTheory                                          (3s)  [9/12]     OK
+Starting work on optionAutoSeedTheory
+stringAutoSeedTheory                                        (3s) [10/12]     OK
+optionAutoSeedTheory                                        (3s) [11/12]     OK
+Starting work on autoSeedTheory
+autoSeedTheory                                              (4s) [12/12]     OK
+Starting work on seeds-selftest.log
+seeds-selftest.log                                         (22s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/auto/benchmarks [22 Nov, 10:33:11]
+[0mScanned 31 directories
+Building 1 theory file
+Starting work on parityTranslationTheory
+parityTranslationTheory                                    (69s)   [1/1]     OK
+Starting work on benchmarks-selftest.log
+benchmarks-selftest.log                                   (104s)             OK
+Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/auto/examples [22 Nov, 10:36:14]
+[0mScanned 28 directories
+Building 3 theory files
+Starting work on clasetExamplesTheory
+Starting work on clasimpExamplesTheory
+clasimpExamplesTheory                                       (3s)   [1/3]     OK
+clasetExamplesTheory                                        (4s)   [2/3]     OK
+Starting work on aesopExamplesTheory
+aesopExamplesTheory                                         (4s)   [3/3]     OK
+Uploading files to /home/lukasz/work/HOL/worktrees/isabelle-tactics/sigobj
+[1mBuilding directory src/auto/rules/theory_tests [22 Nov, 10:36:24]
+[0mScanned 2 directories
+Starting work on state-replay-check
+Starting work on reload-check
+state-replay-check                                          (0s)             OK
+reload-check                                                (0s)             OK
+Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/auto/rules/theory_tests built successfully.
+[1mBuilding directory src/auto/linarith/theory_tests [22 Nov, 10:36:25]
+[0mScanned 6 directories
+Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/auto/linarith/theory_tests built successfully.
+[1mBuilding directory src/auto/clasimp/theory_tests [22 Nov, 10:36:26]
+[0mScanned 9 directories
+Building 14 theory files
+Starting work on iffDiamondRootTheory
+Starting work on iffRoundTripBaseTheory
+iffDiamondRootTheory                                       (14s)  [1/14]     OK
+Starting work on transportPersistentBaseTheory
+iffRoundTripBaseTheory                                     (15s)  [2/14]     OK
+Starting work on iffWithinRemoveTheory
+transportPersistentBaseTheory                              (14s)  [3/14]     OK
+Starting work on iffBatchTheory
+iffWithinRemoveTheory                                      (14s)  [4/14]     OK
+Starting work on iffDiamondAddTheory
+iffBatchTheory                                             (14s)  [5/14]     OK
+Starting work on iffBottomUpTheory
+iffDiamondAddTheory                                        (14s)  [6/14]     OK
+Starting work on iffDiamondRemoveTheory
+iffBottomUpTheory                                          (15s)  [7/14]     OK
+Starting work on transportPersistentChildTheory
+iffDiamondRemoveTheory                                     (14s)  [8/14]     OK
+Starting work on iffRoundTripChildTheory
+transportPersistentChildTheory                             (14s)  [9/14]     OK
+iffRoundTripChildTheory                                    (14s) [10/14]     OK
+Starting work on iffWithinRemoveChildTheory
+Starting work on iffBatchChildTheory
+iffWithinRemoveChildTheory                                 (14s) [11/14]     OK
+Starting work on iffDiamondChildTheory
+iffBatchChildTheory                                        (14s) [12/14]     OK
+Starting work on iffBottomUpChildTheory
+iffDiamondChildTheory                                      (14s) [13/14]     OK
+iffBottomUpChildTheory                                     (14s) [14/14]     OK
+Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/auto/clasimp/theory_tests built successfully.
+[1mBuilding directory src/auto/aesop/theory_tests [22 Nov, 10:38:26]
+[0mScanned 10 directories
+Building 2 theory files
+Starting work on aesopSimpRoundTripBaseTheory
+aesopSimpRoundTripBaseTheory                               (14s)   [1/2]     OK
+Starting work on aesopSimpRoundTripChildTheory
+aesopSimpRoundTripChildTheory                              (14s)   [2/2]     OK
+Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/auto/aesop/theory_tests built successfully.
+[1mBuilding directory src/auto/seeds/theory_tests [22 Nov, 10:39:01]
+[0mScanned 31 directories
+Building 5 theory files
+Starting work on seedDiamondRightTheory
+Starting work on seedDiamondLeftTheory
+seedDiamondRightTheory                                      (0s)   [1/5]     OK
+Starting work on seedChildTheory
+seedDiamondLeftTheory                                       (0s)   [2/5]     OK
+Starting work on seedDiamondChildTheory
+seedChildTheory                                             (3s)   [3/5]     OK
+Starting work on seedUmbrellaChildTheory
+seedDiamondChildTheory                                      (3s)   [4/5]     OK
+seedUmbrellaChildTheory                                     (1s)   [5/5]     OK
+Self-test directory /home/lukasz/work/HOL/worktrees/isabelle-tactics/src/auto/seeds/theory_tests built successfully.
+Skipping help documentation build (--no-helpdocs).
+
+Hol built successfully.
+exit=0

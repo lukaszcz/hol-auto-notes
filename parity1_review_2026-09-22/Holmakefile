@@ -1,0 +1,3 @@
+INCLUDES = /home/lukasz/dev/HOL/worktrees/isabelle-tactics/src/auto/benchmarks
+selftest.exe: selftest.uo
+	$(HOLMOSMLC) -o $@ $<

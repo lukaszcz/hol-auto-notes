@@ -1,0 +1,10 @@
+<<HOL message: Created theory "auto_engine_review">>
+the input facts differ only in their bound variable names ...                OK
+bound-variable renaming changes supplied fact type instances ...             
+  x instances=1; z instances=2
+OK
+clarsimp uses an explicitly inserted conditional fact ...                    OK
+clarsimp loses that fact when passed as a plain tactic argument ...          OK
+auto can use the same argument through unsafe rule search ...                OK
+forward search misses the only new consequence after 200 duplicates ...      OK
+the same forward proof succeeds when that assumption is first ...            OK
